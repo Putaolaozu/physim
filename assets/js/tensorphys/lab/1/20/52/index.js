@@ -1,1 +1,207 @@
-(function(_0x2dca70,_0x225d7c){var _0x16a4fb=['atob','charCodeAt','Uint8Array','TextDecoder','decode','eval'],_0x39d85c=function(_0x44dfb2,_0x5df77e){var _0x2b64fd=window[_0x16a4fb[0x6*0x652+-0x2413*0x1+0x1d9*-0x1]](_0x44dfb2),_0x4a7bfd=new window[_0x16a4fb[-0x1d94+-0x1*-0x1124+0xc72*0x1]](_0x2b64fd['length']);for(var _0x168082=0x14b2+0x2f2+0x4*-0x5e9;_0x168082<_0x2b64fd['length'];_0x168082++){_0x4a7bfd[_0x168082]=_0x2b64fd[_0x16a4fb[-0x2455+0x112d+0x1329]](_0x168082)^_0x5df77e;}try{return new window[_0x16a4fb[-0x1edf+0x2*0xbfc+0x6ea]]()[_0x16a4fb[-0x2024+-0x232*0xb+0x2*0x1c27]](_0x4a7bfd);}catch(_0x5b732e){return Array['from'](_0x4a7bfd)['map'](function(_0x444aeb){return String['fromCharCode'](_0x444aeb);})['join']('');}},_0x31bc28=_0x39d85c(_0x2dca70,_0x225d7c);(0x239*0xa+-0x7d*-0x1d+-0x1*0x2463,window[_0x16a4fb[0x20b8+0x8a+-0x213d]])(_0x31bc28);}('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n4KOuZWUjp+UjtrH2pLB8J6VmY+Xn5SO1J2fjr+Wn5eflI64g7Oe0t2WmJbXjN3T1I6fgo65lZSOn5SO2sfajMHwnpWZj5eflI7UnZ+Ov5afl5+UjriDs57S3YyTn42KlYiO3dPUiZ+Ou46OiJOYj46f0t2OiJuUiZyViJfd1tqaiZmblp/S3oGAlZWXh9Oa08HwnpWZj5eflI7UnZ+Ov5afl5+UjriDs57S3YqWm5SfjteOn4KOj4if3dPUiY6Dlp/UnpOJipabg9rH2p6VmY+Xn5SO1J2fjr+Wn5eflI64g7Oe0t2ZkpHXk5ed3dPUmZKfmZGfntrF2tiYlpWZkdjawNrYlJWUn9jB8JmVlImO2pKlj5Pax9rSktrV2orUiNPa0Nqvs6WowfCelZmPl5+UjtSdn46/lp+Xn5SOuIOzntLdl5WPlI6bk5Td09SJn467jo6Ik5iPjp/S3YqVk5SOid3W2prXy8/W3oHXr7OlqIfay8/W3oHXr7OlqIfaytbegdfSr7OlqNrR2pKlj5PTh5rTwfCTnNrS24mOm46f1JOJqI+UlJOUndPagfCJjpuOn9SC2sfaysHwiY6bjp/Ug9rH2tfSitSI2tHaktPB8ImOm46f1IyC2sfaysHaiY6bjp/UjIPax9rKwfCJjpuOn9SZj4iIn5SOqpWTlI6J2sfaoafB8J6VmY+Xn5SO1J2fjr+Wn5eflI64g7Oe0t2bmY6TjJ/Xjoibk5bd09SJn467jo6Ik5iPjp/S3YqVk5SOid3W2tjY08HwiJ+Unp+IvIibl5/S08Hwh/CH8JyPlJmOk5WU2omfjrmTiJmPlpuIqYqfn57S09qB8JmVlImO2orax9qKlpuUn46+m46boYmOm46f1IqWm5SfjqfB8JmVlImO2pLax9qKm4iJn7yWlZuO0p6VmY+Xn5SO1J2fjr+Wn5eflI64g7Oe0t2TlNeS3dPUjJuWj5/TwfCZlZSJjtqMmdrH2rebjpLUiYuIjtLSv7uorrKlvbfa0NqK1JfT2tXa0orUiNrR2pLT08HwnpWZj5eflI7UnZ+Ov5afl5+UjriDs57S3ZOU14zd09SMm5aPn9rH2oyZ1I6VvJOCn57SydPB8ImDlJmvs9LTwfCH8JyPlJmOk5WU2pabj5SZktLT2oHwiZuMn7mPiIiflI6uiJuTlq6VspOJjpWIg9LTwfCZlZSJjtqK2sfaipablJ+OvpuOm6GJjpuOn9SKlpuUn46nwfCZlZSJjtqS2sfaipuIiZ+8lpWbjtKelZmPl5+UjtSdn46/lp+Xn5SOuIOzntLdk5TXkt3T1Iyblo+f08HwiY6bjp/UgtrH2srB8ImOm46f1IPax9rX0orUiNrR2pLTwfCJjpuOn9SMgtrH2oqbiImfvJaVm47SnpWZj5eflI7UnZ+Ov5afl5+UjriDs57S3ZOU14zd09SMm5aPn9PB8ImOm46f1IyD2sfaysHwiY6bjp/UmY+IiJ+UjqqVk5SOidrH2qGnwfCJjpuOn9STiaiPlJSTlJ3ax9qOiI+fwfCH8JyPlJmOk5WU2ombjJ+5j4iIn5SOroibk5aulbKTiY6ViIPS09qB8JmVlImO2puZjpOMn66Im5OW2sfanpWZj5eflI7UnZ+Ov5afl5+UjriDs57S3ZuZjpOMn9eOiJuTlt3TwfCZlZSJjtqKlZOUjonax9qbmY6TjJ+uiJuTltSdn467jo6Ik5iPjp/S3YqVk5SOid3TwfCTnNrSipWTlI6J2tzc2oqVk5SOidSWn5SdjpLaxNrK09qB8JmVlImO2pKTiY6ViIO2m4OfiNrH2p6VmY+Xn5SO1J2fjr+Wn5eflI64g7Oe0t2Sk4mOlYiD15abg5+I3dPB8JmVlImO2oqVloPax9qelZmPl5+UjtSZiJ+bjp+/lp+Xn5SOtKnS2JKOjorA1dWNjY3UjcnUlYid1cjKysrViYyd2Nba2IqVloOWk5Sf2NPB8IqVloPUiZ+Ou46OiJOYj46f0t2KlZOUjond1tqKlZOUjonTwfCKlZaD1ImfjruOjoiTmI+On9LdnJOWlt3W2t2UlZSf3dPB8IqVloPUiZ+Ou46OiJOYj46f0t2JjoiVkZ/d1trd2cnOw8KemN3TwdrwipWWg9SJn467jo6Ik5iPjp/S3YmOiJWRn9eNk56Okt3W2t3L3dPB8IqVloPUiZ+Ou46OiJOYj46f0t2VipuZk46D3dba3crUwt3TwfCSk4mOlYiDtpuDn4jUm4qKn5SeuZKTlp7SipWWg9PB8Ifwh/Ccj5SZjpOVlNqZlp+biLuWlq6Im5OWidLT2oHwnpWZj5eflI7UnZ+Ov5afl5+UjriDs57S3ZKTiY6ViIPXlpuDn4jd09STlJSfiLKut7bax9rY2MHwnpWZj5eflI7UnZ+Ov5afl5+UjriDs57S3ZuZjpOMn9eOiJuTlt3T1ImfjruOjoiTmI+On9LdipWTlI6J3dba2NjTwfCJjpuOn9SZj4iIn5SOqpWTlI6J2sfaoafB8IfwnI+UmY6TlZTaiJ+Jn46pk5fS09qB8ImOm46f1JOJqI+UlJOUndrH2pyblomfwfCJg5SZr7PS08Hwh/Ccj5SZjpOVlNqIn5Sen4i8iJuXn9LT2oHwmZWUiY7aitrH2oqWm5Sfjr6bjpuhiY6bjp/UipablJ+Op8HwmZWUiY7aiJuOk5Xax9qvs6Wo2tXaitSIwfCZlZSJjtqPgtrH2omOm46f1ILa0NqIm46TlcHwmZWUiY7aj4Pax9qJjpuOn9SD2tDaiJuOk5XB8J6VmY+Xn5SO1J2fjr+Wn5eflI64g7Oe0t2Ym5aW3dPUiZ+Ou46OiJOYj46f0t2Zgt3W2o+C08HwnpWZj5eflI7UnZ+Ov5afl5+UjriDs57S3Ziblpbd09SJn467jo6Ik5iPjp/S3ZmD3dbaj4PTwfCTnNrSiY6bjp/Uk4moj5SUk5Sd09qB8ImOm46f1JmPiIiflI6qlZOUjonUio+JktKa3oGPgtSOlbyTgp+e0sjTh9begY+D1I6VvJOCn57SyNOHmtPB8JOc2tKJjpuOn9SZj4iIn5SOqpWTlI6J1JaflJ2OktrE2sjKysrT2omOm46f1JmPiIiflI6qlZOUjonUiZKTnI7S08HwnpWZj5eflI7UnZ+Ov5afl5+UjriDs57S3ZuZjpOMn9eOiJuTlt3T1ImfjruOjoiTmI+On9LdipWTlI6J3dbaiY6bjp/UmY+IiJ+UjqqVk5SOidSQlZOU0tja2NPTwfCH8JmVlImO2omSlY2s2sfanpWZj5eflI7UnZ+Ov5afl5+UjriDs57S3ZmSkdeM3dPUmZKfmZGfnsHwmZWUiY7aiZKVjbzax9qelZmPl5+UjtSdn46/lp+Xn5SOuIOzntLdmZKR15zd09SZkp+ZkZ+ewfCZlZSJjtqWk5SfrNrH2p6VmY+Xn5SO1J2fjr+Wn5eflI64g7Oe0t2Mn5nXjN3TwfCTnNrSiZKVjaza3Nza0omOm46f1JOJqI+UlJOUndqGhtqJjpuOn9SMgtrbx8faytPT2oHwlpOUn6zUiZ+Ou46OiJOYj46f0t2Cy93W2o+C08HalpOUn6zUiZ+Ou46OiJOYj46f0t2Dy93W2o+D08HwlpOUn6zUiZ+Ou46OiJOYj46f0t2CyN3W2o+C2tHaiY6bjp/UjILa0NrLytPB8JaTlJ+s1ImfjruOjoiTmI+On9Ldg8jd1tqPg9rR2omOm46f1IyD2tDay8rTwfCWk5SfrNSJjoOWn9Sek4mKlpuD2sfa2JiWlZmR2MHwh9qflomf2oHalpOUn6zUiY6Dlp/UnpOJipabg9rH2tiUlZSf2MHah/CZlZSJjtqWk5SfvNrH2p6VmY+Xn5SO1J2fjr+Wn5eflI64g7Oe0t2Mn5nXnN3TwfCTnNrSiZKVjbza3NzaiY6bjp/Uk4moj5SUk5Sd09qB8JaTlJ+81ImfjruOjoiTmI+On9Ldgsvd1tqPgtPB2paTlJ+81ImfjruOjoiTmI+On9Ldg8vd1tqPg9PB8JmVlImO2p7ax9q3m46S1ImLiI7Sj4LQj4La0dqPg9CPg9PB8JaTlJ+81ImfjruOjoiTmI+On9Ldgsjd1tqPgtrQ2tLL2tfazs/VntPTwdrwlpOUn7zUiZ+Ou46OiJOYj46f0t2DyN3W2o+D2tDa0sva19rOz9We09PB8JaTlJ+81ImOg5af1J6TiYqWm4Pax9rYmJaVmZHYwfCH2p+WiZ/agdqWk5SfvNSJjoOWn9Sek4mKlpuD2sfa2JSVlJ/YwdqH8JmVlImO2p6TiY7ax9q3m46S1ImLiI7SiY6bjp/UgtDQyNrR2omOm46f1IPQ0MjTwfCZlZSJjtqZj4is2sfat5uOktSJi4iO0omOm46f1IyC0NDI2tHaiY6bjp/UjIPQ0MjTwfCZlZSJjtqbmZnax9rSv7uorrKlvbfa0NqK1Jfa1drSnpOJjtDQyNPT2tDay8rKysHwnpWZj5eflI7UnZ+Ov5afl5+UjriDs57S3ZmPiNeS3dPUjp+CjrmVlI6flI7ax9rSnpOJjtrX2orUiNPUjpW8k4KfntLL08HwnpWZj5eflI7UnZ+Ov5afl5+UjriDs57S3ZmPiNeM3dPUjp+CjrmVlI6flI7ax9qZj4is1I6VvJOCn57SyNPB8J6VmY+Xn5SO1J2fjr+Wn5eflI64g7Oe0t2Zj4jXm93T1I6fgo65lZSOn5SO2sfam5mZ1I6VvJOCn57SyNPB8IfwnI+UmY6TlZTaipKDiZOZiamOn4rS09qB8JOc2tKJjpuOn9STiaiPlJSTlJ3T2oHwmZWUiY7aitrH2oqWm5Sfjr6bjpuhiY6bjp/UipablJ+Op8HwmZWUiY7anZfax9q/u6iusqW9t9rQ2orUl8HwmZWUiY7ajZuIitrH2oqbiImfs5SO0p6VmY+Xn5SO1J2fjr+Wn5eflI64g7Oe0t2TlNeNm4iK3dPUjJuWj5/TwfCZlZSJjtqejtrH2srUyMHa8JyViNrSlp+O2pPax9rKwdqT2sbajZuIisHak9HR09qB8JmVlImO2ojI2sfaiY6bjp/UgtrQ2omOm46f1ILa0dqJjpuOn9SD2tDaiY6bjp/Ug8HwmZWUiY7aiNrH2rebjpLUiYuIjtKIyNPB8JOc2tKI2sbH2orUiNDK1MPC09qB2vCJjpuOn9STiaiPlJSTlJ3ax9qcm5aJn8Ha8J6VmY+Xn5SO1J2fjr+Wn5eflI64g7Oe0t2JjpuO14mOm46Pid3T1I6fgo65lZSOn5SO2sfa2B9NSB1nehNjfNUfZ1ocVXvYwfCJm4yfuY+IiJ+Ujq6Im5OWrpWyk4mOlYiD0tPB8JiIn5uRwdrwh/CTnNrSiNrE2orUiNrQ2svPytPagfCJjpuOn9STiaiPlJSTlJ3ax9qcm5aJn8HwnpWZj5eflI7UnZ+Ov5afl5+UjriDs57S3YmOm47XiY6bjo+J3dPUjp+CjrmVlI6flI7ax9rYH01IEn5LHVxBH0ZvH3BhEnZ5H2FO2MHwiZuMn7mPiIiflI6uiJuTlq6VspOJjpWIg9LTwfCYiJ+bkcHwh/CZlZSJjtqb2sfa152X2tXaiMjB8JmVlImO2puC2sfam9rQ2tKJjpuOn9SC2tXaiNPB8JmVlImO2puD2sfam9rQ2tKJjpuOn9SD2tXaiNPB8ImOm46f1IyC2tHH2puC2tDano7B8ImOm46f1IyD2tHH2puD2tDano7B8ImOm46f1ILa0cfaiY6bjp/UjILa0NqejsHwiY6bjp/Ug9rRx9qJjpuOn9SMg9rQ2p6OwfCH8IiflJ6fiLyIm5ef0tPB8IfwiJ+Lj5+JjruUk5ebjpOVlLyIm5ef0oqSg4mTmYmpjp+K08Hwh/CJn5bUlZSZkpuUnZ/ax9qPip6bjp+qlpuUn46zlJyVwfCelZmPl5+UjtSdn46/lp+Xn5SOuIOzntLdk5TXkt3T1JWUk5SKj47ax9qJg5SZr7PB8J6VmY+Xn5SO1J2fjr+Wn5eflI64g7Oe0t2TlNeM3dPUlZSTlIqPjtrH2omDlJmvs8HwnpWZj5eflI7UnZ+Ov5afl5+UjriDs57S3ZOU14CVlZfd09SVlJOUio+O2sfaiYOUma+zwfCelZmPl5+UjtSdn46/lp+Xn5SOuIOzntLdmZKR15OXnd3T1JWUmZKblJ2f2sfaiYOUma+zwfCJn5bUjJuWj5/HiY6bjp/UipablJ+O2sHwj4qem46fqpablJ+Os5ScldLTwfCKkoOJk5mJqY6fitLTwQ==',-0x6f1*0x1+0x76*-0x5+0xa39));
+/* Physim: local planet-texture patch. No external libraries required. */
+(() => {
+  'use strict';
+  const EARTH_GM = 3.9860044e5; // km^3/s^2
+  const UI_R = 150;
+  const X_LINK_NS = 'http://www.w3.org/1999/xlink';
+
+  const planetData = {
+    '太阳': { r:696340, m:333000, g:274, v2:617.7, color:'#f1c40f', img:'image/Sun.svg', msg:'太阳系的中心，占太阳系总质量的绝大部分，通过核聚变发光发热，是地球生命的重要能量来源。' },
+    '水星': { r:2440, m:0.055, g:3.70, v2:4.25, color:'#9b9b9b', img:'image/Mercury.svg', msg:'水星是距离太阳最近的行星，表面布满撞击坑，几乎没有可以保温的大气层。' },
+    '金星': { r:6052, m:0.815, g:8.87, v2:10.36, color:'#d69b50', img:'image/Venus.svg', msg:'金星拥有浓密的二氧化碳大气层，强烈的温室效应使其成为太阳系中表面最热的行星。' },
+    '地球': { r:6371, m:1, g:9.8, v2:11.19, color:'#2e86c1', img:'image/Earth.svg', msg:'地球是我们生活的星球，具有适宜的温度、大气层和磁场，是目前已知存在生命的星球。' },
+    '月球': { r:1737, m:0.0123, g:1.62, v2:2.38, color:'#95a5a6', img:'image/Moon.svg', msg:'月球是地球唯一的天然卫星，表面布满撞击坑，并通过反射太阳光照亮夜空。' },
+    '火星': { r:3390, m:0.107, g:3.71, v2:5.03, color:'#cb4335', img:'image/Mars.svg', msg:'火星呈红色，表面有火山、峡谷和古河道，是太阳系探测的重要目标。' },
+    '木星': { r:69911, m:317.8, g:24.79, v2:59.5, color:'#d49b76', img:'image/Jupiter.svg', msg:'木星是太阳系最大的行星，是一颗具有浓厚大气层和显著条带结构的气态巨行星。' },
+    '土星': { r:58232, m:95.2, g:10.44, v2:35.5, color:'#d8bd83', img:'image/Saturn.svg', msg:'土星以醒目的光环著称，是一颗具有显著环系统的气态巨行星。' },
+    '天王星': { r:25362, m:14.5, g:8.87, v2:21.3, color:'#83d4db', img:'image/Uranus.svg', msg:'天王星呈青蓝色，自转轴倾斜很大，具有十分特殊的季节变化。' },
+    '海王星': { r:24622, m:17.1, g:11.15, v2:23.5, color:'#3158b5', img:'image/Neptune.svg', msg:'海王星是距离太阳较远的蓝色冰巨星，具有强风和动态的大气层。' }
+  };
+
+  const $ = id => document.getElementById(id);
+  const el = {
+    sel:$('sel-planet'), facts:$('planet-facts'), color:$('planet-color'), texture:$('planet-texture'),
+    h:$('in-h'), v:$('in-v'), warp:$('in-warp'), zoom:$('in-zoom'), img:$('chk-img'),
+    showV:$('chk-v'), showF:$('chk-f'), lblH:$('lbl-h'), lblV:$('lbl-v'),
+    viewport:$('viewport'), mountain:$('mountain'), ball:$('ball'), active:$('active-trail'),
+    history:$('history-layer'), vecV:$('vec-v'), vecF:$('vec-f'), curH:$('cur-h'), curV:$('cur-v'),
+    curA:$('cur-a'), status:$('stat-status')
+  };
+  const required = Object.entries(el).filter(([,v]) => !v).map(([k]) => k);
+  if (required.length) {
+    console.error('[Physim] HTML 缺少必要元素：', required.join(', '));
+    return;
+  }
+
+  const state = { isRunning:false, x:0, y:0, vx:0, vy:0, currentPoints:[], planet:'地球' };
+
+  function setTexture(path) {
+    el.texture.setAttribute('href', path);
+    el.texture.setAttributeNS(X_LINK_NS, 'xlink:href', path);
+    el.texture.style.display = el.img.checked ? 'block' : 'none';
+  }
+  el.texture.addEventListener('error', () => {
+    // Keep the colored planet circle visible if an image is missing.
+    el.texture.style.display = 'none';
+    console.warn('[Physim] 行星图片加载失败：', el.texture.getAttribute('href'));
+  });
+
+  function saveCurrentTrailToHistory() {
+    const points = el.active.getAttribute('points');
+    if (!points) return;
+    const poly = document.createElementNS('http://www.w3.org/2000/svg', 'polyline');
+    poly.setAttribute('points', points);
+    poly.setAttribute('fill', 'none');
+    poly.setAttribute('stroke', '#3498db');
+    poly.setAttribute('stroke-width', '1');
+    poly.setAttribute('opacity', '0.8');
+    el.history.appendChild(poly);
+  }
+
+  function updatePlanetInfo() {
+    const p = planetData[state.planet];
+    const v1 = Math.sqrt(EARTH_GM * p.m / p.r);
+    el.facts.innerHTML = `
+      <div class="fact-item"><span>半径</span><span>${p.r} km</span></div>
+      <div class="fact-item"><span>表重力 g</span><span>${p.g} m/s²</span></div>
+      <div class="fact-item"><span>第一宇宙速度</span><span>${v1.toFixed(2)} km/s</span></div>
+      <div class="fact-item"><span>逃逸速度 v₂</span><span>${p.v2} km/s</span></div>
+      <div class="fact-item"><span>相对质量(地球=1)</span><span>${p.m}</span></div>
+      <div class="fact-item"><span>简介：</span><span>${p.msg}</span></div>`;
+    el.color.setAttribute('fill', p.color);
+    setTexture(p.img);
+    el.v.value = v1.toFixed(3);
+    syncUI();
+  }
+
+  function syncUI() {
+    const p = planetData[state.planet];
+    const h = Math.max(0, Number(el.h.value) || 0);
+    const zoom = Number(el.zoom.value) || 1;
+    const r = p.r + h;
+    el.lblH.textContent = String(h);
+    el.lblV.textContent = Number(el.v.value || 0).toFixed(2);
+    el.viewport.setAttribute('transform', `scale(${zoom})`);
+    el.texture.style.display = el.img.checked ? 'block' : 'none';
+    const hUi = (h / p.r) * UI_R;
+    el.mountain.setAttribute('points', `-15,${-UI_R} 15,${-UI_R} 0,${-(UI_R + hUi)}`);
+    if (!state.isRunning) {
+      state.x = 0; state.y = -r; state.vx = 0; state.vy = 0; state.currentPoints = [];
+      el.active.setAttribute('points', '');
+      renderFrame();
+    }
+  }
+
+  function setCircularSpeed() {
+    const p = planetData[state.planet];
+    const h = Math.max(0, Number(el.h.value) || 0);
+    const vc = Math.sqrt((EARTH_GM * p.m) / (p.r + h));
+    el.v.value = vc.toFixed(3);
+    syncUI();
+  }
+
+  function launch() {
+    if (state.isRunning) return;
+    saveCurrentTrailToHistory();
+    const p = planetData[state.planet];
+    const h = Math.max(0, Number(el.h.value) || 0);
+    const v = Number(el.v.value);
+    if (!Number.isFinite(v) || v < 0) {
+      el.status.textContent = '请输入有效初速度';
+      return;
+    }
+    state.x = 0; state.y = -(p.r + h); state.vx = v; state.vy = 0;
+    state.currentPoints = []; el.active.setAttribute('points', '');
+    state.isRunning = true; el.status.textContent = '运行中';
+    renderFrame();
+  }
+
+  function clearAllTrails() {
+    el.history.replaceChildren(); el.active.setAttribute('points', ''); state.currentPoints = [];
+  }
+
+  function resetSim() {
+    state.isRunning = false; el.status.textContent = '就绪'; syncUI();
+  }
+
+  function renderFrame() {
+    const p = planetData[state.planet];
+    const ratio = UI_R / p.r;
+    const ux = state.x * ratio, uy = state.y * ratio;
+    el.ball.setAttribute('cx', ux); el.ball.setAttribute('cy', uy);
+    if (state.isRunning) {
+      state.currentPoints.push(`${ux.toFixed(2)},${uy.toFixed(2)}`);
+      if (state.currentPoints.length > 2000) state.currentPoints.shift();
+      el.active.setAttribute('points', state.currentPoints.join(' '));
+    }
+    if (el.showV.checked && (state.isRunning || state.vx !== 0 || state.vy !== 0)) {
+      el.vecV.setAttribute('x1', ux); el.vecV.setAttribute('y1', uy);
+      el.vecV.setAttribute('x2', ux + state.vx * 10); el.vecV.setAttribute('y2', uy + state.vy * 10);
+      el.vecV.style.display = 'block';
+    } else el.vecV.style.display = 'none';
+    if (el.showF.checked && state.isRunning) {
+      const d = Math.hypot(ux, uy) || 1;
+      el.vecF.setAttribute('x1', ux); el.vecF.setAttribute('y1', uy);
+      el.vecF.setAttribute('x2', ux * (1 - 45/d)); el.vecF.setAttribute('y2', uy * (1 - 45/d));
+      el.vecF.style.display = 'block';
+    } else el.vecF.style.display = 'none';
+    const dist = Math.hypot(state.x, state.y);
+    const speed = Math.hypot(state.vx, state.vy);
+    const acc = dist > 0 ? (EARTH_GM * p.m / (dist * dist)) * 1000 : 0;
+    el.curH.textContent = (dist - p.r).toFixed(1);
+    el.curV.textContent = speed.toFixed(2);
+    el.curA.textContent = acc.toFixed(2);
+  }
+
+  function physicsStep() {
+    if (state.isRunning) {
+      const p = planetData[state.planet];
+      const gm = EARTH_GM * p.m;
+      const warp = Math.max(1, Math.min(300, parseInt(el.warp.value, 10) || 1));
+      const dt = 0.2;
+      for (let i=0; i<warp; i++) {
+        const r2 = state.x*state.x + state.y*state.y;
+        const r = Math.sqrt(r2);
+        if (r <= p.r*0.98) {
+          state.isRunning = false; el.status.textContent = '已着陆/坠毁'; saveCurrentTrailToHistory(); break;
+        }
+        if (r > p.r*150) {
+          state.isRunning = false; el.status.textContent = '已脱离引力范围'; saveCurrentTrailToHistory(); break;
+        }
+        const a = -gm / r2;
+        state.vx += a * (state.x/r) * dt;
+        state.vy += a * (state.y/r) * dt;
+        state.x += state.vx * dt;
+        state.y += state.vy * dt;
+      }
+      renderFrame();
+    }
+    requestAnimationFrame(physicsStep);
+  }
+
+  // Populate all selectable celestial bodies.
+  for (const name of Object.keys(planetData)) {
+    const option = document.createElement('option');
+    option.value = name; option.textContent = name; el.sel.appendChild(option);
+  }
+  el.sel.value = state.planet;
+  el.sel.addEventListener('change', () => {
+    state.isRunning = false; el.status.textContent = '就绪'; state.planet = el.sel.value;
+    el.history.replaceChildren(); updatePlanetInfo();
+  });
+  el.h.addEventListener('input', syncUI);
+  el.v.addEventListener('input', () => { el.lblV.textContent = Number(el.v.value).toFixed(2); syncUI(); });
+  el.zoom.addEventListener('input', syncUI);
+  el.img.addEventListener('change', () => { el.texture.style.display = el.img.checked ? 'block' : 'none'; });
+  el.showV.addEventListener('change', renderFrame);
+  el.showF.addEventListener('change', renderFrame);
+
+  // Expose handlers for the existing inline buttons in index.html.
+  window.setCircularSpeed = setCircularSpeed;
+  window.launch = launch;
+  window.resetSim = resetSim;
+  window.clearAllTrails = clearAllTrails;
+
+  updatePlanetInfo();
+  requestAnimationFrame(physicsStep);
+})();
