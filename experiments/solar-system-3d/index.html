@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta content="text/html;charset=utf-8" http-equiv="content-type" />
+  <head>
+    <!--tp:⁡‍⁤‍⁡⁣⁠​-->
+    <meta charset="utf-8" />
+    <meta
+      content="width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1"
+      name="viewport"
+    />
+    <meta
+      content="TensorPhys「3D太阳系模拟」。在三维场景中观察太阳与行星的位置和运行轨道，理解太阳系结构。"
+      name="description"
+    />
+    <title>3D物理太阳系 — TensorPhys 物理仿真实验室</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="../../assets/css/experiment-ui.css" />
+    <script src="../../assets/js/experiment-ui.js"></script>
+  </head>
+  <body>
+    <div id="loading">正在构建物理宇宙模型...</div>
+    <div id="ui-layer">
+      <h1>太阳系动态仿真 2.0</h1>
+      <div class="legend">
+        ● <b>恒星：</b>点光源注入，模拟真实光影相位<br />●
+        <b>彗星：</b>椭圆轨道（离心率 0.9），遵循面积定律<br />●
+        <b>星空：</b>动态闪烁算法，模拟恒星视星等变化<br />● <b>说明：</b><br />
+      </div>
+    </div>
+    <script src="../../assets/vendor/js/vendor/cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="../../assets/vendor/js/vendor/cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="main.js"></script>
+    <button id="tp-fs-btn" title="全屏">
+      <svg
+        fill="none"
+        height="18"
+        stroke="currentColor"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="18"
+      >
+        <path
+          d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"
+        ></path>
+      </svg>
+    </button>
+  </body>
+</html>

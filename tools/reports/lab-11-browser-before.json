@@ -1,0 +1,253 @@
+{
+  "mode": "before",
+  "batch": "11",
+  "results": [
+    {
+      "old": "lab/8/46/58/index.html",
+      "next": "experiments/ticker-tape-data-practice/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "打点计时器纸带数据处理练习 — TensorPhys 物理仿真实验室",
+        "text": 369,
+        "canvas": 0,
+        "svg": 3,
+        "buttons": 8,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/8/46/59/index.html",
+      "next": "experiments/spring-scale-reading/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "弹簧测力计的使用及读数练习 — TensorPhys 物理仿真实验室",
+        "text": 138,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 6,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/8/46/60/index.html",
+      "next": "experiments/ammeter-voltmeter-reading/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "电流表及电压表读数练习 — TensorPhys 物理仿真实验室",
+        "text": 166,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 3,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/8/46/62/index.html",
+      "next": "experiments/ruler-measurement-reading/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "刻度尺测量及读数练习 — TensorPhys 物理仿真实验室",
+        "text": 230,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 4,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/8/46/71/index.html",
+      "next": "experiments/multimeter-reading/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "多用电表读数练习 — TensorPhys 物理仿真实验室",
+        "text": 198,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 6,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/8/46/72/index.html",
+      "next": "experiments/beam-balance-reading/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "托盘天平的使用及读数练习 — TensorPhys 物理仿真实验室",
+        "text": 179,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 14,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/8/46/73/index.html",
+      "next": "experiments/vernier-caliper-exercises/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "游标卡尺读数练习(试题图版) — TensorPhys 物理仿真实验室",
+        "text": 254,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 4,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/8/46/152/index.html",
+      "next": "experiments/electroscope/index.html",
+      "link": true,
+      "status": "unavailable",
+      "reason": "Navigation unavailable: chrome-error://chromewebdata/",
+      "state": {
+        "title": "",
+        "canvas": 0,
+        "svg": 0,
+        "buttons": 0,
+        "inputs": 0
+      },
+      "interaction": "unavailable",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught TypeError: Cannot read properties of null (reading 'setAttribute')"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://lab.physicalw.com/"
+        }
+      ]
+    },
+    {
+      "old": "lab/8/46/153/index.html",
+      "next": "experiments/stopwatch-simulation/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "停表模拟实验",
+        "text": 188,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 3,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/10/48/6/index.html",
+      "next": "experiments/physics-history-quiz/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "物理学史挑战大闯关 — TensorPhys 物理仿真实验室",
+        "text": 108,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 6,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/10/48/7/index.html",
+      "next": "experiments/physical-units-matching/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "物理量单位连连看 — TensorPhys 物理仿真实验室",
+        "text": 137,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/10/48/160/index.html",
+      "next": "experiments/linear-function-animation/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "一次函数动画演示",
+        "text": 77,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/10/48/161/index.html",
+      "next": "experiments/quadratic-function-animation/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "二次函数动画演示",
+        "text": 163,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 5,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/10/48/162/index.html",
+      "next": "experiments/inverse-function-animation/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "反比例函数动画演示",
+        "text": 105,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    }
+  ]
+}

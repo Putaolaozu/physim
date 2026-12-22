@@ -1,0 +1,330 @@
+{
+  "mode": "before",
+  "batch": "5",
+  "results": [
+    {
+      "old": "sim/anim-current-wire-force-3d.html",
+      "next": "experiments/current-wire-force-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "3D演示探究影响通电导线在磁场中受力的因素",
+        "text": 248,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 6,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/anim-faraday-generator.html",
+      "next": "experiments/faraday-generator/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "法拉第直流发电机 (全自适应终极版)",
+        "text": 144,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/brownian-motion.html",
+      "next": "experiments/brownian-motion-simulation/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "布朗运动 - 物理仿真实验 - TensorPhys",
+        "text": 245,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/anim-em-flowmeter.html",
+      "next": "experiments/em-flowmeter/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "电磁流量计 · 交互式原理演示",
+        "text": 369,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Zero.woff"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Zero.woff"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Math-Italic.woff"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Math-Italic.woff"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Main-Regular.woff"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Main-Regular.woff"
+        }
+      ]
+    },
+    {
+      "old": "sim/anim-electron-beam-deflection.html",
+      "next": "experiments/electron-beam-deflection/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "3D演示：电子束在磁场中的偏转",
+        "text": 111,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 6,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/resistance-box-3d.html",
+      "next": "experiments/resistance-box-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "电阻箱 3D · 实物质感 - TensorPhys",
+        "text": 96,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 9,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "TypeError: Failed to resolve module specifier 'innolab-assets/three/three.module.js'\n    at file:///<project>/sim/resistance-box-3d.html:6:5477\n    at file:///<project>/sim/resistance-box-3d.html:6:26274",
+          "url": "file:///<project>/sim/resistance-box-3d.html"
+        }
+      ]
+    },
+    {
+      "old": "sim/anim-curve-motion-condition.html",
+      "next": "experiments/curve-motion-condition/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "探究物体做曲线运动的条件",
+        "text": 292,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 5,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/rheostat-3d.html",
+      "next": "experiments/rheostat-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "滑动变阻器 3D · 实物质感 - TensorPhys",
+        "text": 126,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 13,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "TypeError: Failed to resolve module specifier 'innolab-assets/three/three.module.js'\n    at file:///<project>/sim/rheostat-3d.html:6:2513\n    at file:///<project>/sim/rheostat-3d.html:6:26143",
+          "url": "file:///<project>/sim/rheostat-3d.html"
+        }
+      ]
+    },
+    {
+      "old": "sim/anim-boat-crossing-3d.html",
+      "next": "experiments/boat-crossing-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "小船渡河三维物理模型",
+        "text": 540,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 5,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/electroscope-3d.html",
+      "next": "experiments/electroscope-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "验电器 3D · 实物质感 - TensorPhys",
+        "text": 138,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 14,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "TypeError: Failed to resolve module specifier 'innolab-assets/three/three.module.js'\n    at file:///<project>/sim/electroscope-3d.html:6:5930\n    at file:///<project>/sim/electroscope-3d.html:6:26608",
+          "url": "file:///<project>/sim/electroscope-3d.html"
+        }
+      ]
+    },
+    {
+      "old": "sim/innolab-boyles-law.html",
+      "next": "experiments/boyles-law/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "玻义耳定律 · 物理精确模拟 (等温·等压·等容)",
+        "text": 254,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 5,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/earth-magnetic-field.html",
+      "next": "experiments/earth-magnetic-field/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "地球磁场可视化 · 高中物理 - TensorPhys",
+        "text": 413,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 2,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Log.entryAdded",
+          "detail": "Access to image at 'file:///Users/grapevine/Documents/coding/threejs.org/examples/textures/planets/earth_atmos_2048.jpg' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+          "url": "file:///<project>/sim/earth-magnetic-field.html"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FAILED",
+          "url": "file:///Users/grapevine/Documents/coding/threejs.org/examples/textures/planets/earth_atmos_2048.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FAILED",
+          "url": "file:///Users/grapevine/Documents/coding/threejs.org/examples/textures/planets/earth_atmos_2048.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Access to image at 'file:///Users/grapevine/Documents/coding/threejs.org/examples/textures/planets/earth_specular_2048.jpg' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+          "url": "file:///<project>/sim/earth-magnetic-field.html"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FAILED",
+          "url": "file:///Users/grapevine/Documents/coding/threejs.org/examples/textures/planets/earth_specular_2048.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FAILED",
+          "url": "file:///Users/grapevine/Documents/coding/threejs.org/examples/textures/planets/earth_specular_2048.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Access to image at 'file:///Users/grapevine/Documents/coding/threejs.org/examples/textures/planets/earth_normal_2048.jpg' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+          "url": "file:///<project>/sim/earth-magnetic-field.html"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FAILED",
+          "url": "file:///Users/grapevine/Documents/coding/threejs.org/examples/textures/planets/earth_normal_2048.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FAILED",
+          "url": "file:///Users/grapevine/Documents/coding/threejs.org/examples/textures/planets/earth_normal_2048.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Access to image at 'file:///Users/grapevine/Documents/coding/threejs.org/examples/textures/planets/earth_clouds_1024.png' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+          "url": "file:///<project>/sim/earth-magnetic-field.html"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FAILED",
+          "url": "file:///Users/grapevine/Documents/coding/threejs.org/examples/textures/planets/earth_clouds_1024.png"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FAILED",
+          "url": "file:///Users/grapevine/Documents/coding/threejs.org/examples/textures/planets/earth_clouds_1024.png"
+        }
+      ]
+    }
+  ]
+}

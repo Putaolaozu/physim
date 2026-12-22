@@ -1,0 +1,62 @@
+[
+  {
+    "old": "sim/anim-mhd-generator.html",
+    "new": "experiments/mhd-generator/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-em-damping.html",
+    "new": "experiments/em-damping/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-rope-pull-boat.html",
+    "new": "experiments/rope-pull-boat/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-oblique-projectile-range-3d.html",
+    "new": "experiments/oblique-projectile-range-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-ac-generation.html",
+    "new": "experiments/ac-generation/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-rod-no-force.html",
+    "new": "experiments/rod-no-force/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-horizontal-circular-3d.html",
+    "new": "experiments/horizontal-circular-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-em-drive.html",
+    "new": "experiments/em-drive/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-vertical-circular-rod-3d.html",
+    "new": "experiments/vertical-circular-rod-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-ampere-force.html",
+    "new": "experiments/ampere-force/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/infinitesimal.html",
+    "new": "experiments/infinitesimal/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-charged-particle-trajectory.html",
+    "new": "experiments/charged-particle-trajectory/index.html",
+    "missing": []
+  }
+]

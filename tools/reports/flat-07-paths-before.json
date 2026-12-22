@@ -1,0 +1,62 @@
+[
+  {
+    "old": "sim/tray-balance-3d.html",
+    "new": "experiments/tray-balance-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-projectile-verify.html",
+    "new": "experiments/projectile-verify/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/geocentric-heliocentric.html",
+    "new": "experiments/geocentric-heliocentric/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-earth-magnetic-3d.html",
+    "new": "experiments/earth-magnetic-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-cathode-ray-tube.html",
+    "new": "experiments/cathode-ray-tube/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-multi-star.html",
+    "new": "experiments/multi-star/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/multimeter-3d.html",
+    "new": "experiments/multimeter-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/innolab-pendulum-nail-tension.html",
+    "new": "experiments/pendulum-nail-tension/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/innolab-conical-funnel-circular-motion.html",
+    "new": "experiments/conical-funnel-circular-motion/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/oil-film-grid.html",
+    "new": "experiments/oil-film-grid/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/innolab-conical-pendulum-3d.html",
+    "new": "experiments/conical-pendulum-3d-simulation/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/em-induction-interactive.html",
+    "new": "experiments/em-induction-interactive/index.html",
+    "missing": []
+  }
+]

@@ -1,0 +1,314 @@
+{
+  "mode": "after",
+  "batch": "10",
+  "results": [
+    {
+      "old": "hs/niudundiyingdinglv.html",
+      "next": "experiments/newtons-first-law/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "牛顿第一定律",
+        "text": 34,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 2,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap"
+        }
+      ]
+    },
+    {
+      "old": "hs/zhuijiyuxiangyu.html",
+      "next": "experiments/pursuit-and-meeting/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "追及相遇问题 - 高中物理可视化实验室",
+        "text": 2425,
+        "canvas": 3,
+        "svg": 1,
+        "buttons": 9,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "hs/jingtijiegou.html",
+      "next": "experiments/crystal-microstructure-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "3D晶体微观结构演示 — TensorPhys",
+        "text": 1716,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/experiments/crystal-microstructure-3d/audio/537b4gAX34yFgUXtDvk8A9.mp3"
+        }
+      ]
+    },
+    {
+      "old": "hs/ziyouluoti.html",
+      "next": "experiments/free-fall-motion/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "自由落体运动规律交互课件",
+        "text": 2768,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 8,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/assets/audio/tensorphys/hs/vendor/QtTfF67zZac9dEbsfVgsP5.mp3"
+        }
+      ]
+    },
+    {
+      "old": "hs/shenglachuan.html",
+      "next": "experiments/rope-pulled-boat/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "高中物理：绳拉船模型 - 全屏交互版",
+        "text": 2681,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 6,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught Error: Cannot find module 'core-js/modules/es.typed-array.html'",
+          "url": "file:///<project>/assets/js/tensorphys/hs/vendor/cnObWiSohGePYbyhB6LlQ.js"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/assets/audio/tensorphys/hs/vendor/EcAmT5Rps7gPYQe7nxxKVG.mp3"
+        }
+      ]
+    },
+    {
+      "old": "hs/tanhuangzhenzzulizhendong.html",
+      "next": "experiments/damped-spring-oscillator-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "弹簧振子3D动画 (增强版) — TensorPhys",
+        "text": 1896,
+        "canvas": 5,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "hs/fenziliyufenzishineng.html",
+      "next": "experiments/molecular-force-potential-energy/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "分子力与分子势能演示 — TensorPhys",
+        "text": 1863,
+        "canvas": 0,
+        "svg": 3,
+        "buttons": 3,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;700&display=swap"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;700&display=swap"
+        }
+      ]
+    },
+    {
+      "old": "hs/xianliudianlushiyan.html",
+      "next": "experiments/current-limiting-circuit/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "物理实验限流电路仿真",
+        "text": 3139,
+        "canvas": 7,
+        "svg": 1,
+        "buttons": 8,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/assets/audio/tensorphys/hs/vendor/9JUCuEiLXP7LFRT5RWrLdN.mp3"
+        }
+      ]
+    },
+    {
+      "old": "hs/qianshuibo.html",
+      "next": "experiments/shallow-water-solitons/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "KdV 浅水波孤立子演示",
+        "text": 2374,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 5,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught Error: Cannot find module 'core-js/modules/es.typed-array.html'",
+          "url": "file:///<project>/assets/js/tensorphys/hs/vendor/cnObWiSohGePYbyhB6LlQ.js"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/experiments/shallow-water-solitons/audio/xDLnBSLGtqk9V4qgPChY8B.mp3"
+        }
+      ]
+    },
+    {
+      "old": "hs/maierxunganshe.html",
+      "next": "experiments/michelson-interferometer/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "迈克尔逊干涉仪物理演示动画",
+        "text": 2632,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 6,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught Error: Cannot find module 'core-js/modules/es.typed-array.html'",
+          "url": "file:///<project>/assets/js/tensorphys/hs/vendor/cnObWiSohGePYbyhB6LlQ.js"
+        },
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught ReferenceError: p5 is not defined",
+          "url": "file:///<project>/experiments/michelson-interferometer/index-inline-1.js"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/experiments/michelson-interferometer/audio/BwVqMa757YNogG4YmhKGC3.mp3"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/fonts/tensorphys/hs/vendor/fonts/v7VrHkCWJVtJtoscIOXmdM.woff"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/fonts/tensorphys/hs/vendor/fonts/v7VrHkCWJVtJtoscIOXmdM.woff"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/fonts/tensorphys/hs/vendor/fonts/g9RhUNJ7TRnD7Lg8YtUg.woff"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/fonts/tensorphys/hs/vendor/fonts/g9RhUNJ7TRnD7Lg8YtUg.woff"
+        }
+      ]
+    },
+    {
+      "old": "hs/danbaisituxiang.html",
+      "next": "experiments/pendulum-quantity-graphs/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "高中物理：单摆模型与多物理量图像分析",
+        "text": 3050,
+        "canvas": 5,
+        "svg": 4,
+        "buttons": 4,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/experiments/pendulum-quantity-graphs/audio/2JkLvnJpcivKabW9MEPv2F.mp3"
+        }
+      ]
+    },
+    {
+      "old": "hs/zhubo.html",
+      "next": "experiments/wave-superposition-standing-waves/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "波的叠加与驻波 - 多波形对比 3D可视化",
+        "text": 3097,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    }
+  ]
+}

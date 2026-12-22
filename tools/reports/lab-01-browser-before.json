@@ -1,0 +1,278 @@
+{
+  "mode": "before",
+  "batch": "1",
+  "results": [
+    {
+      "old": "lab/1/13/142/index.html",
+      "next": "experiments/reference-frames/index.html",
+      "link": true,
+      "state": {
+        "title": "参考系 — TensorPhys 物理仿真实验室",
+        "text": 142,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 3,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/14/14/index.html",
+      "next": "experiments/pursuit-motion/index.html",
+      "link": true,
+      "state": {
+        "title": "追及问题动态模拟 — TensorPhys 物理仿真实验室",
+        "text": 200,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 5,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/1/14/15/index.html",
+      "next": "experiments/falling-roof-drops/index.html",
+      "link": true,
+      "state": {
+        "title": "屋檐水滴自由落体模拟 — TensorPhys 物理仿真实验室",
+        "text": 443,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/14/16/index.html",
+      "next": "experiments/vertical-throw-motion/index.html",
+      "link": true,
+      "state": {
+        "title": "上抛运动动态模拟课件 — TensorPhys 物理仿真实验室",
+        "text": 376,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/14/66/index.html",
+      "next": "experiments/free-fall-stroboscope/index.html",
+      "link": true,
+      "state": {
+        "title": "自由落体频闪照片类问题 — TensorPhys 物理仿真实验室",
+        "text": 234,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 4,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/14/104/index.html",
+      "next": "experiments/displacement-micro-elements/index.html",
+      "link": true,
+      "state": {
+        "title": "匀变速直线运动位移公式推导 (微元法) — TensorPhys 物理仿真实验室",
+        "text": 206,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 1,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/14/150/index.html",
+      "next": "experiments/photogate-velocity-acceleration-3d/index.html",
+      "link": true,
+      "state": {
+        "title": "3D演示光电门测量瞬时速度及加速度 — TensorPhys 物理仿真实验室",
+        "text": 182,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 5,
+        "inputs": 9,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/15/3/index-2.html",
+      "next": "experiments/force-composition-decomposition/history-index-2.html",
+      "link": false,
+      "state": {
+        "title": "此实验的 V1.0 历史版本｜Physim",
+        "text": 99,
+        "canvas": 0,
+        "svg": 0,
+        "buttons": 0,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/1/15/3/index.html",
+      "next": "experiments/force-composition-decomposition/index.html",
+      "link": true,
+      "state": {
+        "title": "力的合成与分解演示实验 — TensorPhys 物理仿真实验室",
+        "text": 369,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/15/3/index2.html",
+      "next": "experiments/force-composition-decomposition/history-index2.html",
+      "link": false,
+      "state": {
+        "title": "此实验的 V2.0 历史版本｜Physim",
+        "text": 99,
+        "canvas": 0,
+        "svg": 0,
+        "buttons": 0,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/1/15/22/index.html",
+      "next": "experiments/resultant-force-angle/index.html",
+      "link": true,
+      "state": {
+        "title": "分力与夹角关系(合力一定) — TensorPhys 物理仿真实验室",
+        "text": 264,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/15/23/index.html",
+      "next": "experiments/inclined-plane-forces/index.html",
+      "link": true,
+      "state": {
+        "title": "斜面上的物体受力分析 — TensorPhys 物理仿真实验室",
+        "text": 409,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 5,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/15/24/index.html",
+      "next": "experiments/vector-triangle-equilibrium/index.html",
+      "link": true,
+      "state": {
+        "title": "动态平衡问题之矢量三角形法 — TensorPhys 物理仿真实验室",
+        "text": 525,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/15/126/index.html",
+      "next": "experiments/table-deformation-magnification/index.html",
+      "link": true,
+      "state": {
+        "title": "放大法观察桌面的微小形变 — TensorPhys 物理仿真实验室",
+        "text": 217,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 2,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/16/30/index.html",
+      "next": "experiments/horizontal-conveyor/index.html",
+      "link": true,
+      "state": {
+        "title": "水平传送带模型 — TensorPhys 物理仿真实验室",
+        "text": 210,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 11,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/16/31/index.html",
+      "next": "experiments/inclined-conveyor/index.html",
+      "link": true,
+      "state": {
+        "title": "倾斜传送带模型仿真 — TensorPhys 物理仿真实验室",
+        "text": 196,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 7,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/16/164/index.html",
+      "next": "experiments/vertical-smooth-circular-track/index.html",
+      "link": true,
+      "state": {
+        "title": "竖直光滑圆轨道运动演示",
+        "text": 254,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
+<head><!--tp:⁡‍⁤‍⁡⁣⁠​--><script src="../../assets/js/experiment-ui.js"></script>
+<meta charset="utf-8"/><meta content="width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1" name="viewport"/><meta content="TensorPhys 高中物理「伽尔顿板」交互仿真，配合分子动理论的课堂演示与自主探究。" name="description"/><title>伽尔顿板 — TensorPhys 物理仿真实验室</title><script src="../../assets/vendor/js/tensorphys/lab/includes/matter/matter.min.js"></script><script src="../../assets/vendor/js/tensorphys/lab/includes/chart/chart.min.js"></script><link rel="stylesheet" href="index-style-1.css"><link rel="stylesheet" href="index-attributes.css">
+</head><body><div class="container"><div id="sim-section"><div id="matter-canvas-container"></div></div><div id="control-section"><h2>实验参数设置</h2><div class="panel-card"><div class="physim-inline-1">投放模式：</div><div class="mode-selector"><div class="mode-btn active" id="mode-bulk" data-physim-events="e1">批量释放 (闸门式)</div><div class="mode-btn" id="mode-stream" data-physim-events="e2">连续释放 (流式)</div></div><div class="control-item"><label>小球总数:</label> <input id="ball-slider" max="2000" min="100" type="range" value="400"/> <span id="ball-val" class="physim-inline-2">400</span></div><div class="action-btns"><button class="main-btn" id="start-btn" data-physim-events="e3">撤掉挡板并开始</button> <button class="main-btn" id="reset-btn" data-physim-events="e4">清空重置</button></div></div><div class="panel-card"><h2>统计直方图与拟合曲线</h2><div id="chart-wrapper"><canvas id="stat-chart"></canvas></div></div><div class="physim-inline-3"><strong>操作说明：</strong> 初始状态下橙色挡板完全封闭漏槽。点击“开始”后，挡板撤除，模拟真实重力条件下的随机散射过程。</div><div class="physim-inline-4"></div></div></div><script src="main.js"></script><link rel="stylesheet" href="index-style-2.css"><button id="tp-fs-btn" title="\u5168\u5c4f"><svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"></path></svg></button><script src="index-events.js"></script>
+</body>
+
+</html>

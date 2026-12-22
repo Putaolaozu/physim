@@ -1,0 +1,4 @@
+p5.js 1.4.0
+Source: https://www.npmjs.com/package/p5/v/1.4.0
+Distribution: https://cdn.jsdelivr.net/npm/p5@1.4.0/lib/p5.min.js
+License: LGPL-2.1 (see the library header and upstream license).

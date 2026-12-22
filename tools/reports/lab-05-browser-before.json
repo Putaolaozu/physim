@@ -1,0 +1,262 @@
+{
+  "mode": "before",
+  "batch": "5",
+  "results": [
+    {
+      "old": "lab/1/22/166/index.html",
+      "next": "experiments/six-ball-elastic-collision/index.html",
+      "link": true,
+      "state": {
+        "title": "六小球弹性碰撞动画演示",
+        "text": 94,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/1/23/9/index.html",
+      "next": "experiments/pendulum-period-factors/index.html",
+      "link": true,
+      "state": {
+        "title": "单摆周期公式影响因素动态演示实验 — TensorPhys 物理仿真实验室",
+        "text": 433,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 6,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/23/10/index.html",
+      "next": "experiments/horizontal-spring-oscillator/index.html",
+      "link": true,
+      "state": {
+        "title": "水平弹簧振子动态演示 — TensorPhys 物理仿真实验室",
+        "text": 633,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 7,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/23/11/index.html",
+      "next": "experiments/vertical-spring-oscillator/index.html",
+      "link": true,
+      "state": {
+        "title": "竖直弹簧振子动态演示 — TensorPhys 物理仿真实验室",
+        "text": 659,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 8,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/23/90/index.html",
+      "next": "experiments/spring-oscillator-investigation/index.html",
+      "link": true,
+      "state": {
+        "title": "弹簧振子探究实验室 — TensorPhys 物理仿真实验室",
+        "text": 268,
+        "canvas": 1,
+        "svg": 2,
+        "buttons": 7,
+        "inputs": 9,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/23/91/index.html",
+      "next": "experiments/forced-vibration-resonance/index.html",
+      "link": true,
+      "state": {
+        "title": "受迫振动与共振曲线 — TensorPhys 物理仿真实验室",
+        "text": 216,
+        "canvas": 0,
+        "svg": 3,
+        "buttons": 5,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/23/93/index.html",
+      "next": "experiments/frequency-and-amplitude/index.html",
+      "link": true,
+      "state": {
+        "title": "频率（音调）与振幅（响度） — TensorPhys 物理仿真实验室",
+        "text": 224,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 8,
+        "inputs": 5,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/23/120/index.html",
+      "next": "experiments/multiple-pendulums-3d/index.html",
+      "link": true,
+      "state": {
+        "title": "3D演示不同长度多单摆（单摆波与蛇摆） — TensorPhys 物理仿真实验室",
+        "text": 157,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/24/78/index.html",
+      "next": "experiments/wave-superposition/index.html",
+      "link": true,
+      "state": {
+        "title": "波的叠加 — TensorPhys 物理仿真实验室",
+        "text": 359,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 12,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/24/80/index.html",
+      "next": "experiments/wave-and-vibration-graphs/index.html",
+      "link": true,
+      "state": {
+        "title": "波形图与振动图像 — TensorPhys 物理仿真实验室",
+        "text": 239,
+        "canvas": 0,
+        "svg": 3,
+        "buttons": 5,
+        "inputs": 8,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/24/81/index.html",
+      "next": "experiments/waves-in-different-media/index.html",
+      "link": true,
+      "state": {
+        "title": "机械波在不同介质中的传播 — TensorPhys 物理仿真实验室",
+        "text": 343,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 5,
+        "inputs": 9,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/24/83/index.html",
+      "next": "experiments/water-wave-diffraction/index.html",
+      "link": true,
+      "state": {
+        "title": "波的衍射(仿真水波版) — TensorPhys 物理仿真实验室",
+        "text": 246,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 5,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/24/84/index.html",
+      "next": "experiments/wave-interference/index.html",
+      "link": true,
+      "state": {
+        "title": "波的干涉 — TensorPhys 物理仿真实验室",
+        "text": 241,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 12,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/24/84/index1.html",
+      "next": "experiments/wave-interference/history-index1.html",
+      "link": false,
+      "state": {
+        "title": "波源固定的第一版｜Physim",
+        "text": 93,
+        "canvas": 0,
+        "svg": 0,
+        "buttons": 0,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/1/24/92/index.html",
+      "next": "experiments/doppler-effect/index.html",
+      "link": true,
+      "state": {
+        "title": "多普勒效应 — TensorPhys 物理仿真实验室",
+        "text": 251,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/24/154/index.html",
+      "next": "experiments/sound-properties/index.html",
+      "link": true,
+      "state": {
+        "title": "声音的三要素演示",
+        "text": 84,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 2,
+        "inputs": 5,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    }
+  ]
+}

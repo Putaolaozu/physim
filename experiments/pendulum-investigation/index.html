@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="zh-CN">
+  
+  <meta
+    content="text/html;charset=utf-8"
+    http-equiv="content-type"
+  />
+  <head>
+    <!--tp:⁡‍⁤‍⁡⁣⁠​-->
+    
+    <meta charset="utf-8" />
+    <meta
+      content="width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1"
+      name="viewport"
+    />
+    <meta
+      content="TensorPhys 高中物理「单摆探究实验室」交互仿真，配合机械振动的课堂演示与自主探究。"
+      name="description"
+    />
+    <title>单摆探究实验室 — TensorPhys 物理仿真实验室</title>
+    <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="../../assets/css/experiment-ui.css">
+<script src="../../assets/js/experiment-ui.js"></script>
+</head>
+  <body>
+    <main>
+      <div id="display-area"><canvas id="simCanvas"></canvas></div>
+      <div id="controls">
+        <div id="stopwatch">
+          <div id="sw-time">0.00s</div>
+          <div class="sw-btns">
+            <button id="sw-start">启动</button>
+            <button class="secondary" id="sw-pause">暂停</button>
+            <button class="danger" id="sw-clear">清零</button>
+          </div>
+        </div>
+        <div class="control-section">
+          <h3>振动图像 (x-t)</h3>
+          <canvas id="graphCanvas"></canvas>
+        </div>
+        <div class="control-section">
+          <h3>实时分析看板</h3>
+          <table class="data-grid">
+            <tr>
+              <th>物理量</th>
+              <th>数值</th>
+              <th>方向</th>
+              <th>特征趋势</th>
+            </tr>
+            <tr>
+              <td>摆角 θ</td>
+              <td id="d-theta">0</td>
+              <td>-</td>
+              <td id="tr-theta">-</td>
+            </tr>
+            <tr>
+              <td>位移 x</td>
+              <td id="d-x">0</td>
+              <td id="dir-x">-</td>
+              <td id="tr-x">-</td>
+            </tr>
+            <tr>
+              <td>速度 v</td>
+              <td id="d-v">0</td>
+              <td id="dir-v">-</td>
+              <td id="tr-v">-</td>
+            </tr>
+            <tr>
+              <td>加速度 a</td>
+              <td id="d-a">0</td>
+              <td id="dir-a">-</td>
+              <td id="tr-a">-</td>
+            </tr>
+            <tr>
+              <td>回复力 F</td>
+              <td id="d-f">0</td>
+              <td id="dir-f">-</td>
+              <td id="tr-f">-</td>
+            </tr>
+          </table>
+          <div class="metric-grid">
+            <div>
+              理论周期: <span id="d-T" class="metric-value">0</span> s
+            </div>
+            <div>
+              运行时间: <span id="d-t" class="metric-value">0</span> s
+            </div>
+            <div>
+              动能 Ek: <span id="d-ek" class="metric-value">0</span> J
+            </div>
+            <div>
+              势能 Ep: <span id="d-ep" class="metric-value">0</span> J
+            </div>
+          </div>
+        </div>
+        <div class="control-section">
+          <h3>实验参数设置</h3>
+          <div class="input-item">
+            <label>摆长 L (m):</label>
+            <input
+              id="param-L"
+              max="5.0"
+              min="0.5"
+              step="0.1"
+              type="range"
+              value="2.0"
+            />
+            <span id="val-L">3.0</span>
+          </div>
+          <div class="input-item">
+            <label>重力 g (m/s²):</label>
+            <input
+              id="param-g"
+              max="20"
+              min="0"
+              step="0.1"
+              type="range"
+              value="9.8"
+            />
+            <span id="val-g">9.8</span>
+          </div>
+          <div class="input-item">
+            <label>球半径 R (px):</label>
+            <input
+              id="param-R"
+              max="40"
+              min="5"
+              step="1"
+              type="range"
+              value="10"
+            />
+            <span id="val-R">10</span>
+          </div>
+          <div class="input-item">
+            <label>阻尼系数 b:</label>
+            <input
+              id="param-b"
+              max="1"
+              min="0"
+              step="0.01"
+              type="range"
+              value="0"
+            />
+            <span id="val-b">0</span>
+          </div>
+          <div class="input-item">
+            <label>初始振幅 (°):</label>
+            <input
+              id="param-A"
+              max="90"
+              min="1"
+              step="1"
+              type="range"
+              value="7"
+            />
+            <span id="val-A">7</span>
+          </div>
+          <div class="input-item">
+            <label>球质量 m (kg):</label>
+            <input
+              id="param-m"
+              max="5.0"
+              min="0.1"
+              step="0.1"
+              type="range"
+              value="1.0"
+            />
+            <span id="val-m">1.0</span>
+          </div>
+        </div>
+        <div class="control-section">
+          <h3>仿真显示控制</h3>
+          <div class="compact-metric-grid">
+            <label><input id="show-disp" type="checkbox" /> 位移矢量</label>
+            <label><input id="show-vel" type="checkbox" /> 速度矢量</label>
+            <label><input id="show-res" type="checkbox" /> 回复力矢量</label>
+            <label><input id="show-forces" type="checkbox" /> 受力分析</label>
+          </div>
+          <div
+            class="btn-group simulation-buttons"
+           
+          >
+            <button id="btn-play">暂停</button>
+            <button class="secondary" id="btn-reset">重置</button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="main.js"></script>
+    <button
+      id="tp-fs-btn"
+     
+      title="全屏"
+    >
+      <svg
+        fill="none"
+        height="18"
+        stroke="currentColor"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="18"
+      >
+        <path
+          d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"
+        ></path>
+      </svg></button
+    >
+    <div class="experiment-attribution"></div>
+  </body>
+</html>

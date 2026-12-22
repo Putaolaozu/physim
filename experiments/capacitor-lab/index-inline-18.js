@@ -1,0 +1,1 @@
+!function(){"use strict";window.PhetioIDUtils={append:function(n,t){return n+"."+t},getComponentName:function(n){var t=n.lastIndexOf(".");return-1===t?n:n.substring(t+1,n.length)},getParentID:function(n){var t=n.lastIndexOf(".");return n.substring(0,t)}}}();

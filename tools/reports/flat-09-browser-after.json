@@ -1,0 +1,296 @@
+{
+  "mode": "after",
+  "batch": "9",
+  "results": [
+    {
+      "old": "hs/liduojie.html",
+      "next": "experiments/force-decomposition-solutions/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "力的分解：多解可能性演示",
+        "text": 88,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught Error: Cannot find module 'core-js/modules/es.typed-array.html'",
+          "url": "file:///<project>/assets/js/tensorphys/hs/vendor/cnObWiSohGePYbyhB6LlQ.js"
+        }
+      ]
+    },
+    {
+      "old": "hs/shiliangyuan.html",
+      "next": "experiments/vector-circle-exploration/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "高中物理 - 矢量圆 · 极限探索",
+        "text": 178,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 6,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught Error: Cannot find module 'core-js/modules/es.typed-array.html'",
+          "url": "file:///<project>/assets/js/tensorphys/hs/vendor/cnObWiSohGePYbyhB6LlQ.js"
+        }
+      ]
+    },
+    {
+      "old": "hs/chuansongdai.html",
+      "next": "experiments/inclined-belt-motion/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "倾斜传送带运动分析",
+        "text": 177,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 10,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/experiments/inclined-belt-motion/vendor/pLBZSeSqhxK6PVs925Luk7.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/experiments/inclined-belt-motion/vendor/pLBZSeSqhxK6PVs925Luk7.jpg"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/experiments/inclined-belt-motion/vendor/ZHvXYYPhDfVvjfz3U7p8TD.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/experiments/inclined-belt-motion/vendor/ZHvXYYPhDfVvjfz3U7p8TD.jpg"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/experiments/inclined-belt-motion/vendor/QjwDnkYvazD72AtYAeGWBL.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/experiments/inclined-belt-motion/vendor/QjwDnkYvazD72AtYAeGWBL.jpg"
+        }
+      ]
+    },
+    {
+      "old": "hs/shuzhishangpao.html",
+      "next": "experiments/vertical-upward-motion/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "竖直上抛运动 | 深色实验室",
+        "text": 241,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 7,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught Error: Cannot find module 'core-js/modules/es.typed-array.html'",
+          "url": "file:///<project>/assets/js/tensorphys/hs/vendor/cnObWiSohGePYbyhB6LlQ.js"
+        },
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught ReferenceError: p5 is not defined",
+          "url": "file:///<project>/experiments/vertical-upward-motion/index-inline-2.js"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/assets/audio/tensorphys/hs/vendor/SaKk94GWNUWxc9kKd5NsNb.mp3"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/assets/audio/tensorphys/hs/vendor/FBxNZjbnbcUt9TmFBHL5SW.mp3"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/assets/audio/tensorphys/hs/vendor/jPCqEyamdUckNKSHDuDn2X.mp3"
+        }
+      ]
+    },
+    {
+      "old": "hs/lixiangqitmoxing.html",
+      "next": "experiments/ideal-gas-molecules-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "理想气体分子模型 - 3D模拟",
+        "text": 1494,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught Error: Cannot find module 'core-js/modules/es.typed-array.html'",
+          "url": "file:///<project>/assets/js/tensorphys/hs/vendor/cnObWiSohGePYbyhB6LlQ.js"
+        }
+      ]
+    },
+    {
+      "old": "hs/shangpao.html",
+      "next": "experiments/upward-motion/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "上抛运动动态模拟课件",
+        "text": 422,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "hs/duolihecheng.html",
+      "next": "experiments/concurrent-force-vectors/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "共点力平衡 · 矢量合成仿真 -",
+        "text": 122,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 12,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "hs/lidehecheng.html",
+      "next": "experiments/two-force-composition/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "两力合成交互演示器 - 中心坐标系优化版",
+        "text": 504,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 7,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "hs/weiguanjieshi.html",
+      "next": "experiments/microscopic-gas-pressure/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "气体压强的微观解释 - 分子运动仿真",
+        "text": 296,
+        "canvas": 3,
+        "svg": 1,
+        "buttons": 2,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "hs/zengyuxianhanshu.html",
+      "next": "experiments/trigonometric-functions/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "三角函数可视化教学工具",
+        "text": 460,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 6,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "hs/maikesiweililun.html",
+      "next": "experiments/maxwell-electromagnetic-theory/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "麦克斯韦电磁场理论",
+        "text": 16,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 2,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "hs/qingganlianjietisuduguanxi.html",
+      "next": "experiments/light-rod-velocity-relation/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "轻杆连接体速度之间的关系",
+        "text": 16,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 2,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/experiments/light-rod-velocity-relation/vendor/aZgdwZKcFVE5qkhFt9FqkL.mp3"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/experiments/light-rod-velocity-relation/vendor/aZgdwZKcFVE5qkhFt9FqkL.mp3"
+        }
+      ]
+    }
+  ]
+}

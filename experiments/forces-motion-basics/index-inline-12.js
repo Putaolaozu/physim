@@ -1,0 +1,1 @@
+!function(e,t){"use strict";"function"==typeof define&&define.amd?define([],t):"object"==typeof module&&module.exports?module.exports=t():e.getVersionForBrand=t()}(this,function(){"use strict";return function(e,t){if("phet-io"===e){var n=t.indexOf("-");return n>=0?t.substring(0,n+1)+"phetio"+t.substring(n+1):t+"-phetio"}return t}});

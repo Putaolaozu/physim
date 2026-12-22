@@ -1,0 +1,125 @@
+{
+  "mode": "after",
+  "results": [
+    {
+      "name": "pendulum-investigation",
+      "link": true,
+      "catalogIssues": [],
+      "initial": {
+        "title": "单摆探究实验室 — TensorPhys 物理仿真实验室",
+        "present": true,
+        "canvases": [
+          [
+            756,
+            150
+          ],
+          [
+            731,
+            120
+          ]
+        ],
+        "scripts": [
+          "file:///<project>/assets/js/experiment-ui.js",
+          "file:///<project>/experiments/pendulum-investigation/main.js"
+        ],
+        "brokenImages": [],
+        "background": null
+      },
+      "loadIssues": [],
+      "actionResult": {
+        "toggled": true,
+        "length": "3",
+        "label": "3"
+      },
+      "fullscreen": true,
+      "actionError": null,
+      "actionIssues": []
+    },
+    {
+      "name": "total-internal-reflection",
+      "link": true,
+      "catalogIssues": [],
+      "initial": {
+        "title": "全反射演示实验 — TensorPhys 物理仿真实验室",
+        "present": true,
+        "canvases": [],
+        "scripts": [
+          "file:///<project>/assets/js/experiment-ui.js",
+          "file:///<project>/experiments/total-internal-reflection/main.js"
+        ],
+        "brokenImages": [],
+        "background": null
+      },
+      "loadIssues": [],
+      "actionResult": {
+        "previous": "30",
+        "critical": "40.5",
+        "svg": 10
+      },
+      "fullscreen": true,
+      "actionError": null,
+      "actionIssues": []
+    },
+    {
+      "name": "vernier-caliper",
+      "link": true,
+      "catalogIssues": [],
+      "initial": {
+        "title": "游标卡尺读数练习 — TensorPhys 物理仿真实验室",
+        "present": true,
+        "canvases": [],
+        "scripts": [
+          "file:///<project>/assets/js/experiment-ui.js",
+          "file:///<project>/experiments/vernier-caliper/main.js"
+        ],
+        "brokenImages": [],
+        "background": "url(\"file:///<project>/experiments/vernier-caliper/images/bg.png\")"
+      },
+      "loadIssues": [],
+      "actionResult": {
+        "counts": [
+          11,
+          21,
+          51
+        ],
+        "scale": true
+      },
+      "fullscreen": true,
+      "actionError": null,
+      "actionIssues": []
+    },
+    {
+      "name": "solar-system-3d",
+      "link": true,
+      "catalogIssues": [],
+      "initial": {
+        "title": "3D物理太阳系 — TensorPhys 物理仿真实验室",
+        "present": true,
+        "canvases": [
+          [
+            756,
+            469
+          ]
+        ],
+        "scripts": [
+          "file:///<project>/assets/js/experiment-ui.js",
+          "file:///<project>/assets/vendor/js/vendor/cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js",
+          "file:///<project>/assets/vendor/js/vendor/cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js",
+          "file:///<project>/experiments/solar-system-3d/main.js"
+        ],
+        "brokenImages": [],
+        "background": null
+      },
+      "loadIssues": [],
+      "actionResult": {
+        "three": true,
+        "loadingHidden": true,
+        "webgl": true,
+        "wheelHandled": true
+      },
+      "fullscreen": true,
+      "actionError": null,
+      "actionIssues": []
+    }
+  ]
+}

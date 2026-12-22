@@ -1,0 +1,286 @@
+{
+  "mode": "after",
+  "batch": "8",
+  "results": [
+    {
+      "old": "sim/anim-rod-in-field.html",
+      "next": "experiments/rod-in-field/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "导体棒在磁场中运动模拟（增强版）",
+        "text": 482,
+        "canvas": 3,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 5,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/innolab-rotating-disk-friction.html",
+      "next": "experiments/rotating-disk-friction/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "水平转盘上的物块圆周运动",
+        "text": 803,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/innolab-photoelectric-effect.html",
+      "next": "experiments/photoelectric-effect-simulation/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "光电效应虚拟仿真",
+        "text": 1298,
+        "canvas": 3,
+        "svg": 1,
+        "buttons": 5,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/innolab-equal-time-circle.html",
+      "next": "experiments/equal-time-circle/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "等时圆模型 3D 虚拟仿真",
+        "text": 1315,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 5,
+        "inputs": 7,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/innolab-rotating-hemisphere-bowl.html",
+      "next": "experiments/rotating-hemisphere-bowl/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "旋转半球陶罐中的物块",
+        "text": 1210,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 7,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/innolab-projectile-motion-3d.html",
+      "next": "experiments/projectile-motion-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "抛体运动 3D 虚拟仿真",
+        "text": 1248,
+        "canvas": 3,
+        "svg": 1,
+        "buttons": 8,
+        "inputs": 10,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/innolab-gravitational-constant-3d.html",
+      "next": "experiments/gravitational-constant-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "引力常量测量 3D 虚拟仿真",
+        "text": 943,
+        "canvas": 3,
+        "svg": 1,
+        "buttons": 5,
+        "inputs": 9,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/innolab-kepler-three-laws.html",
+      "next": "experiments/kepler-three-laws-simulation/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "开普勒三定律 · 交互演示",
+        "text": 236,
+        "canvas": 5,
+        "svg": 1,
+        "buttons": 8,
+        "inputs": 5,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Log.entryAdded",
+          "detail": "Access to image at 'file:///<project>/sim/innolab-assets/planets/mercury.jpg' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+          "url": "file:///<project>/experiments/kepler-three-laws-simulation/index.html"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FAILED",
+          "url": "file:///<project>/sim/innolab-assets/planets/mercury.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FAILED",
+          "url": "file:///<project>/sim/innolab-assets/planets/mercury.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Access to image at 'file:///<project>/sim/innolab-assets/planets/venus.jpg' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+          "url": "file:///<project>/experiments/kepler-three-laws-simulation/index.html"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FAILED",
+          "url": "file:///<project>/sim/innolab-assets/planets/venus.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FAILED",
+          "url": "file:///<project>/sim/innolab-assets/planets/venus.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Access to image at 'file:///<project>/sim/innolab-assets/planets/earth.jpg' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+          "url": "file:///<project>/experiments/kepler-three-laws-simulation/index.html"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FAILED",
+          "url": "file:///<project>/sim/innolab-assets/planets/earth.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FAILED",
+          "url": "file:///<project>/sim/innolab-assets/planets/earth.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Access to image at 'file:///<project>/sim/innolab-assets/planets/mars.jpg' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+          "url": "file:///<project>/experiments/kepler-three-laws-simulation/index.html"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FAILED",
+          "url": "file:///<project>/sim/innolab-assets/planets/mars.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FAILED",
+          "url": "file:///<project>/sim/innolab-assets/planets/mars.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Access to image at 'file:///<project>/sim/innolab-assets/planets/jupiter.jpg' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+          "url": "file:///<project>/experiments/kepler-three-laws-simulation/index.html"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FAILED",
+          "url": "file:///<project>/sim/innolab-assets/planets/jupiter.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FAILED",
+          "url": "file:///<project>/sim/innolab-assets/planets/jupiter.jpg"
+        }
+      ]
+    },
+    {
+      "old": "sim/anim-projectile-pk.html",
+      "next": "experiments/projectile-pk/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "平抛运动 - 物理教学动画",
+        "text": 244,
+        "canvas": 5,
+        "svg": 1,
+        "buttons": 14,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/lorentz-apparatus-3d.html",
+      "next": "experiments/lorentz-apparatus-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "洛伦兹力演示仪 3D · 圆周与螺旋运动 - TensorPhys",
+        "text": 830,
+        "canvas": 2,
+        "svg": 2,
+        "buttons": 72,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "hs/liangyijia.html",
+      "next": "experiments/clothesline-force-vectors/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "晾衣绳模型：受力矢量合成分析",
+        "text": 254,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 7,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "hs/xiaoqiuxialuokuaiman.html",
+      "next": "experiments/balls-on-smooth-rod/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "二十球沿光滑倾斜杆下滑 (杆顶小球减半 + 个人信息)",
+        "text": 161,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    }
+  ]
+}

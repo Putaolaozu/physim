@@ -1,0 +1,62 @@
+[
+  {
+    "old": "sim/innolab-ggb-runner6761.html",
+    "new": "experiments/geogebra-offline-notice-6761/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/innolab-ggb-runner99ed.html",
+    "new": "experiments/geogebra-offline-notice-99ed/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/innolab-ggb-runnerc155.html",
+    "new": "experiments/geogebra-offline-notice-c155/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/innolab-satellite-subpoint-track.html",
+    "new": "experiments/satellite-subpoint-track/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/innolab-geosynchronous-analemma.html",
+    "new": "experiments/geosynchronous-analemma/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/strobe-water-drops.html",
+    "new": "experiments/strobe-water-drops/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-binary-star.html",
+    "new": "experiments/binary-star/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-hall-effect.html",
+    "new": "experiments/hall-effect/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-celestial-motion.html",
+    "new": "experiments/celestial-motion/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-straight-wire-field.html",
+    "new": "experiments/straight-wire-field/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-quasi-projectile-3d.html",
+    "new": "experiments/quasi-projectile-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-satellite-rendezvous.html",
+    "new": "experiments/satellite-rendezvous/index.html",
+    "missing": []
+  }
+]

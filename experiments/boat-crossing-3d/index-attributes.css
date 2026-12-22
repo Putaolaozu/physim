@@ -1,0 +1,12 @@
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-1 {display:inline;font-weight:400}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-2 {display:inline;font-weight:400}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-3 {margin-top:10px}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-4 {color:#e67e22;font-size:12px;display:none;margin-top:5px;font-weight:700}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-5 {display:inline;font-weight:400}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-6 {margin-top:10px;font-size:13px}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-7 {background:red}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-8 {background:#00f}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-9 {background:#0f0}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-10 {padding-left:20px;margin-top:5px}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-11 {position:absolute;left:-99999px;top:-99999px;opacity:0;pointer-events:none;width:1px;height:1px}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-12 {position:fixed;bottom:0;left:0;right:0;text-align:center;padding:4px 0;font-size:12px;color:rgba(136,146,164,.6);pointer-events:auto;z-index:9997}

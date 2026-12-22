@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta content="text/html;charset=utf-8" http-equiv="content-type" />
+  <head>
+    <!--tp:⁡‍⁤‍⁡⁣⁠​-->
+    <meta charset="utf-8" />
+    <meta
+      content="width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1"
+      name="viewport"
+    />
+    <meta
+      content="TensorPhys 高中物理「全反射演示实验」交互仿真，配合几何光学的课堂演示与自主探究。"
+      name="description"
+    />
+    <title>全反射演示实验 — TensorPhys 物理仿真实验室</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="../../assets/css/experiment-ui.css" />
+    <script src="../../assets/js/experiment-ui.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <section class="display">
+        <svg id="svg-canvas" viewBox="0 0 400 400">
+          <rect
+            fill="#eef"
+            height="200"
+            id="bg-top"
+            width="400"
+            x="0"
+            y="0"
+          ></rect>
+          <rect
+            fill="#fff"
+            height="200"
+            id="bg-bottom"
+            width="400"
+            x="0"
+            y="200"
+          ></rect>
+          <line
+            stroke="#333"
+            stroke-width="2"
+            x1="0"
+            x2="400"
+            y1="200"
+            y2="200"
+          ></line>
+          <line
+            stroke="#999"
+            stroke-dasharray="5,5"
+            x1="200"
+            x2="200"
+            y1="0"
+            y2="400"
+          ></line>
+          <g id="angle-markers">
+            <path fill="none" id="arc-in" stroke="#666" stroke-width="1"></path>
+            <path
+              fill="none"
+              id="arc-tra"
+              stroke="#666"
+              stroke-width="1"
+            ></path>
+            <text class="angle-label" id="txt-theta1"></text>
+            <text class="angle-label" id="txt-theta2"></text>
+          </g>
+          <path d="" fill="none" id="ray-in" stroke-width="3"></path>
+          <path d="" fill="none" id="ray-ref" stroke-width="3"></path>
+          <path d="" fill="none" id="ray-tra" stroke-width="3"></path>
+          <text font-size="12" font-weight="bold" x="10" y="25">介质 1</text>
+          <text font-size="12" font-weight="bold" x="10" y="385">介质 2</text>
+        </svg>
+      </section>
+      <section class="controls">
+        <h2>全反射实验控制台</h2>
+        <div class="control-item">
+          <label>光源颜色 (观察色散差异)</label>
+          <div class="color-picker" id="colorPicker">
+            <div
+              class="c-btn active light-red"
+              data-color="#FF0000"
+              data-offset="-0.06"
+              title="红光"
+            ></div>
+            <div
+              class="c-btn light-green"
+              data-color="#00FF00"
+              data-offset="0.00"
+              title="绿光"
+            ></div>
+            <div
+              class="c-btn light-blue"
+              data-color="#0055FF"
+              data-offset="0.06"
+              title="蓝光"
+            ></div>
+            <div
+              class="c-btn light-violet"
+              data-color="#AA00FF"
+              data-offset="0.12"
+              title="紫光"
+            ></div>
+          </div>
+        </div>
+        <div class="control-item">
+          <label
+            >介质1 折射率 n<sub>1</sub>
+            <span class="value-tag" id="val-n1">1.60</span></label
+          >
+          <input
+            id="n1"
+            max="2.4"
+            min="1.0"
+            step="0.01"
+            type="range"
+            value="1.60"
+          />
+        </div>
+        <div class="control-item">
+          <label
+            >介质2 折射率 n<sub>2</sub>
+            <span class="value-tag" id="val-n2">1.00</span></label
+          >
+          <input
+            id="n2"
+            max="2.4"
+            min="1.0"
+            step="0.01"
+            type="range"
+            value="1.00"
+          />
+        </div>
+        <div class="control-item">
+          <label
+            >入射角 θ<sub
+              >1 <span class="value-tag" id="val-theta1">30.0°</span></sub
+            ></label
+          >
+          <input
+            id="theta1"
+            max="89.5"
+            min="0"
+            step="0.1"
+            type="range"
+            value="30.0"
+          />
+        </div>
+        <div class="control-item checkbox-group">
+          <input id="showLabels" type="checkbox" />
+          <label for="showLabels" class="inline-label">显示角度标记</label>
+        </div>
+        <div class="btn-group">
+          <button id="drawBtn">🖊 动态绘出光线</button>
+          <button id="criticalBtn">跳转到临界角</button>
+        </div>
+        <div class="info-card">
+          <div>
+            当前色温实际 n<sub>1</sub>:
+            <span id="real-n1" class="bold-text">1.60</span>
+          </div>
+          <div>临界角 C: <span id="calc-c">38.7°</span></div>
+          <div>折射角 θ<sub>2</sub>: <span id="calc-theta2">53.1°</span></div>
+          <div id="status-text" class="reflection-status">
+            状态: 正在发生折射
+          </div>
+        </div>
+        <script src="main.js"></script>
+      </section>
+    </div>
+    <button id="tp-fs-btn" title="全屏">
+      <svg
+        fill="none"
+        height="18"
+        stroke="currentColor"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="18"
+      >
+        <path
+          d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"
+        ></path>
+      </svg>
+    </button>
+  </body>
+</html>

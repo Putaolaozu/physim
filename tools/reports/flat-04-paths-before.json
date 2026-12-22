@@ -1,0 +1,62 @@
+[
+  {
+    "old": "sim/anim-centripetal-force-factors.html",
+    "new": "experiments/centripetal-force-factors-simulation/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/gas-pressure.html",
+    "new": "experiments/gas-pressure/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/vernier-caliper-3d.html",
+    "new": "experiments/vernier-caliper-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/charged-particle-magnetic.html",
+    "new": "experiments/charged-particle-magnetic/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-induced-current-direction.html",
+    "new": "experiments/induced-current-direction/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-projectile-3d.html",
+    "new": "experiments/projectile-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-binary-star-system.html",
+    "new": "experiments/binary-star-system/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-wax-block-motion.html",
+    "new": "experiments/wax-block-motion-simulation/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-ampere-force-factors.html",
+    "new": "experiments/ampere-force-factors/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/force-composition.html",
+    "new": "experiments/force-composition/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/stopwatch-3d.html",
+    "new": "experiments/stopwatch-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/force-composition-psl.html",
+    "new": "experiments/force-composition-psl/index.html",
+    "missing": []
+  }
+]

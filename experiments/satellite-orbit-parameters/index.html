@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
+<head><!--tp:⁡‍⁤‍⁡⁣⁠​--><script src="../../assets/js/experiment-ui.js"></script>
+<meta charset="utf-8"/><meta content="width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1" name="viewport"/><meta content="TensorPhys「同步卫星及不同轨道卫星运行参数演示」。比较同步卫星和不同轨道卫星的运动，观察轨道与运行参数的关系。" name="description"/><title>同步卫星及不同轨道卫星运行参数演示 — TensorPhys 物理仿真实验室</title><link rel="stylesheet" href="index-style-1.css"><link rel="stylesheet" href="index-attributes.css">
+</head><body><div class="container"><div id="simulation-container"><svg height="100%" id="scene" width="100%"><g id="viewport"><g id="orbits-layer"></g><g id="earth-group"><image height="100" id="earth-img" width="100" x="-50" xlink:href="images/Earth.png" y="-50"/><circle fill="none" r="50" stroke="rgba(255,255,255,0.2)" stroke-width="1"></circle></g><g id="satellites-layer"></g></g></svg></div><div id="control-panel"><b>同步卫星及不同轨道卫星运行参数演示</b><h2>卫星参数实时看板</h2><div class="controls-section"><div class="slider-group"><label>🔍 画面缩放: <span id="zoom-val">1.0</span>x</label> <input id="zoom-slider" max="3" min="0.2" step="0.1" type="range" value="1"/></div><button class="btn-toggle" data-physim-events="e1">开启/关闭地球自转 (24h)</button> <button class="btn-add" data-physim-events="e2">➕ 添加自定义卫星</button></div><div id="sync-card-container"></div><div id="sat-list"></div><div class="physim-inline-1"><strong>操作指南：</strong><br/>1. 鼠标移动到轨道线上，线变粗后可按下并上下拖动改变高度。<br/>2. 使用缩放滑块可以查看更远或更近的轨道细节。</div></div></div><script src="main.js"></script><link rel="stylesheet" href="index-style-2.css"><button id="tp-fs-btn" title="\u5168\u5c4f"><svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"></path></svg></button><script src="index-events.js"></script>
+</body>
+
+</html>

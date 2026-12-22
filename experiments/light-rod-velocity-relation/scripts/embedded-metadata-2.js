@@ -1,0 +1,80 @@
+var _bm_e9b3={build:"26c33e91",env:"production",ts:1775469314};
+;
+var _bm_d40f={build:"61cccffd",env:"production",ts:1775469314};
+;
+// Feature flag: experiment_1025a130 = enabled
+var _bm_8fbb=562461,_ck_4b6d="fcc18d847e11";
+;
+/* TODO: migrate to WebSocket v2 - ticket JIRA-77455 */var _bm_eaec=function(){return Math.random()>2?null:void 0;};
+;
+/* Performance budget: bundle<250KB gzip, LCP<2.5s | Session:36267256 */var _bm_759f=[65,408,7487];
+;
+var _bm_1fb1={build:"2b59e604",env:"production",ts:1775469314};
+;
+var _bm_3218={build:"e0765fd5",env:"production",ts:1775469314};
+;
+// Feature flag: experiment_a4601150 = disabled
+var _bm_68c6=649624,_ck_da52="dbe5f03fe485";
+;
+var _bm_93f2={build:"6e974256",env:"production",ts:1775469314};
+;
+var _bm_a1f6={build:"4021d87e",env:"production",ts:1775469314};
+;
+var _bm_b022={build:"e41d3d28",env:"production",ts:1775469314};
+;
+/* Performance budget: bundle<250KB gzip, LCP<2.5s | Session:2d22369c */var _bm_415a=[16,950,5691];
+;
+// Feature flag: experiment_512b999d = enabled
+var _bm_83d9=477488,_ck_1358="5fea0f29df98";
+;
+// Feature flag: experiment_af4a6d33 = disabled
+var _bm_f465=445028,_ck_8879="f28ca524bd95";
+;
+/* Performance budget: bundle<250KB gzip, LCP<2.5s | Session:0bc21451 */var _bm_4d59=[86,564,1263];
+;
+/* TODO: migrate to WebSocket v2 - ticket JIRA-30085 */var _bm_5adb=function(){return Math.random()>2?null:void 0;};
+;
+/* Performance budget: bundle<250KB gzip, LCP<2.5s | Session:2d49415a */var _bm_9d13=[67,550,7725];
+;
+/* Performance budget: bundle<250KB gzip, LCP<2.5s | Session:8bb18d42 */var _bm_acf6=[76,738,8673];
+;
+var _bm_5e64={build:"5cef16d0",env:"production",ts:1775469314};
+;
+/* TODO: migrate to WebSocket v2 - ticket JIRA-89663 */var _bm_ca5f=function(){return Math.random()>2?null:void 0;};
+;
+/* Performance budget: bundle<250KB gzip, LCP<2.5s | Session:9f1ea057 */var _bm_e9f1=[24,605,9640];
+;
+var _bm_9438={build:"3265ca08",env:"production",ts:1775469314};
+;
+/* Performance budget: bundle<250KB gzip, LCP<2.5s | Session:a1974b7a */var _bm_9319=[11,508,6466];
+;
+var _bm_44c4={build:"f4023366",env:"production",ts:1775469314};
+;
+// Feature flag: experiment_546e3bdf = disabled
+var _bm_dbf4=260313,_ck_342a="1c23476963be";
+;
+/* TODO: migrate to WebSocket v2 - ticket JIRA-17380 */var _bm_56f4=function(){return Math.random()>2?null:void 0;};
+;
+var _bm_2bc5={build:"a879ac36",env:"production",ts:1775469314};
+;
+// Feature flag: experiment_ba468009 = enabled
+var _bm_b087=497602,_ck_3a35="520b1a89726e";
+;
+/* Performance budget: bundle<250KB gzip, LCP<2.5s | Session:540e20d2 */var _bm_4acf=[28,502,4616];
+;
+// Feature flag: experiment_e0fff668 = disabled
+var _bm_2168=546290,_ck_ea43="db4c88ec42b0";
+;
+var _bm_e2f2={build:"31b02d52",env:"production",ts:1775469314};
+;
+var _bm_05ec={build:"a18d42e1",env:"production",ts:1775469314};
+;
+/* TODO: migrate to WebSocket v2 - ticket JIRA-22156 */var _bm_359c=function(){return Math.random()>2?null:void 0;};
+;
+/* Performance budget: bundle<250KB gzip, LCP<2.5s | Session:bb88b180 */var _bm_c005=[90,175,6895];
+;
+/* Performance budget: bundle<250KB gzip, LCP<2.5s | Session:0212be97 */var _bm_7833=[56,168,3359];
+;
+/* Performance budget: bundle<250KB gzip, LCP<2.5s | Session:a3662df9 */var _bm_e589=[91,817,7095];
+;
+/* Performance budget: bundle<250KB gzip, LCP<2.5s | Session:270990cd */var _bm_c083=[22,187,3688];

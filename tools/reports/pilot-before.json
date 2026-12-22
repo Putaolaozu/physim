@@ -1,0 +1,156 @@
+{
+  "mode": "before",
+  "results": [
+    {
+      "name": "pendulum-investigation",
+      "link": true,
+      "catalogIssues": [],
+      "initial": {
+        "title": "单摆探究实验室 — TensorPhys 物理仿真实验室",
+        "present": true,
+        "canvases": [
+          [
+            756,
+            150
+          ],
+          [
+            731,
+            120
+          ]
+        ],
+        "scripts": [
+          "file:///<project>/assets/js/tensorphys/lab/1/23/89/index.js"
+        ],
+        "brokenImages": [],
+        "background": null
+      },
+      "loadIssues": [],
+      "actionResult": {
+        "toggled": true,
+        "length": "3",
+        "label": "3"
+      },
+      "actionError": null,
+      "actionIssues": [],
+      "historyLink": null
+    },
+    {
+      "name": "total-internal-reflection",
+      "link": true,
+      "catalogIssues": [],
+      "initial": {
+        "title": "全反射演示实验 — TensorPhys 物理仿真实验室",
+        "present": true,
+        "canvases": [],
+        "scripts": [
+          "file:///<project>/assets/js/tensorphys/lab/3/33/74/index.js"
+        ],
+        "brokenImages": [],
+        "background": null
+      },
+      "loadIssues": [],
+      "actionResult": {
+        "previous": "30",
+        "critical": "40.5",
+        "svg": 10
+      },
+      "actionError": null,
+      "actionIssues": [],
+      "historyLink": null
+    },
+    {
+      "name": "vernier-caliper",
+      "link": true,
+      "catalogIssues": [],
+      "initial": {
+        "title": "游标卡尺读数练习 — TensorPhys 物理仿真实验室",
+        "present": true,
+        "canvases": [],
+        "scripts": [
+          "file:///<project>/assets/js/tensorphys/lab/8/46/12/index.js"
+        ],
+        "brokenImages": [],
+        "background": "url(\"file:///<project>/lab/8/46/12/bg.png\")"
+      },
+      "loadIssues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/lab/8/46/12/bg.png"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/lab/8/46/12/bg.png"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/lab/8/46/12/bg-9.png"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/lab/8/46/12/bg-9.png"
+        }
+      ],
+      "actionResult": {
+        "counts": [
+          11,
+          21,
+          51
+        ],
+        "scale": true
+      },
+      "actionError": null,
+      "actionIssues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/lab/8/46/12/bg-49.png"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/lab/8/46/12/bg-49.png"
+        }
+      ],
+      "historyLink": {
+        "loaded": true,
+        "issues": []
+      }
+    },
+    {
+      "name": "solar-system-3d",
+      "link": true,
+      "catalogIssues": [],
+      "initial": {
+        "title": "3D物理太阳系 — TensorPhys 物理仿真实验室",
+        "present": true,
+        "canvases": [
+          [
+            756,
+            469
+          ]
+        ],
+        "scripts": [
+          "file:///<project>/assets/js/vendor/cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js",
+          "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js",
+          "file:///<project>/assets/js/tensorphys/lab/1/20/34/index.js"
+        ],
+        "brokenImages": [],
+        "background": null
+      },
+      "loadIssues": [],
+      "actionResult": {
+        "three": true,
+        "loadingHidden": true,
+        "webgl": true,
+        "wheelHandled": true
+      },
+      "actionError": null,
+      "actionIssues": [],
+      "historyLink": null
+    }
+  ]
+}

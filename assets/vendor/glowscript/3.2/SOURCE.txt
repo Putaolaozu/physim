@@ -1,0 +1,3 @@
+GlowScript 3.2 runtime and interface resources
+Source: https://github.com/vpython/glowscript
+License: LICENSE.txt (see also license headers in bundled files)

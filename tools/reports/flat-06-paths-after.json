@@ -1,0 +1,62 @@
+[
+  {
+    "old": "sim/force-balance.html",
+    "new": "experiments/force-balance/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/ticker-timer-3d.html",
+    "new": "experiments/ticker-timer-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-kepler-laws.html",
+    "new": "experiments/kepler-laws/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-boat-crossing.html",
+    "new": "experiments/boat-crossing/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/ammeter-voltmeter-3d.html",
+    "new": "experiments/ammeter-voltmeter-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-newton-cannon.html",
+    "new": "experiments/newton-cannon/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/innolab-newton-cannon.html",
+    "new": "experiments/newton-cannon-simulation/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/micrometer-3d.html",
+    "new": "experiments/micrometer-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/projectile-motion.html",
+    "new": "experiments/projectile-motion/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/satellite-orbit.html",
+    "new": "experiments/satellite-orbit/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/stopwatch.html",
+    "new": "experiments/stopwatch/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/satellite.html",
+    "new": "experiments/satellite/index.html",
+    "missing": []
+  }
+]

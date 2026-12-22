@@ -1,0 +1,228 @@
+{
+  "mode": "after",
+  "batch": "6",
+  "results": [
+    {
+      "old": "sim/force-balance.html",
+      "next": "experiments/force-balance/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "探究二力平衡的条件 - TensorPhys",
+        "text": 239,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 10,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "sim/ticker-timer-3d.html",
+      "next": "experiments/ticker-timer-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "电磁打点计时器 3D · 实物质感 - TensorPhys",
+        "text": 151,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 16,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught (in promise) TypeError: Failed to resolve module specifier 'innolab-assets/three/three.module.js'. The base URL is about:blank because import() is called from a CORS-cross-origin script.",
+          "url": "file:///<project>/experiments/ticker-timer-3d/index-inline-1.js"
+        }
+      ]
+    },
+    {
+      "old": "sim/anim-kepler-laws.html",
+      "next": "experiments/kepler-laws/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "开普勒三定律完整演示",
+        "text": 1029,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/anim-boat-crossing.html",
+      "next": "experiments/boat-crossing/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "高中物理 · 小船渡河交互仿真",
+        "text": 227,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 7,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/ammeter-voltmeter-3d.html",
+      "next": "experiments/ammeter-voltmeter-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "电流表与电压表 3D · 实物质感 - TensorPhys",
+        "text": 132,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 15,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught (in promise) TypeError: Failed to resolve module specifier 'innolab-assets/three/three.module.js'. The base URL is about:blank because import() is called from a CORS-cross-origin script.",
+          "url": "file:///<project>/experiments/ammeter-voltmeter-3d/index-inline-1.js"
+        }
+      ]
+    },
+    {
+      "old": "sim/anim-newton-cannon.html",
+      "next": "experiments/newton-cannon/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "牛顿大炮思想实验",
+        "text": 749,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/innolab-newton-cannon.html",
+      "next": "experiments/newton-cannon-simulation/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "牛顿大炮思想实验",
+        "text": 749,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/micrometer-3d.html",
+      "next": "experiments/micrometer-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "螺旋测微器 3D · 实物质感 - TensorPhys",
+        "text": 139,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 13,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught (in promise) TypeError: Failed to resolve module specifier 'innolab-assets/three/three.module.js'. The base URL is about:blank because import() is called from a CORS-cross-origin script.",
+          "url": "file:///<project>/experiments/micrometer-3d/index-inline-1.js"
+        }
+      ]
+    },
+    {
+      "old": "sim/projectile-motion.html",
+      "next": "experiments/projectile-motion/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "物理虚拟实验：抛体运动",
+        "text": 238,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 7,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/satellite-orbit.html",
+      "next": "experiments/satellite-orbit/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "卫星变轨仿真 - TensorPhys",
+        "text": 353,
+        "canvas": 2,
+        "svg": 7,
+        "buttons": 11,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "sim/stopwatch.html",
+      "next": "experiments/stopwatch/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "机械停表读数教学 - 最终完善版",
+        "text": 727,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 9,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "sim/satellite.html",
+      "next": "experiments/satellite/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "人造卫星轨道演示 · 高中物理 - TensorPhys",
+        "text": 403,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 8,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    }
+  ]
+}

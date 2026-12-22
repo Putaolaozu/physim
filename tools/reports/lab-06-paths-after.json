@@ -1,0 +1,87 @@
+[
+  {
+    "old": "lab/2/25/18/index.html",
+    "new": "experiments/charged-particle-electric-deflection/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/25/94/index.html",
+    "new": "experiments/electric-field-lines-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/25/101/index.html",
+    "new": "experiments/oscilloscope-principle-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/25/102/index.html",
+    "new": "experiments/oscilloscope-usage/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/25/109/index.html",
+    "new": "experiments/cyclotron-principle/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/25/114/index.html",
+    "new": "experiments/equipotential-surfaces-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/25/151/index.html",
+    "new": "experiments/electrostatic-induction/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/26/17/index.html",
+    "new": "experiments/velocity-selector-trajectory/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/26/20/index.html",
+    "new": "experiments/particle-bounded-magnetic-field/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/26/21/index.html",
+    "new": "experiments/particle-helical-motion-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/26/28/index.html",
+    "new": "experiments/particle-circular-field-v2/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/26/28/index1.html",
+    "new": "experiments/particle-circular-field-v2/history-index1.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/26/29/index.html",
+    "new": "experiments/particle-circular-field-simulation-v2/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/26/29/index2.html",
+    "new": "experiments/particle-circular-field-simulation-v2/history-index2.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/26/32/index.html",
+    "new": "experiments/velocity-selector-combined-fields/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/26/48/index.html",
+    "new": "experiments/rotating-circle-model/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/26/49/index.html",
+    "new": "experiments/rotating-circle-custom-barriers/index.html",
+    "missing": []
+  }
+]

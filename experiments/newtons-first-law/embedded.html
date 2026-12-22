@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>牛顿第一定律 - 伽利略理想实验</title>
+    <script src="../../assets/vendor/js/tensorphys/sim/innolab-assets/tailwind/tailwind.min.js"></script>
+    <script src="embedded-inline-1.js"></script>
+    <link rel="stylesheet" href="embedded-style-1.css">
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 bg-physics rounded-lg flex items-center justify-center text-white font-bold">N</div>
+                <h1 class="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-physics-dark to-physics">牛顿第一定律</h1>
+            </div>
+            <div class="text-sm text-slate-500 hidden sm:block">高中物理必修一 · 伽利略理想实验</div>
+        </div>
+    </nav>
+
+    <main class="flex-grow container mx-auto px-4 py-8 flex flex-col lg:flex-row gap-8">
+        
+        <!-- 左侧：实验演示区 -->
+        <div class="flex-grow lg:w-2/3 flex flex-col gap-4">
+            <div class="relative bg-white rounded-2xl shadow-lg overflow-hidden border border-slate-100">
+                <!-- 状态标签 -->
+                <div class="absolute top-4 left-4 z-10 flex gap-2">
+                    <span id="status-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-600 transition-colors duration-300">
+                        准备就绪
+                    </span>
+                </div>
+
+                <!-- 数据显示 -->
+                <div class="absolute top-4 right-4 z-10 flex flex-col items-end gap-1 text-sm font-mono">
+                    <div class="bg-white/80 backdrop-blur px-3 py-1 rounded-lg shadow-sm border border-slate-100">
+                        速度: <span id="speed-display" class="text-physics-dark font-bold">0.00</span> m/s
+                    </div>
+                    <div class="bg-white/80 backdrop-blur px-3 py-1 rounded-lg shadow-sm border border-slate-100">
+                        位移: <span id="distance-display" class="text-physics-dark font-bold">0.00</span> m
+                    </div>
+                </div>
+
+                <!-- Canvas 画布 -->
+                <div class="canvas-container w-full h-[400px] bg-slate-50 relative">
+                    <canvas id="simCanvas" class="w-full h-full block"></canvas>
+                    
+                    <!-- 提示文字覆盖层 -->
+                    <div id="message-overlay" class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-0 transition-opacity duration-500">
+                        <div class="bg-black/70 text-white px-6 py-3 rounded-xl backdrop-blur-md transform translate-y-[-20px]">
+                            <p class="text-lg font-medium">✨ 阻力为零，物体将永远运动下去</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 实验原理说明 -->
+            <div class="bg-white rounded-2xl shadow-sm p-6 border border-slate-100">
+                <h3 class="text-lg font-bold text-slate-800 mb-3 flex items-center gap-2">
+                    <svg class="w-5 h-5 text-physics" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                    实验原理
+                </h3>
+                <p class="text-slate-600 leading-relaxed text-sm">
+                    伽利略通过实验发现：水平面越光滑，小球滑行的距离越远。他推论：如果表面<span class="font-bold text-physics-dark">绝对光滑</span>，物体受到的阻力为零，它的速度将不会减慢，将以恒定速度<span class="font-bold text-physics-dark">永远运动下去</span>。这推翻了亚里士多德"力是维持物体运动原因"的观点。
+                </p>
+            </div>
+        </div>
+
+        <!-- 右侧：控制面板 -->
+        <div class="lg:w-1/3 flex flex-col gap-6">
+            <div class="glass-panel rounded-2xl p-6 shadow-lg sticky top-24">
+                <h2 class="text-xl font-bold text-slate-800 mb-6">实验控制</h2>
+
+                <!-- 摩擦力控制 -->
+                <div class="mb-8">
+                    <div class="flex justify-between items-center mb-2">
+                        <label class="text-sm font-medium text-slate-700">接触面材质</label>
+                        <span id="material-name" class="text-sm font-bold text-physics">木板</span>
+                    </div>
+                    <input type="range" id="friction-slider" min="0" max="100" value="30" step="1" class="mb-2">
+                    <div class="flex justify-between text-xs text-slate-400 px-1">
+                        <span>光滑(理想)</span>
+                        <span>粗糙</span>
+                    </div>
+                    <div class="mt-2 text-xs text-slate-500 bg-slate-100 p-2 rounded">
+                        摩擦系数 μ = <span id="mu-value" class="font-mono font-bold">0.30</span>
+                    </div>
+                </div>
+
+                <!-- 操作按钮 -->
+                <div class="grid grid-cols-2 gap-4">
+                    <button id="start-btn" class="col-span-2 bg-gradient-to-r from-physics to-physics-dark hover:from-physics-dark hover:to-physics text-white font-bold py-3 px-6 rounded-xl shadow-lg shadow-physics/30 transition-all active:scale-95 flex items-center justify-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        开始实验
+                    </button>
+                    <button id="reset-btn" class="bg-white border-2 border-slate-200 text-slate-600 font-bold py-2 px-4 rounded-xl hover:bg-slate-50 hover:border-slate-300 transition-all active:scale-95">
+                        重置
+                    </button>
+                    <button id="stop-btn" class="bg-white border-2 border-accent text-accent font-bold py-2 px-4 rounded-xl hover:bg-red-50 transition-all active:scale-95 opacity-50 cursor-not-allowed" disabled>
+                        停止
+                    </button>
+                </div>
+
+                <!-- 引导提示 -->
+                <div class="mt-8 pt-6 border-t border-slate-200">
+                    <h4 class="text-sm font-bold text-slate-700 mb-2">💡 思考问题</h4>
+                    <ul class="text-sm text-slate-600 space-y-2 list-disc list-inside">
+                        <li>当摩擦力变小时，小球运动距离有何变化？</li>
+                        <li>如果摩擦力完全消失，小球会停下来吗？</li>
+                        <li>力是维持运动的原因吗？</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script defer src="embedded-inline-2.js"></script>
+</body>
+</html>

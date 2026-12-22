@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+
+<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
+<head><!--tp:⁡‍⁤‍⁡⁣⁠​--><script src="../../assets/js/experiment-ui.js"></script>
+
+<meta charset="utf-8"/>
+<meta content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" name="viewport"/>
+<meta content="TensorPhys 高中物理「旋转圆模型」交互仿真，配合圆周运动的课堂演示与自主探究。" name="description"/>
+<title>旋转圆模型 — TensorPhys 物理仿真实验室</title>
+<link rel="stylesheet" href="index-style-1.css">
+<link rel="stylesheet" href="index-attributes.css">
+</head>
+<body>
+<div class="container">
+<div class="canvas-area">
+<div class="mode-indicator" id="mode-indicator">模式：选择轨迹</div>
+<div class="b-field-label" id="b-field-indicator">B: ⊗</div>
+<svg id="svg-canvas">
+<defs>
+<marker id="arrowhead" markerheight="7" markerwidth="10" orient="auto" refx="9" refy="3.5">
+<polygon fill="var(--accent)" points="0 0, 10 3.5, 0 7"></polygon>
+</marker>
+<pattern height="40" id="dot-grid" patternunits="userSpaceOnUse" width="40">
+<circle cx="2" cy="2" fill="#ddd" r="1"></circle>
+</pattern>
+</defs>
+<rect fill="url(#dot-grid)" height="100%" width="100%"></rect>
+<g id="aux-layer"></g>
+<g id="geometry-helpers">
+<circle fill="none" id="guide-center"></circle>
+<circle fill="none" id="guide-boundary"></circle>
+<line id="dist-line"></line>
+<text id="dist-value-text" class="physim-inline-1"></text>
+</g>
+<line id="barrier" stroke="#333" stroke-linecap="round" stroke-width="6"></line>
+<g id="tracks-layer"></g>
+<g id="highlight-elements">
+<circle id="hl-center" r="5" class="physim-inline-2"></circle>
+<text id="hl-center-label" class="physim-inline-3"></text>
+<line id="hl-v-vector" marker-end="url(#arrowhead)" class="physim-inline-4"></line>
+</g>
+<circle cursor="move" fill="var(--accent)" id="source-point" r="10"></circle>
+</svg>
+</div>
+<div class="sidebar">
+<h1>旋转圆模型</h1>
+<div class="btn-grid">
+<button class="btn-launch" data-physim-events="e1">演示粒子运动</button>
+<button class="btn-draw" id="btn-draw-mode" data-physim-events="e2">辅助线工具</button>
+<button class="btn-erase" data-physim-events="e3">橡皮擦</button>
+<button class="btn-reset" data-physim-events="e4">重置场景</button>
+</div>
+<div class="data-panel" id="data-display"></div>
+<div class="control-group">
+<label>磁感应强度 B: <span class="val-text" id="b-val">0.5</span></label>
+<input id="b-slider" max="2.0" min="-2.0" step="0.1" type="range" value="0.5"/>
+</div>
+<div class="control-group">
+<label>初速度 v: <span class="val-text" id="v-val">80</span></label>
+<input id="v-slider" max="200" min="10" type="range" value="80"/>
+</div>
+<div class="control-group">
+<label>荷质比 q/m: <span class="val-text" id="qm-val">1.0</span></label>
+<input id="qm-slider" max="4.0" min="0.1" step="0.1" type="range" value="1.0"/>
+</div>
+<div class="control-group">
+<label>粒子数量: <span class="val-text" id="num-val">12</span></label>
+<input id="num-slider" max="120" min="1" type="range" value="12"/>
+</div>
+<div class="control-group">
+<label>挡板垂直偏移 (by): <span class="val-text" id="by-val">150</span></label>
+<input id="by-slider" max="300" min="-300" type="range" value="150"/>
+<label>挡板水平偏移 (bx): <span class="val-text" id="bx-val">0</span></label>
+<input id="bx-slider" max="300" min="-300" type="range" value="0"/>
+<label>挡板宽度: <span class="val-text" id="bw-val">250</span></label>
+<input id="bw-slider" max="600" min="0" type="range" value="250"/>
+<label>挡板旋转角度: <span class="val-text" id="ba-val">0</span>°</label>
+<input id="ba-slider" max="180" min="-180" type="range" value="0"/>
+</div>
+<div class="checkbox-grid">
+<label class="checkbox-group"><input checked="" id="check-center" type="checkbox"/>圆心圆</label>
+<label class="checkbox-group"><input checked="" id="check-boundary" type="checkbox"/>包络圆</label>
+<label class="checkbox-group"><input checked="" id="check-dist" type="checkbox"/>距离标尺</label>
+<label class="checkbox-group"><input checked="" id="check-type" type="checkbox"/>正电荷 (+q)</label>
+</div>
+<p class="tip">遵循左手定则：B&gt;0 为 ⊗ (入)，B&lt;0 为 ⊙ (出)。</p>
+<!-- 尾部文件开始 -->
+<!-- 尾部文件结束 -->
+</div>
+</div>
+<script src="main.js"></script>
+<link rel="stylesheet" href="index-style-2.css"><button id="tp-fs-btn" title="\u5168\u5c4f"><svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"></path></svg></button><script src="index-events.js"></script>
+</body>
+
+</html>

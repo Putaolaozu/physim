@@ -1,0 +1,246 @@
+{
+  "mode": "after",
+  "batch": "2",
+  "results": [
+    {
+      "old": "lab/1/17/8/index.html",
+      "next": "experiments/boat-crossing-river/index.html",
+      "link": true,
+      "state": {
+        "title": "小船渡河动态演示 — TensorPhys 物理仿真实验室",
+        "text": 350,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/17/19/index.html",
+      "next": "experiments/cycloid-motion-composition/index.html",
+      "link": true,
+      "state": {
+        "title": "摆线运动合成模拟 — TensorPhys 物理仿真实验室",
+        "text": 330,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 5,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/17/35/index.html",
+      "next": "experiments/velocity-direction-curved-motion/index.html",
+      "link": true,
+      "state": {
+        "title": "观察做曲线运动物体的速度方向 — TensorPhys 物理仿真实验室",
+        "text": 316,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 4,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/17/42/index.html",
+      "next": "experiments/wax-block-motion/index.html",
+      "link": true,
+      "state": {
+        "title": "观察蜡块的运动 — TensorPhys 物理仿真实验室",
+        "text": 355,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 3,
+        "inputs": 10,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/17/47/index.html",
+      "next": "experiments/curved-motion-conditions/index.html",
+      "link": true,
+      "state": {
+        "title": "物体做曲线运动的条件:观察钢球的运动轨迹 — TensorPhys 物理仿真实验室",
+        "text": 621,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 6,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/1/17/56/index.html",
+      "next": "experiments/linked-velocity-interactive/index.html",
+      "link": true,
+      "state": {
+        "title": "关联速度交互式动态教学课件 — TensorPhys 物理仿真实验室",
+        "text": 233,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 7,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/17/163/index.html",
+      "next": "experiments/linked-velocity-animation/index.html",
+      "link": true,
+      "state": {
+        "title": "关联速度物理动画演示",
+        "text": 74,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/1/17/167/index.html",
+      "next": "experiments/vertical-slot-transmission/index.html",
+      "link": true,
+      "state": {
+        "title": "垂直滑槽传动原理演示",
+        "text": 200,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 2,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/18/40/index.html",
+      "next": "experiments/horizontal-projectile-demonstration/index.html",
+      "link": true,
+      "state": {
+        "title": "平抛运动规律演示 — TensorPhys 物理仿真实验室",
+        "text": 178,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/18/43/index.html",
+      "next": "experiments/horizontal-projectile-investigation/index.html",
+      "link": true,
+      "state": {
+        "title": "平抛运动规律探究 — TensorPhys 物理仿真实验室",
+        "text": 181,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 4,
+        "inputs": 9,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/18/44/index.html",
+      "next": "experiments/horizontal-projectile-vertical-motion/index.html",
+      "link": true,
+      "state": {
+        "title": "探究平抛运动竖直分运动特点 — TensorPhys 物理仿真实验室",
+        "text": 164,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 3,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/18/45/index.html",
+      "next": "experiments/oblique-projectile-investigation/index.html",
+      "link": true,
+      "state": {
+        "title": "斜抛运动规律研究 — TensorPhys 物理仿真实验室",
+        "text": 198,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 7,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/18/63/index.html",
+      "next": "experiments/horizontal-projectile-data-practice/index.html",
+      "link": true,
+      "state": {
+        "title": "探究平抛运动的特点实验数据处理练习 — TensorPhys 物理仿真实验室",
+        "text": 131,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 3,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/18/68/index.html",
+      "next": "experiments/horizontal-projectile-incline/index.html",
+      "link": true,
+      "state": {
+        "title": "平抛运动与斜面结合问题 — TensorPhys 物理仿真实验室",
+        "text": 231,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 4,
+        "inputs": 13,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/18/86/index.html",
+      "next": "experiments/horizontal-projectile-experiment/index.html",
+      "link": true,
+      "state": {
+        "title": "实验：探究平抛运动的特点 — TensorPhys 物理仿真实验室",
+        "text": 338,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 6,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    }
+  ]
+}

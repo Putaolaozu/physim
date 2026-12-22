@@ -1,0 +1,5 @@
+{
+  "batch": 8,
+  "check": "browser",
+  "regressions": []
+}

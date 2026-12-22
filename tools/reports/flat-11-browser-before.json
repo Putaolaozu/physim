@@ -1,0 +1,465 @@
+{
+  "mode": "before",
+  "batch": "11",
+  "results": [
+    {
+      "old": "hs/circular-shm-relation.html",
+      "next": "experiments/circular-shm-relation/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "匀速圆周运动与简谐运动的关系 - TensorPhys",
+        "text": 3288,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 7,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Zero.woff"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Zero.woff"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Math-Italic.woff"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Math-Italic.woff"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Main-Regular.woff"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Main-Regular.woff"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Size1-Regular.woff"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Size1-Regular.woff"
+        }
+      ]
+    },
+    {
+      "old": "hs/bodediejia.html",
+      "next": "experiments/transverse-wave-superposition/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "横波的叠加原理演示",
+        "text": 2641,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 5,
+        "inputs": 8,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught Error: Cannot find module 'core-js/modules/es.typed-array.html'",
+          "url": "file:///<project>/assets/js/tensorphys/hs/vendor/cnObWiSohGePYbyhB6LlQ.js"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/assets/audio/tensorphys/hs/assets/audio/yovgscvLCdLQ3oH2bb8YgT.mp3"
+        }
+      ]
+    },
+    {
+      "old": "hs/guangdegansherenshengjiangjieban.html",
+      "next": "experiments/double-slit-interference/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "双缝干涉模拟 - 高中物理波动光学",
+        "text": 2797,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 11,
+        "inputs": 5,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/assets/audio/tensorphys/hs/assets/audio/NDFHFzZWJfNay3j9fVMLfe.mp3"
+        }
+      ]
+    },
+    {
+      "old": "hs/taiqiu.html",
+      "next": "experiments/billiard-collisions/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "刚体碰撞教学：模拟台球",
+        "text": 2936,
+        "canvas": 1,
+        "svg": 9,
+        "buttons": 16,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "hs/resistance-in-wire.html",
+      "next": "experiments/resistance-in-wire/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "电线的电阻 - TensorPhys",
+        "text": 1334,
+        "canvas": 1,
+        "svg": 6,
+        "buttons": 5,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/immediated41d.gifpingver=3&project=resistance-in-a-wire&brand=phet&version=1.6.12&locale=zh_CN&buildTimestamp=2021-09-23%2012%3A11%3A25%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fresistance-in-wire.html&type=html&timestamp=1797945425134&loadType=default&ref="
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/immediated41d.gifpingver=3&project=resistance-in-a-wire&brand=phet&version=1.6.12&locale=zh_CN&buildTimestamp=2021-09-23%2012%3A11%3A25%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fresistance-in-wire.html&type=html&timestamp=1797945425134&loadType=default&ref="
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://www.google-analytics.com/analytics.js"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://www.google-analytics.com/analytics.js"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/sanityd41d.gifpingver=3&project=resistance-in-a-wire&brand=phet&version=1.6.12&locale=zh_CN&buildTimestamp=2021-09-23%2012%3A11%3A25%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fresistance-in-wire.html&type=html&timestamp=1797945425134&loadType=default&ref=&gaError=true&gaLoaded=false"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/sanityd41d.gifpingver=3&project=resistance-in-a-wire&brand=phet&version=1.6.12&locale=zh_CN&buildTimestamp=2021-09-23%2012%3A11%3A25%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fresistance-in-wire.html&type=html&timestamp=1797945425134&loadType=default&ref=&gaError=true&gaLoaded=false"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INTERNET_DISCONNECTED",
+          "url": "http://phet.colorado.edu/services/check-html-updates"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED",
+          "url": "http://phet.colorado.edu/services/check-html-updates"
+        }
+      ]
+    },
+    {
+      "old": "hs/capacitor-lab.html",
+      "next": "experiments/capacitor-lab/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "电容器实验 - TensorPhys",
+        "text": 79,
+        "canvas": 0,
+        "svg": 4,
+        "buttons": 1,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/immediated41d.gifpingver=4&project=capacitor-lab-basics&brand=phet&license=NC&version=1.6.38&locale=zh_CN&buildTimestamp=2026-04-05%2004%3A07%3A07%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fcapacitor-lab.html&type=html&timestamp=1797945427322&loadType=default&ref="
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/immediated41d.gifpingver=4&project=capacitor-lab-basics&brand=phet&license=NC&version=1.6.38&locale=zh_CN&buildTimestamp=2026-04-05%2004%3A07%3A07%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fcapacitor-lab.html&type=html&timestamp=1797945427322&loadType=default&ref="
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///private/tmp/www.googletagmanager.com/gtm7a96.js?id=GTM-WLNGBXD"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///private/tmp/www.googletagmanager.com/gtm7a96.js?id=GTM-WLNGBXD"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/sanityd41d.gifpingver=4&project=capacitor-lab-basics&brand=phet&license=NC&version=1.6.38&locale=zh_CN&buildTimestamp=2026-04-05%2004%3A07%3A07%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fcapacitor-lab.html&type=html&timestamp=1797945427322&loadType=default&ref=&gaError=false&gaLoaded=false"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/sanityd41d.gifpingver=4&project=capacitor-lab-basics&brand=phet&license=NC&version=1.6.38&locale=zh_CN&buildTimestamp=2026-04-05%2004%3A07%3A07%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fcapacitor-lab.html&type=html&timestamp=1797945427322&loadType=default&ref=&gaError=false&gaLoaded=false"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INTERNET_DISCONNECTED",
+          "url": "http://phet.colorado.edu/services/check-html-updates"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED",
+          "url": "http://phet.colorado.edu/services/check-html-updates"
+        }
+      ]
+    },
+    {
+      "old": "hs/color-mixing.html",
+      "next": "experiments/light-color-mixing/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "光的混合 - TensorPhys",
+        "text": 16,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/immediated41d.gifpingver=3&project=color-vision&brand=phet&version=1.1.26&locale=zh_CN&buildTimestamp=2021-09-23%2005%3A14%3A49%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fcolor-mixing.html&type=html&timestamp=1797945429495&loadType=default&ref="
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/immediated41d.gifpingver=3&project=color-vision&brand=phet&version=1.1.26&locale=zh_CN&buildTimestamp=2021-09-23%2005%3A14%3A49%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fcolor-mixing.html&type=html&timestamp=1797945429495&loadType=default&ref="
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://www.google-analytics.com/analytics.js"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://www.google-analytics.com/analytics.js"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/sanityd41d.gifpingver=3&project=color-vision&brand=phet&version=1.1.26&locale=zh_CN&buildTimestamp=2021-09-23%2005%3A14%3A49%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fcolor-mixing.html&type=html&timestamp=1797945429495&loadType=default&ref=&gaError=true&gaLoaded=false"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/sanityd41d.gifpingver=3&project=color-vision&brand=phet&version=1.1.26&locale=zh_CN&buildTimestamp=2021-09-23%2005%3A14%3A49%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fcolor-mixing.html&type=html&timestamp=1797945429495&loadType=default&ref=&gaError=true&gaLoaded=false"
+        },
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Error: Dynamic load not allowed: COLOR_VISION/head-icon.png\n    at Object.load (file:///<project>/hs/color-mixing.html:486:17490)\n    at d (file:///<project>/hs/color-mixing.html:469:2138)\n    at h (file:///<project>/hs/color-mixing.html:469:1038)\n    at d (file:///<project>/hs/color-mixing.html:469:2083)\n    at h (file:///<project>/hs/color-mixing.html:469:1038)\n    at d (file:///<project>/hs/color-mixing.html:469:2083)\n    at h (file:///<project>/hs/color-mixing.html:469:1038)\n    at d (file:///<project>/hs/color-mixing.html:469:2083)\n    at h (file:///<project>/hs/color-mixing.html:469:1038)\n    at d (file:///<project>/hs/color-mixing.html:469:2083)",
+          "url": "file:///<project>/hs/color-mixing.html"
+        }
+      ]
+    },
+    {
+      "old": "hs/coulombs-law.html",
+      "next": "experiments/coulombs-law/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "库仑定律 - TensorPhys",
+        "text": 238,
+        "canvas": 0,
+        "svg": 5,
+        "buttons": 10,
+        "inputs": 12,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/immediated41d.gifpingver=3&project=coulombs-law&brand=phet&version=1.0.11&locale=zh_CN&buildTimestamp=2021-09-23%2005%3A37%3A00%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fcoulombs-law.html&type=html&timestamp=1797945431665&loadType=default&ref="
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/immediated41d.gifpingver=3&project=coulombs-law&brand=phet&version=1.0.11&locale=zh_CN&buildTimestamp=2021-09-23%2005%3A37%3A00%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fcoulombs-law.html&type=html&timestamp=1797945431665&loadType=default&ref="
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://www.google-analytics.com/analytics.js"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://www.google-analytics.com/analytics.js"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/sanityd41d.gifpingver=3&project=coulombs-law&brand=phet&version=1.0.11&locale=zh_CN&buildTimestamp=2021-09-23%2005%3A37%3A00%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fcoulombs-law.html&type=html&timestamp=1797945431665&loadType=default&ref=&gaError=true&gaLoaded=false"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/sanityd41d.gifpingver=3&project=coulombs-law&brand=phet&version=1.0.11&locale=zh_CN&buildTimestamp=2021-09-23%2005%3A37%3A00%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fcoulombs-law.html&type=html&timestamp=1797945431665&loadType=default&ref=&gaError=true&gaLoaded=false"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INTERNET_DISCONNECTED",
+          "url": "http://phet.colorado.edu/services/check-html-updates"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED",
+          "url": "http://phet.colorado.edu/services/check-html-updates"
+        }
+      ]
+    },
+    {
+      "old": "hs/models-of-the-atom.html",
+      "next": "experiments/models-of-the-atom/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "原子模型 - TensorPhys",
+        "text": 16,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 1,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/immediated41d.gifpingver=3&project=build-an-atom&brand=phet&version=1.6.17&locale=zh_CN&buildTimestamp=2021-09-23%2004%3A25%3A46%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fmodels-of-the-atom.html&type=html&timestamp=1797945433901&loadType=default&ref="
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/immediated41d.gifpingver=3&project=build-an-atom&brand=phet&version=1.6.17&locale=zh_CN&buildTimestamp=2021-09-23%2004%3A25%3A46%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fmodels-of-the-atom.html&type=html&timestamp=1797945433901&loadType=default&ref="
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://www.google-analytics.com/analytics.js"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://www.google-analytics.com/analytics.js"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/sanityd41d.gifpingver=3&project=build-an-atom&brand=phet&version=1.6.17&locale=zh_CN&buildTimestamp=2021-09-23%2004%3A25%3A46%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fmodels-of-the-atom.html&type=html&timestamp=1797945433901&loadType=default&ref=&gaError=true&gaLoaded=false"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/sanityd41d.gifpingver=3&project=build-an-atom&brand=phet&version=1.6.17&locale=zh_CN&buildTimestamp=2021-09-23%2004%3A25%3A46%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fmodels-of-the-atom.html&type=html&timestamp=1797945433901&loadType=default&ref=&gaError=true&gaLoaded=false"
+        },
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "TypeError: req.toUrl is not a function\n    at Object.load (file:///<project>/hs/models-of-the-atom.html:3667:19)\n    at main (file:///<project>/hs/models-of-the-atom.html:1285:17)\n    at callDep (file:///<project>/hs/models-of-the-atom.html:1158:12)\n    at main (file:///<project>/hs/models-of-the-atom.html:1283:21)\n    at callDep (file:///<project>/hs/models-of-the-atom.html:1158:12)\n    at main (file:///<project>/hs/models-of-the-atom.html:1283:21)\n    at callDep (file:///<project>/hs/models-of-the-atom.html:1158:12)\n    at main (file:///<project>/hs/models-of-the-atom.html:1283:21)\n    at callDep (file:///<project>/hs/models-of-the-atom.html:1158:12)\n    at main (file:///<project>/hs/models-of-the-atom.html:1283:21)",
+          "url": "file:///<project>/hs/models-of-the-atom.html"
+        }
+      ]
+    },
+    {
+      "old": "hs/forces-motion-basics.html",
+      "next": "experiments/forces-motion-basics/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "力和运动·基础 - TensorPhys",
+        "text": 16,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 1,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/immediated41d.gifpingver=3&project=forces-and-motion-basics&brand=phet&version=2.3.18&locale=zh_CN&buildTimestamp=2021-09-23%2006%3A54%3A30%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fforces-motion-basics.html&type=html&timestamp=1797945436081&loadType=default&ref="
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/immediated41d.gifpingver=3&project=forces-and-motion-basics&brand=phet&version=2.3.18&locale=zh_CN&buildTimestamp=2021-09-23%2006%3A54%3A30%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fforces-motion-basics.html&type=html&timestamp=1797945436081&loadType=default&ref="
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://www.google-analytics.com/analytics.js"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://www.google-analytics.com/analytics.js"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/sanityd41d.gifpingver=3&project=forces-and-motion-basics&brand=phet&version=2.3.18&locale=zh_CN&buildTimestamp=2021-09-23%2006%3A54%3A30%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fforces-motion-basics.html&type=html&timestamp=1797945436081&loadType=default&ref=&gaError=true&gaLoaded=false"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INVALID_URL",
+          "url": "file:///<project>/assets/images/vendor/phet.colorado.edu/yotta/sanityd41d.gifpingver=3&project=forces-and-motion-basics&brand=phet&version=2.3.18&locale=zh_CN&buildTimestamp=2021-09-23%2006%3A54%3A30%20UTC&domain=&href=file%3A%2F%2F%2Fprivate%2Ftmp%2Fphysim-original.VY5LpL%2Fhs%2Fforces-motion-basics.html&type=html&timestamp=1797945436081&loadType=default&ref=&gaError=true&gaLoaded=false"
+        },
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "TypeError: req.toUrl is not a function\n    at Object.load (file:///<project>/hs/forces-motion-basics.html:23842:19)\n    at main (file:///<project>/hs/forces-motion-basics.html:1748:17)\n    at callDep (file:///<project>/hs/forces-motion-basics.html:1621:12)\n    at main (file:///<project>/hs/forces-motion-basics.html:1746:21)\n    at callDep (file:///<project>/hs/forces-motion-basics.html:1621:12)\n    at main (file:///<project>/hs/forces-motion-basics.html:1746:21)\n    at callDep (file:///<project>/hs/forces-motion-basics.html:1621:12)\n    at main (file:///<project>/hs/forces-motion-basics.html:1746:21)\n    at callDep (file:///<project>/hs/forces-motion-basics.html:1621:12)\n    at main (file:///<project>/hs/forces-motion-basics.html:1746:21)",
+          "url": "file:///<project>/hs/forces-motion-basics.html"
+        }
+      ]
+    }
+  ]
+}

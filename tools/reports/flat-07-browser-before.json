@@ -1,0 +1,310 @@
+{
+  "mode": "before",
+  "batch": "7",
+  "results": [
+    {
+      "old": "sim/tray-balance-3d.html",
+      "next": "experiments/tray-balance-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "托盘天平 3D · 实物质感 - TensorPhys",
+        "text": 125,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 12,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "TypeError: Failed to resolve module specifier 'innolab-assets/three/three.module.js'\n    at file:///<project>/sim/tray-balance-3d.html:6:5799\n    at file:///<project>/sim/tray-balance-3d.html:6:35152",
+          "url": "file:///<project>/sim/tray-balance-3d.html"
+        }
+      ]
+    },
+    {
+      "old": "sim/anim-projectile-verify.html",
+      "next": "experiments/projectile-verify/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "验证平抛运动在竖直及水平方向的运动规律",
+        "text": 188,
+        "canvas": 0,
+        "svg": 3,
+        "buttons": 7,
+        "inputs": 9,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/geocentric-heliocentric.html",
+      "next": "experiments/geocentric-heliocentric/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "地心说与日心说 - TensorPhys",
+        "text": 101,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 5,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Log.entryAdded",
+          "detail": "Access to image at 'file:///sim/assets/planets/earth_atmos_2048.jpg' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+          "url": "file:///<project>/sim/geocentric-heliocentric.html"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FAILED",
+          "url": "file:///sim/assets/planets/earth_atmos_2048.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FAILED",
+          "url": "file:///sim/assets/planets/earth_atmos_2048.jpg"
+        }
+      ]
+    },
+    {
+      "old": "sim/anim-earth-magnetic-3d.html",
+      "next": "experiments/earth-magnetic-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "地球磁场3D可视化 - 完整磁场线",
+        "text": 527,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 14,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught SyntaxError: Invalid or unexpected token",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/FontLoader.js"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://cdn.jsdelivr.net/npm/three@0.128.0/examples/fonts/helvetiker_regular.typeface.json"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED",
+          "url": "https://cdn.jsdelivr.net/npm/three@0.128.0/examples/fonts/helvetiker_regular.typeface.json"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Access to image at 'file:///Users/grapevine/Documents/coding/threejs.org/examples/textures/planets/earth_atmos_2048.jpg' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+          "url": "file:///<project>/sim/anim-earth-magnetic-3d.html"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FAILED",
+          "url": "file:///Users/grapevine/Documents/coding/threejs.org/examples/textures/planets/earth_atmos_2048.jpg"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FAILED",
+          "url": "file:///Users/grapevine/Documents/coding/threejs.org/examples/textures/planets/earth_atmos_2048.jpg"
+        }
+      ]
+    },
+    {
+      "old": "sim/anim-cathode-ray-tube.html",
+      "next": "experiments/cathode-ray-tube/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "阴极射线管实验 · 高中物理",
+        "text": 312,
+        "canvas": 1,
+        "svg": 4,
+        "buttons": 12,
+        "inputs": 5,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/anim-multi-star.html",
+      "next": "experiments/multi-star/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "高中物理 - 多星问题动画演示（全类型）",
+        "text": 430,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 9,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Zero.woff"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Zero.woff"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Main-Regular.woff"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Main-Regular.woff"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Math-Italic.woff"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Math-Italic.woff"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Size4-Regular.woff"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/assets/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Size4-Regular.woff"
+        }
+      ]
+    },
+    {
+      "old": "sim/multimeter-3d.html",
+      "next": "experiments/multimeter-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "多用电表 3D · 实物质感 - TensorPhys",
+        "text": 110,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 10,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "TypeError: Failed to resolve module specifier 'innolab-assets/three/three.module.js'\n    at file:///<project>/sim/multimeter-3d.html:6:5830\n    at file:///<project>/sim/multimeter-3d.html:6:42364",
+          "url": "file:///<project>/sim/multimeter-3d.html"
+        }
+      ]
+    },
+    {
+      "old": "sim/innolab-pendulum-nail-tension.html",
+      "next": "experiments/pendulum-nail-tension/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "摆线碰钉后的绳张力变化",
+        "text": 930,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/innolab-conical-funnel-circular-motion.html",
+      "next": "experiments/conical-funnel-circular-motion/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "圆锥漏斗内的小球圆周运动",
+        "text": 826,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/oil-film-grid.html",
+      "next": "experiments/oil-film-grid/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "油膜法测分子直径（数格子演示）- TensorPhys TensorPhys",
+        "text": 230,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "sim/innolab-conical-pendulum-3d.html",
+      "next": "experiments/conical-pendulum-3d-simulation/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "圆锥摆 3D 虚拟仿真",
+        "text": 963,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "sim/em-induction-interactive.html",
+      "next": "experiments/em-induction-interactive/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "电磁感应原理交互实验室",
+        "text": 232,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 12,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    }
+  ]
+}

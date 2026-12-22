@@ -1,0 +1,295 @@
+{
+  "mode": "before",
+  "batch": "8",
+  "results": [
+    {
+      "old": "lab/2/26/131/index.html",
+      "next": "experiments/damped-magnetic-helix/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "有阻力的带电粒子在磁场中运动（阻尼螺旋线） — TensorPhys 物理仿真实验室",
+        "text": 242,
+        "canvas": 3,
+        "svg": 1,
+        "buttons": 7,
+        "inputs": 9,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/2/26/135/index.html",
+      "next": "experiments/electron-beam-magnetic-deflection-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "3D演示观察电子束在磁场中的偏转 — TensorPhys 物理仿真实验室",
+        "text": 98,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/2/26/136/index.html",
+      "next": "experiments/magnetic-force-wire-investigation-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "3D探究影响通电导线在磁场中受力的因素 — TensorPhys 物理仿真实验室",
+        "text": 163,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 2,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "TypeError: Failed to resolve module specifier \"three\". Relative references must start with either \"/\", \"./\", or \"../\".",
+          "url": "file:///<project>/lab/2/26/136/index.html"
+        }
+      ]
+    },
+    {
+      "old": "lab/2/26/148/index.html",
+      "next": "experiments/particle-combined-fields/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "带电粒子在独立场、组合场与叠加场中的运动 — TensorPhys 物理仿真实验室",
+        "text": 304,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 11,
+        "inputs": 15,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "ReferenceError: selectedField is not defined\n    at HTMLInputElement.oninput (file:///<project>/lab/2/26/148/index.html:6:4908)\n    at <anonymous>:6:14\n    at <anonymous>:9:11",
+          "url": "file:///<project>/lab/2/26/148/index.html"
+        },
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "ReferenceError: selectedField is not defined\n    at HTMLInputElement.oninput (file:///<project>/lab/2/26/148/index.html:6:4908)\n    at <anonymous>:7:28\n    at <anonymous>:9:11",
+          "url": "file:///<project>/lab/2/26/148/index.html"
+        }
+      ]
+    },
+    {
+      "old": "lab/2/28/137/index.html",
+      "next": "experiments/ac-dc-generators-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "3D演示交流发电机与直流发电机 — TensorPhys 物理仿真实验室",
+        "text": 196,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 5,
+        "inputs": 7,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/2/28/137/index1.html",
+      "next": "experiments/ac-dc-generators-3d/history-index1.html",
+      "link": false,
+      "status": "loaded",
+      "state": {
+        "title": "直流发电机换向器固定版历史版本｜Physim",
+        "text": 100,
+        "canvas": 0,
+        "svg": 0,
+        "buttons": 0,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/2/29/53/index.html",
+      "next": "experiments/induction-damping-rod/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "电磁感应阻尼式单杆模型 — TensorPhys 物理仿真实验室",
+        "text": 383,
+        "canvas": 3,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 12,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/2/29/54/index.html",
+      "next": "experiments/induction-generator-rod/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "电磁感应发电式单杆模型 — TensorPhys 物理仿真实验室",
+        "text": 391,
+        "canvas": 3,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 11,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/2/29/55/index.html",
+      "next": "experiments/induction-motor-rod/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "电磁感应电动式单杆模型 — TensorPhys 物理仿真实验室",
+        "text": 720,
+        "canvas": 2,
+        "svg": 2,
+        "buttons": 4,
+        "inputs": 12,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/2/29/121/index.html",
+      "next": "experiments/lenz-law-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "3D演示楞次定律 — TensorPhys 物理仿真实验室",
+        "text": 189,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 5,
+        "inputs": 7,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/2/29/122/index.html",
+      "next": "experiments/induced-current-direction-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "3D演示探究影响感应电流方向的因素 — TensorPhys 物理仿真实验室",
+        "text": 157,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 6,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/2/30/108/index.html",
+      "next": "experiments/lc-oscillation-circuit/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "LC振荡电路 — TensorPhys 物理仿真实验室",
+        "text": 186,
+        "canvas": 2,
+        "svg": 2,
+        "buttons": 4,
+        "inputs": 8,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/2/30/110/index.html",
+      "next": "experiments/electromagnetic-wave-generation-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "3D演示电磁波的产生与发射 — TensorPhys 物理仿真实验室",
+        "text": 107,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/2/30/116/index.html",
+      "next": "experiments/oscillating-circuit-voltage/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "观察振荡电路中电压的波形示 — TensorPhys 物理仿真实验室",
+        "text": 198,
+        "canvas": 1,
+        "svg": 2,
+        "buttons": 3,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/3/33/61/index.html",
+      "next": "experiments/light-reflection-refraction/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "光的反射与折射 — TensorPhys 物理仿真实验室",
+        "text": 303,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 3,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/3/33/76/index.html",
+      "next": "experiments/light-polarization/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "光的偏振 — TensorPhys 物理仿真实验室",
+        "text": 174,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 2,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    }
+  ]
+}

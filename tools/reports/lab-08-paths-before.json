@@ -1,0 +1,82 @@
+[
+  {
+    "old": "lab/2/26/131/index.html",
+    "new": "experiments/damped-magnetic-helix/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/26/135/index.html",
+    "new": "experiments/electron-beam-magnetic-deflection-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/26/136/index.html",
+    "new": "experiments/magnetic-force-wire-investigation-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/26/148/index.html",
+    "new": "experiments/particle-combined-fields/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/28/137/index.html",
+    "new": "experiments/ac-dc-generators-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/28/137/index1.html",
+    "new": "experiments/ac-dc-generators-3d/history-index1.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/29/53/index.html",
+    "new": "experiments/induction-damping-rod/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/29/54/index.html",
+    "new": "experiments/induction-generator-rod/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/29/55/index.html",
+    "new": "experiments/induction-motor-rod/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/29/121/index.html",
+    "new": "experiments/lenz-law-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/29/122/index.html",
+    "new": "experiments/induced-current-direction-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/30/108/index.html",
+    "new": "experiments/lc-oscillation-circuit/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/30/110/index.html",
+    "new": "experiments/electromagnetic-wave-generation-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/2/30/116/index.html",
+    "new": "experiments/oscillating-circuit-voltage/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/3/33/61/index.html",
+    "new": "experiments/light-reflection-refraction/index.html",
+    "missing": []
+  },
+  {
+    "old": "lab/3/33/76/index.html",
+    "new": "experiments/light-polarization/index.html",
+    "missing": []
+  }
+]

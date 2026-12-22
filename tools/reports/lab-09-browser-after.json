@@ -1,0 +1,441 @@
+{
+  "mode": "after",
+  "batch": "9",
+  "results": [
+    {
+      "old": "lab/3/33/77/index.html",
+      "next": "experiments/prism-dispersion/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "三棱镜分光实验 — TensorPhys 物理仿真实验室",
+        "text": 149,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 3,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/3/33/79/index.html",
+      "next": "experiments/geometric-optics-system/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "几何光学仿真系统 — TensorPhys 物理仿真实验室",
+        "text": 187,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 11,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/3/33/155/index.html",
+      "next": "experiments/reflection-refraction-principles/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "光的反射与折射原理演示",
+        "text": 214,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/3/33/156/index.html",
+      "next": "experiments/plane-mirror-imaging/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "平面镜成像原理演示",
+        "text": 89,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/3/33/157/index.html",
+      "next": "experiments/lens-ray-tracing/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "透镜光路物理仿真",
+        "text": 197,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 7,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/3/33/158/index.html",
+      "next": "experiments/convex-lens-imaging/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "凸透镜成像规律演示",
+        "text": 105,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/3/34/82/index.html",
+      "next": "experiments/wedge-interference-flatness/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "劈尖干涉检查表面平整度 — TensorPhys 物理仿真实验室",
+        "text": 118,
+        "canvas": 0,
+        "svg": 3,
+        "buttons": 7,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/3/34/85/index.html",
+      "next": "experiments/newton-rings/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "牛顿环等厚干涉 — TensorPhys 物理仿真实验室",
+        "text": 211,
+        "canvas": 1,
+        "svg": 2,
+        "buttons": 3,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/3/34/87/index.html",
+      "next": "experiments/light-interference/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "光的干涉 — TensorPhys 物理仿真实验室",
+        "text": 202,
+        "canvas": 1,
+        "svg": 2,
+        "buttons": 3,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/3/34/88/index.html",
+      "next": "experiments/light-diffraction/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "光的衍射 — TensorPhys 物理仿真实验室",
+        "text": 245,
+        "canvas": 1,
+        "svg": 3,
+        "buttons": 1,
+        "inputs": 5,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/3/34/168/index.html",
+      "next": "experiments/young-double-slit-vpython/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "杨氏双缝干涉（VPython）— TensorPhys 物理仿真实验室",
+        "text": 327,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery-ui.custom.css"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery-ui.custom.css"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmlide.css"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmlide.css"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery.min.js"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery.min.js"
+        },
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught (in promise) Error: 加载失败：../../../../assets/vendor/glowscript/3.2/index.htmljquery.min.js",
+          "url": "file:///<project>/assets/js/tensorphys/vendor/glowscript-loaderb4b3.js?v=aa58bb4f"
+        }
+      ]
+    },
+    {
+      "old": "lab/3/34/169/index.html",
+      "next": "experiments/double-slit-optical-path-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "3D 双缝精确光程干涉（VPython）— TensorPhys 物理仿真实验室",
+        "text": 442,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery-ui.custom.css"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery-ui.custom.css"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmlide.css"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmlide.css"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery.min.js"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery.min.js"
+        },
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught (in promise) Error: 加载失败：../../../../assets/vendor/glowscript/3.2/index.htmljquery.min.js",
+          "url": "file:///<project>/assets/js/tensorphys/vendor/glowscript-loaderb4b3.js?v=aa58bb4f"
+        }
+      ]
+    },
+    {
+      "old": "lab/3/34/170/index.html",
+      "next": "experiments/white-light-double-slit-vpython/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "白光双缝干涉（VPython）— TensorPhys 物理仿真实验室",
+        "text": 310,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery-ui.custom.css"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery-ui.custom.css"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmlide.css"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmlide.css"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery.min.js"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery.min.js"
+        },
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught (in promise) Error: 加载失败：../../../../assets/vendor/glowscript/3.2/index.htmljquery.min.js",
+          "url": "file:///<project>/assets/js/tensorphys/vendor/glowscript-loaderb4b3.js?v=aa58bb4f"
+        }
+      ]
+    },
+    {
+      "old": "lab/3/34/171/index.html",
+      "next": "experiments/wedge-interference-vpython/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "劈尖干涉检查表面平整度（VPython）— TensorPhys 物理仿真实验室",
+        "text": 334,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery-ui.custom.css"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery-ui.custom.css"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmlide.css"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmlide.css"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery.min.js"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery.min.js"
+        },
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught (in promise) Error: 加载失败：../../../../assets/vendor/glowscript/3.2/index.htmljquery.min.js",
+          "url": "file:///<project>/assets/js/tensorphys/vendor/glowscript-loaderb4b3.js?v=aa58bb4f"
+        }
+      ]
+    },
+    {
+      "old": "lab/3/34/172/index.html",
+      "next": "experiments/polarization-malus-law-vpython/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "光的偏振与马吕斯定律（VPython）— TensorPhys 物理仿真实验室",
+        "text": 346,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery-ui.custom.css"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery-ui.custom.css"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmlide.css"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmlide.css"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery.min.js"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/assets/vendor/glowscript/3.2/index.htmljquery.min.js"
+        },
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "Uncaught (in promise) Error: 加载失败：../../../../assets/vendor/glowscript/3.2/index.htmljquery.min.js",
+          "url": "file:///<project>/assets/js/tensorphys/vendor/glowscript-loaderb4b3.js?v=aa58bb4f"
+        }
+      ]
+    }
+  ]
+}

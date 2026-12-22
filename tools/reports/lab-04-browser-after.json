@@ -1,0 +1,283 @@
+{
+  "mode": "after",
+  "batch": "4",
+  "results": [
+    {
+      "old": "lab/1/20/129/index.html",
+      "next": "experiments/cavendish-torsion-balance-3d/index.html",
+      "link": true,
+      "state": {
+        "title": "3D演示卡文迪什扭称实验 — TensorPhys 物理仿真实验室",
+        "text": 253,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 2,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "TypeError: Failed to resolve module specifier \"three\". Relative references must start with either \"/\", \"./\", or \"../\"."
+        }
+      ]
+    },
+    {
+      "old": "lab/1/20/130/index.html",
+      "next": "experiments/mars-retrograde-motion-3d/index.html",
+      "link": true,
+      "state": {
+        "title": "3D演示火星的逆行 — TensorPhys 物理仿真实验室",
+        "text": 207,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/20/138/index.html",
+      "next": "experiments/earth-satellite-types-3d/index.html",
+      "link": true,
+      "state": {
+        "title": "3D演示地球不同类型卫星 — TensorPhys 物理仿真实验室",
+        "text": 356,
+        "canvas": 0,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 12,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Runtime.exceptionThrown",
+          "detail": "TypeError: Failed to resolve module specifier \"three\". Relative references must start with either \"/\", \"./\", or \"../\"."
+        }
+      ]
+    },
+    {
+      "old": "lab/1/20/139/index.html",
+      "next": "experiments/satellite-orbit-transfer-docking/index.html",
+      "link": true,
+      "state": {
+        "title": "卫星变轨与卫星对接 — TensorPhys 物理仿真实验室",
+        "text": 327,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 5,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/20/139/index2.html",
+      "next": "experiments/satellite-orbit-transfer-docking/history-index2.html",
+      "link": false,
+      "state": {
+        "title": "卫星任意位置变轨历史版本｜Physim",
+        "text": 97,
+        "canvas": 0,
+        "svg": 0,
+        "buttons": 0,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/1/20/140/index.html",
+      "next": "experiments/binary-multiple-stars-3d/index.html",
+      "link": true,
+      "state": {
+        "title": "3D演示双星及多星系统 — TensorPhys 物理仿真实验室",
+        "text": 369,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 2,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/20/146/index.html",
+      "next": "experiments/satellite-pursuit-intersection/index.html",
+      "link": true,
+      "state": {
+        "title": "卫星的追及相遇问题 — TensorPhys 物理仿真实验室",
+        "text": 312,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 3,
+        "inputs": 8,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/21/141/index.html",
+      "next": "experiments/vehicle-hill-gearing-start/index.html",
+      "link": true,
+      "state": {
+        "title": "汽车爬坡换挡(变速箱)及机车的两种启动方式 — TensorPhys 物理仿真实验室",
+        "text": 384,
+        "canvas": 1,
+        "svg": 11,
+        "buttons": 12,
+        "inputs": 7,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/22/5/index.html",
+      "next": "experiments/ball-in-semicircular-trough/index.html",
+      "link": true,
+      "state": {
+        "title": "球半圆槽模型仿真实验",
+        "text": 16,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/experiments/ball-in-semicircular-trough/cocos2d-js-min.bbed2.js"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/experiments/ball-in-semicircular-trough/cocos2d-js-min.bbed2.js"
+        }
+      ]
+    },
+    {
+      "old": "lab/1/22/25/index.html",
+      "next": "experiments/two-dimensional-elastic-collision/index.html",
+      "link": true,
+      "state": {
+        "title": "二维弹性碰撞模拟 — TensorPhys 物理仿真实验室",
+        "text": 229,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 16,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/22/26/index.html",
+      "next": "experiments/one-dimensional-elastic-collision/index.html",
+      "link": true,
+      "state": {
+        "title": "一维弹性碰撞模拟 — TensorPhys 物理仿真实验室",
+        "text": 126,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 6,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/22/27/index.html",
+      "next": "experiments/collision-types/index.html",
+      "link": true,
+      "state": {
+        "title": "碰撞的分类及碰撞过程动态演示 — TensorPhys 物理仿真实验室",
+        "text": 361,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 8,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/22/39/index.html",
+      "next": "experiments/block-board-no-external-force/index.html",
+      "link": true,
+      "state": {
+        "title": "板块模型(无外力型) — TensorPhys 物理仿真实验室",
+        "text": 463,
+        "canvas": 1,
+        "svg": 2,
+        "buttons": 3,
+        "inputs": 11,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/22/46/index.html",
+      "next": "experiments/block-board-external-force/index.html",
+      "link": true,
+      "state": {
+        "title": "板块模型(无初速度有外力型) — TensorPhys 物理仿真实验室",
+        "text": 352,
+        "canvas": 1,
+        "svg": 2,
+        "buttons": 3,
+        "inputs": 12,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/22/99/index.html",
+      "next": "experiments/sliding-block-pendulum-template/index.html",
+      "link": true,
+      "state": {
+        "title": "滑块摆球模板 — TensorPhys 物理仿真实验室",
+        "text": 399,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 16,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/1/22/165/index.html",
+      "next": "experiments/two-ball-linear-collision/index.html",
+      "link": true,
+      "state": {
+        "title": "两球直线碰撞动画演示",
+        "text": 193,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 5,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    }
+  ]
+}

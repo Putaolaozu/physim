@@ -1,0 +1,4 @@
+Three.js r160, including OrbitControls and MarchingCubes
+Source: https://github.com/mrdoob/three.js/tree/r160
+License: THREE-LICENSE.txt
+Add-ons adapted for local classic script loading.

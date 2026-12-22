@@ -1,0 +1,1 @@
+!function(){"use strict";window.phetio=window.phetio||{};window.phetio.PhetioIDUtils={append:function(t,n){return t+"."+n},getComponentName:function(t){var n=t.lastIndexOf(".");return-1===n?t:t.substring(n+1,t.length)},getParentID:function(t){var n=t.lastIndexOf(".");return t.substring(0,n)},getDOMElementID:function(t){return"phetioID:"+t},SEPARATOR:"."}}();

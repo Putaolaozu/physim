@@ -1,0 +1,272 @@
+{
+  "mode": "after",
+  "batch": "10",
+  "results": [
+    {
+      "old": "lab/5/35/106/index.html",
+      "next": "experiments/brownian-motion/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "观察布朗运动 — TensorPhys 物理仿真实验室",
+        "text": 247,
+        "canvas": 3,
+        "svg": 1,
+        "buttons": 2,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/5/35/144/index.html",
+      "next": "experiments/gas-pressure-microscopic/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "模拟气体压强产生的机理 — TensorPhys 物理仿真实验室",
+        "text": 140,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/5/35/147/index.html",
+      "next": "experiments/galton-board/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "伽尔顿板 — TensorPhys 物理仿真实验室",
+        "text": 137,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/5/36/113/index.html",
+      "next": "experiments/isothermal-gas-law/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "探究气体等温变化的规律 — TensorPhys 物理仿真实验室",
+        "text": 184,
+        "canvas": 1,
+        "svg": 2,
+        "buttons": 5,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/5/36/145/index.html",
+      "next": "experiments/microscopic-gas-laws/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "气体实验定律的微观解释 — TensorPhys 物理仿真实验室",
+        "text": 232,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/5/38/149/index.html",
+      "next": "experiments/crystal-structures-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "3D演示食盐（氯化钠）、石墨及金刚石的微观结构 — TensorPhys 物理仿真实验室",
+        "text": 118,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/6/40/107/index.html",
+      "next": "experiments/alpha-particle-scattering/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "α粒子散射的实验 — TensorPhys 物理仿真实验室",
+        "text": 85,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 2,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/6/40/143/index.html",
+      "next": "experiments/bohr-atomic-theory/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "玻尔原子理论的基本假设 — TensorPhys 物理仿真实验室",
+        "text": 181,
+        "canvas": 0,
+        "svg": 3,
+        "buttons": 2,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/6/41/132/index.html",
+      "next": "experiments/nuclear-chain-reaction/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "核反应控制及链式反应 — TensorPhys 物理仿真实验室",
+        "text": 165,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 2,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/7/42/133/index.html",
+      "next": "experiments/photoelectric-effect/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "探究光电效应的实验规律 — TensorPhys 物理仿真实验室",
+        "text": 340,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 2,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/7/42/134/index.html",
+      "next": "experiments/electron-double-slit/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "电子的双缝干涉 — TensorPhys 物理仿真实验室",
+        "text": 173,
+        "canvas": 1,
+        "svg": 2,
+        "buttons": 6,
+        "inputs": 4,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/8/45/1/index.html",
+      "next": "experiments/physics-laboratory-directory/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "物理仿真实验室",
+        "text": 16,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/experiments/physics-laboratory-directory/cocos2d-js-min.bbed2.js"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///<project>/experiments/physics-laboratory-directory/cocos2d-js-min.bbed2.js"
+        }
+      ]
+    },
+    {
+      "old": "lab/8/45/159/index.html",
+      "next": "experiments/dynamic-circuit/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "动态电路演示",
+        "text": 108,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "lab/8/46/33/index.html",
+      "next": "experiments/micrometer-reading/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "螺旋测微器的使用及读数 — TensorPhys 物理仿真实验室",
+        "text": 177,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 7,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "lab/8/46/41/index.html",
+      "next": "experiments/mechanical-stopwatch-reading/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "机械秒表使用与读数练习 — TensorPhys 物理仿真实验室",
+        "text": 306,
+        "canvas": 0,
+        "svg": 2,
+        "buttons": 5,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    }
+  ]
+}

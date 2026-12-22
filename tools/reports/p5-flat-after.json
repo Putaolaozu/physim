@@ -1,0 +1,202 @@
+{
+  "mode": "after",
+  "batch": "all",
+  "results": [
+    {
+      "old": "hs/liduojie.html",
+      "next": "experiments/force-decomposition-solutions/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "力的分解：多解可能性演示",
+        "text": 124,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 1,
+        "inputs": 0,
+        "broken": []
+      },
+      "interaction": "no-range",
+      "issues": []
+    },
+    {
+      "old": "hs/shiliangyuan.html",
+      "next": "experiments/vector-circle-exploration/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "高中物理 - 矢量圆 · 极限探索",
+        "text": 192,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 6,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "hs/shuzhishangpao.html",
+      "next": "experiments/vertical-upward-motion/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "竖直上抛运动 | 深色实验室",
+        "text": 251,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 7,
+        "inputs": 1,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/assets/vendor/audio/tensorphys/hs/vendor/FBxNZjbnbcUt9TmFBHL5SW.mp3"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/assets/vendor/audio/tensorphys/hs/vendor/SaKk94GWNUWxc9kKd5NsNb.mp3"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/assets/vendor/audio/tensorphys/hs/vendor/jPCqEyamdUckNKSHDuDn2X.mp3"
+        }
+      ]
+    },
+    {
+      "old": "hs/lixiangqitmoxing.html",
+      "next": "experiments/ideal-gas-molecules-3d/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "理想气体分子模型 - 3D模拟",
+        "text": 1497,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 3,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": []
+    },
+    {
+      "old": "hs/shenglachuan.html",
+      "next": "experiments/rope-pulled-boat/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "高中物理：绳拉船模型 - 全屏交互版",
+        "text": 2683,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 6,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/assets/vendor/audio/tensorphys/hs/vendor/EcAmT5Rps7gPYQe7nxxKVG.mp3"
+        }
+      ]
+    },
+    {
+      "old": "hs/qianshuibo.html",
+      "next": "experiments/shallow-water-solitons/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "KdV 浅水波孤立子演示",
+        "text": 2373,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 4,
+        "inputs": 5,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/experiments/shallow-water-solitons/audio/xDLnBSLGtqk9V4qgPChY8B.mp3"
+        }
+      ]
+    },
+    {
+      "old": "hs/maierxunganshe.html",
+      "next": "experiments/michelson-interferometer/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "迈克尔逊干涉仪物理演示动画",
+        "text": 2635,
+        "canvas": 2,
+        "svg": 1,
+        "buttons": 6,
+        "inputs": 3,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/experiments/michelson-interferometer/audio/BwVqMa757YNogG4YmhKGC3.mp3"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/fonts/tensorphys/hs/vendor/fonts/v7VrHkCWJVtJtoscIOXmdM.woff"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/fonts/tensorphys/hs/vendor/fonts/v7VrHkCWJVtJtoscIOXmdM.woff"
+        },
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/fonts/tensorphys/hs/vendor/fonts/g9RhUNJ7TRnD7Lg8YtUg.woff"
+        },
+        {
+          "type": "Log.entryAdded",
+          "detail": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///Users/grapevine/Documents/fonts/tensorphys/hs/vendor/fonts/g9RhUNJ7TRnD7Lg8YtUg.woff"
+        }
+      ]
+    },
+    {
+      "old": "hs/bodediejia.html",
+      "next": "experiments/transverse-wave-superposition/index.html",
+      "link": true,
+      "status": "loaded",
+      "state": {
+        "title": "横波的叠加原理演示",
+        "text": 2645,
+        "canvas": 1,
+        "svg": 1,
+        "buttons": 5,
+        "inputs": 8,
+        "broken": []
+      },
+      "interaction": "range-tested",
+      "issues": [
+        {
+          "type": "Network.loadingFailed",
+          "detail": "net::ERR_ABORTED",
+          "url": "file:///<project>/experiments/transverse-wave-superposition/audio/yovgscvLCdLQ3oH2bb8YgT.mp3"
+        }
+      ]
+    }
+  ]
+}

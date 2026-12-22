@@ -1,0 +1,52 @@
+[
+  {
+    "old": "hs/circular-shm-relation.html",
+    "new": "experiments/circular-shm-relation/index.html",
+    "missing": []
+  },
+  {
+    "old": "hs/bodediejia.html",
+    "new": "experiments/transverse-wave-superposition/index.html",
+    "missing": []
+  },
+  {
+    "old": "hs/guangdegansherenshengjiangjieban.html",
+    "new": "experiments/double-slit-interference/index.html",
+    "missing": []
+  },
+  {
+    "old": "hs/taiqiu.html",
+    "new": "experiments/billiard-collisions/index.html",
+    "missing": []
+  },
+  {
+    "old": "hs/resistance-in-wire.html",
+    "new": "experiments/resistance-in-wire/index.html",
+    "missing": []
+  },
+  {
+    "old": "hs/capacitor-lab.html",
+    "new": "experiments/capacitor-lab/index.html",
+    "missing": []
+  },
+  {
+    "old": "hs/color-mixing.html",
+    "new": "experiments/light-color-mixing/index.html",
+    "missing": []
+  },
+  {
+    "old": "hs/coulombs-law.html",
+    "new": "experiments/coulombs-law/index.html",
+    "missing": []
+  },
+  {
+    "old": "hs/models-of-the-atom.html",
+    "new": "experiments/models-of-the-atom/index.html",
+    "missing": []
+  },
+  {
+    "old": "hs/forces-motion-basics.html",
+    "new": "experiments/forces-motion-basics/index.html",
+    "missing": []
+  }
+]

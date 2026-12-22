@@ -1,0 +1,22 @@
+[
+  {
+    "name": "pendulum-investigation",
+    "old": "lab/1/23/89/index.html",
+    "new": "experiments/pendulum-investigation/index.html"
+  },
+  {
+    "name": "total-internal-reflection",
+    "old": "lab/3/33/74/index.html",
+    "new": "experiments/total-internal-reflection/index.html"
+  },
+  {
+    "name": "vernier-caliper",
+    "old": "lab/8/46/12/index.html",
+    "new": "experiments/vernier-caliper/index.html"
+  },
+  {
+    "name": "solar-system-3d",
+    "old": "lab/1/20/34/index.html",
+    "new": "experiments/solar-system-3d/index.html"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "batch": 3,
+  "check": "browser",
+  "regressions": [
+    {
+      "page": "experiments/spring-scale-3d/index.html",
+      "new_issues": [
+        [
+          "Runtime.exceptionThrown",
+          "TypeError: Failed to resolve module specifier 'innolab-assets/three/three.module.js'. The base URL is about:blank because import() is called from a CORS-cross-origin script.",
+          ""
+        ]
+      ],
+      "changed": [],
+      "interaction": "range-tested"
+    }
+  ]
+}

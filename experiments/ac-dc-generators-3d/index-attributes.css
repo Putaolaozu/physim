@@ -1,0 +1,48 @@
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-1 {
+  margin: 5px 0 15px 0;
+  font-size: 16px;
+  color: #34495e;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-2 {
+  grid-column: span 2;
+  background: #7f8c8d;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-3 {
+  color: red;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-4 {
+  color: red;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-5 {
+  color: #00f;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-6 {
+  color: green;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-7 {
+  color: purple;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-8 {
+  background: red;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-9 {
+  background: #00f;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-10 {
+  background: green;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-11 {
+  background: purple;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-12 {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  padding: 4px 0;
+  font-size: 12px;
+  color: rgba(136, 146, 164, 0.6);
+  pointer-events: auto;
+  z-index: 9997;
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "old": "sim/anim-lorentz-force.html",
+    "new": "experiments/lorentz-force/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/timer.html",
+    "new": "experiments/timer/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-water-meteor.html",
+    "new": "experiments/water-meteor/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-vertical-circular-rope-3d.html",
+    "new": "experiments/vertical-circular-rope-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-cyclotron.html",
+    "new": "experiments/cyclotron/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-circular-current-field.html",
+    "new": "experiments/circular-current-field/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-oblique-projectile-3d.html",
+    "new": "experiments/oblique-projectile-3d/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-curve-motion-velocity.html",
+    "new": "experiments/curve-motion-velocity/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/momentum-person-boat.html",
+    "new": "experiments/momentum-person-boat/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-satellite-circular.html",
+    "new": "experiments/satellite-circular/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/anim-satellite-orbit-change.html",
+    "new": "experiments/satellite-orbit-change/index.html",
+    "missing": []
+  },
+  {
+    "old": "sim/spring-scale-3d.html",
+    "new": "experiments/spring-scale-3d/index.html",
+    "missing": []
+  }
+]

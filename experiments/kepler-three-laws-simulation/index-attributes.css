@@ -1,0 +1,42 @@
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-1 {flex:5;min-height:280px}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-2 {flex:2;min-height:150px}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-3 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-4 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-5 {color:var(--fg)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-6 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-7 {background:#4da6ff}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-8 {background:#e07040}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-9 {background:#b0a898}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-10 {background:#d4a56a}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-11 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-12 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-13 {background:rgba(255,107,43,.06)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-14 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-15 {color:var(--accent)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-16 {background:rgba(255,107,43,.06)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-17 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-18 {color:var(--accent)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-19 {background:rgba(255,107,43,.06)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-20 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-21 {color:var(--accent)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-22 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-23 {color:var(--accent)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-24 {min-height:380px}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-25 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-26 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-27 {color:var(--fg)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-28 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-29 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-30 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-31 {scrollbar-width:thin;scrollbar-color:rgba(255,107,43,0.2) transparent}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-32 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-33 {color:var(--accent)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-34 {min-height:420px}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-35 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-36 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-37 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-38 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-39 {border:1px solid var(--border)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-40 {color:var(--muted)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-41 {color:var(--accent)}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-42 {position:fixed;bottom:0;left:0;right:0;text-align:center;padding:4px 0;font-size:12px;color:rgba(136,146,164,.6);pointer-events:auto;z-index:9997}

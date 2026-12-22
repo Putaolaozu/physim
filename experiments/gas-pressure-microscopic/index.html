@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
+<head><!--tp:⁡‍⁤‍⁡⁣⁠​--><script src="../../assets/js/experiment-ui.js"></script>
+<meta charset="utf-8"/><meta content="width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1" name="viewport"/><meta content="TensorPhys 高中物理「模拟气体压强产生的机理」交互仿真，配合分子动理论的课堂演示与自主探究。" name="description"/><title>模拟气体压强产生的机理 — TensorPhys 物理仿真实验室</title><link rel="stylesheet" href="index-style-1.css"><link rel="stylesheet" href="index-attributes.css">
+</head><body><div class="container"><div class="controls"><h1>气体压强产生机理</h1><div class="control-group"><label>下落高度 (h) <span id="val-height">35 cm</span></label> <input id="input-height" max="550" min="150" type="range" value="350"/></div><div class="control-group"><label>豆粒流量 (N) <span id="val-flow">中等</span></label> <input id="input-flow" max="30" min="1" type="range" value="8"/></div><div class="btn-group"><button class="btn btn-start" id="btn-toggle">开始实验</button> <button class="btn btn-reset" id="btn-reset">重置实验</button></div><div class="stats-card"><div class="stat-row"><span class="physim-inline-1">实时冲击力:</span> <span class="stat-value" id="force-val">0.00 N</span></div><div class="stat-row"><span class="physim-inline-2">平均压力模拟:</span> <span class="stat-value" id="avg-force-val">0.00 N</span></div></div><div class="physim-inline-3"><b>教学重点：</b><br/>1. 高度↑ → 速度↑ → 单次冲量↑<br/>2. 流量↑ → 碰撞频率↑ → 压力更稳定</div><div class="physim-inline-4"></div></div><div class="canvas-area"><canvas id="simCanvas"></canvas></div></div><script src="main.js"></script><link rel="stylesheet" href="index-style-2.css"><button id="tp-fs-btn" title="\u5168\u5c4f"><svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"></path></svg></button></body>
+
+</html>

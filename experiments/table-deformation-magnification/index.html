@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+  
+  <meta
+    content="text/html;charset=utf-8"
+    http-equiv="content-type"
+  />
+  <head>
+    <!--tp:⁡‍⁤‍⁡⁣⁠​-->
+    <script src="../../assets/js/experiment-ui.js"></script>
+    <meta charset="utf-8" />
+    <meta
+      content="width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1"
+      name="viewport"
+    />
+    <meta
+      content="TensorPhys 高中物理「放大法观察桌面的微小形变」交互仿真，配合相互作用与平衡的课堂演示与自主探究。"
+      name="description"
+    />
+    <title>放大法观察桌面的微小形变 — TensorPhys 物理仿真实验室</title>
+    <link rel="stylesheet" href="index-style-1.css" />
+    <link rel="stylesheet" href="index-attributes.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="visual-area">
+        <svg
+          id="main-svg"
+          preserveaspectratio="xMidYMid meet"
+          viewbox="0 0 800 500"
+        >
+          <rect
+            fill="var(--table-dark)"
+            height="100"
+            width="20"
+            x="180"
+            y="380"
+          ></rect>
+          <rect
+            fill="var(--table-dark)"
+            height="100"
+            width="20"
+            x="600"
+            y="380"
+          ></rect>
+          <rect
+            fill="#eee"
+            height="350"
+            stroke="#666"
+            width="15"
+            x="740"
+            y="50"
+          ></rect>
+          <g id="ticks" stroke="#333" stroke-width="1"></g>
+          <path
+            d=""
+            fill="none"
+            id="table-surf"
+            stroke="var(--table-wood)"
+            stroke-linecap="round"
+            stroke-width="16"
+          ></path>
+          <g id="f-arrow" opacity="0">
+            <line
+              marker-end="url(#head)"
+              stroke="var(--accent)"
+              stroke-width="4"
+              x1="400"
+              x2="400"
+              y1="280"
+              y2="335"
+            ></line>
+            <text
+              class="label"
+              fill="var(--accent)"
+              font-size="20"
+              x="415"
+              y="320"
+            >
+              F
+            </text>
+          </g>
+          <g id="mirrorN">
+            <rect fill="#7f8c8d" height="4" width="30" x="-15" y="0"></rect>
+            <rect fill="#bdc3c7" height="50" width="4" x="-2" y="-50"></rect>
+            <rect
+              fill="#3498db"
+              height="75"
+              stroke="#2c3e50"
+              width="8"
+              x="-4"
+              y="-120"
+            ></rect>
+            <text class="label" font-size="22" x="-35" y="-100">N</text>
+          </g>
+          <g id="mirrorM">
+            <rect fill="#7f8c8d" height="4" width="30" x="-15" y="0"></rect>
+            <rect fill="#bdc3c7" height="50" width="4" x="-2" y="-50"></rect>
+            <rect
+              fill="#3498db"
+              height="75"
+              stroke="#2c3e50"
+              width="8"
+              x="-4"
+              y="-120"
+            ></rect>
+            <text class="label" font-size="22" x="15" y="-100">M</text>
+          </g>
+          <path
+            d=""
+            fill="none"
+            filter="drop-shadow(0 0 2px #ff0055aa)"
+            id="ray"
+            stroke="var(--laser)"
+            stroke-width="2"
+          ></path>
+          <circle fill="var(--laser)" id="spot" opacity="0" r="5">
+            <animate
+              attributename="r"
+              dur="1.2s"
+              repeatcount="indefinite"
+              values="4;6;4"
+            ></animate>
+          </circle>
+          <defs>
+            <marker
+              id="head"
+              markerheight="7"
+              markerwidth="10"
+              orient="auto"
+              refx="0"
+              refy="3.5"
+            >
+              <polygon fill="var(--accent)" points="0 0, 10 3.5, 0 7"></polygon>
+            </marker>
+          </defs>
+        </svg>
+      </div>
+      <div class="panel">
+        <h3 class="physim-inline-1">操作面板</h3>
+        <p>调节压力F并观察右侧光路变化：</p>
+        <div class="slider-box">
+          <label
+            >施加压力F: <b id="f-val" class="physim-inline-2">0</b> N</label
+          >
+          <input id="force-slider" max="58" min="0" type="range" value="0" />
+        </div>
+        <button data-physim-events="e1">演示光线传播过程</button>
+        <div class="theory-card">
+          <strong>实验原理：放大法</strong
+          ><br />本实验是物理学中“微小量放大”的经典案例：
+          <ul>
+            <li>
+              <strong>角度放大</strong
+              >：桌面发生微小弯曲时，平面镜随之倾斜α角。根据反射定律，反射光线相对于入射光线的偏转角为2α。
+            </li>
+            <li>
+              <strong>光路放大</strong
+              >：利用长距离的光轴，将角度变化转化为刻度尺上明显的线位移Δy。
+            </li>
+            <li>
+              <strong>串联放大</strong>：光线经 M、N
+              两次反射，进一步提高了观察的灵敏度。
+            </li>
+          </ul>
+        </div>
+        <div class="theory-card"></div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+    <link rel="stylesheet" href="index-style-2.css" /><button
+      id="tp-fs-btn"
+      title="\u5168\u5c4f"
+    >
+      <svg
+        fill="none"
+        height="18"
+        stroke="currentColor"
+        stroke-width="2"
+        viewbox="0 0 24 24"
+        width="18"
+      >
+        <path
+          d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"
+        ></path>
+      </svg></button
+    >
+    
+    <script src="index-events.js"></script>
+  </body>
+  
+</html>
