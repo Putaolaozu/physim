@@ -1,0 +1,1 @@
+window['_CCSettings']={'platform':'web-mobile','groupList':['default'],'collisionMatrix':[[!![]]],'hasResourcesBundle':![],'hasStartSceneBundle':![],'remoteBundles':[],'subpackages':[],'launchScene':'db://assets/scene/ball&trough.fire','orientation':'','jsList':[],'bundleVers':{'internal':'69b9a','main':'c17b4'}};
