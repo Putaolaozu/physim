@@ -1,9 +1,106 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-
-<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
-<head><!--tp:⁡‍⁤‍⁡⁣⁠​--><script src="../../assets/js/experiment-ui.js"></script>
-<meta charset="utf-8"/><meta content="noindex,follow" name="robots"/><title>霍曼转移 - 高中物理教学演示</title><link rel="stylesheet" href="style.css"><script src="../../assets/vendor/js/vendor/cdn.jsdelivr.net/npm/echarts/dist/echarts.min.js"></script><link rel="stylesheet" href="index-attributes.css">
-</head><body><div class="page-title">卫星的变轨模型</div><div class="animation-container"><canvas id="mainCanvas"></canvas></div><div class="chart-container"><div class="chart-card"><div class="chart-title">📈 线速度 (km/s)</div><div class="chart-canvas" id="velocityChart"></div></div><div class="chart-card"><div class="chart-title">📈 向心加速度 (m/s²)</div><div class="chart-canvas" id="accelerationChart"></div></div><div class="chart-card"><div class="chart-title">📈 角速度 (rad/s)</div><div class="chart-canvas" id="angularSpeedChart"></div></div><div class="chart-card"><div class="chart-title">📈 轨道周期 (min)</div><div class="chart-canvas" id="periodChart"></div></div></div><div class="control-panel"><div class="panel-section"><div class="section-title">实时状态</div><div class="status-box" id="status">准备就绪</div><div class="param-group"><span class="label">当前高度:</span> <span class="value" id="v-h">---</span></div><div class="param-group"><span class="label">线速度:</span> <span class="value" id="v-v">---</span></div></div><div class="panel-section"><div class="section-title">模拟控制</div><div class="button-group"><button id="pauseBtn">⏸ 暂停</button> <button id="resetBtn">🔄 重置</button></div><div class="speed-slider-container"><div class="speed-display"><span id="speed-value">135×</span></div><input class="speed-slider" id="speed-slider" max="100" min="0" step="any" type="range" value="8.94"/><div class="speed-markers"><span>1×</span><span>750×</span><span>1500×</span></div></div></div><div class="panel-section"><div class="section-title">轨道参数</div><div class="param-group"><span class="label">轨道半径:</span> <span class="value" id="v-r">---</span></div><div class="param-group"><span class="label">向心加速度:</span> <span class="value" id="v-acc">---</span></div><div class="param-group"><span class="label">角速度:</span> <span class="value" id="v-w">---</span></div><div class="param-group"><span class="label">轨道周期:</span> <span class="value" id="v-t">---</span></div></div></div><script src="index-inline-1.js"></script><button id="tp-fs-btn" title="\u5168\u5c4f"><svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"></path></svg></button></body>
-
+  <meta content="text/html;charset=utf-8" http-equiv="content-type" />
+  <head>
+    <!--tp:⁡‍⁤‍⁡⁣⁠​-->
+    <script src="../../assets/js/experiment-ui.js"></script>
+    <meta charset="utf-8" />
+    <meta content="noindex,follow" name="robots" />
+    <title>霍曼转移 - 高中物理教学演示</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="../../assets/vendor/js/vendor/cdn.jsdelivr.net/npm/echarts/dist/echarts.min.js"></script>
+    <link rel="stylesheet" href="index-attributes.css" />
+  </head>
+  <body>
+    <div class="page-title">卫星的变轨模型</div>
+    <div class="animation-container"><canvas id="mainCanvas"></canvas></div>
+    <div class="chart-container">
+      <div class="chart-card">
+        <div class="chart-title">📈 线速度 (km/s)</div>
+        <div class="chart-canvas" id="velocityChart"></div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title">📈 向心加速度 (m/s²)</div>
+        <div class="chart-canvas" id="accelerationChart"></div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title">📈 角速度 (rad/s)</div>
+        <div class="chart-canvas" id="angularSpeedChart"></div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title">📈 轨道周期 (min)</div>
+        <div class="chart-canvas" id="periodChart"></div>
+      </div>
+    </div>
+    <div class="control-panel">
+      <div class="panel-section">
+        <div class="section-title">实时状态</div>
+        <div class="status-box" id="status">准备就绪</div>
+        <div class="param-group">
+          <span class="label">当前高度:</span>
+          <span class="value" id="v-h">---</span>
+        </div>
+        <div class="param-group">
+          <span class="label">线速度:</span>
+          <span class="value" id="v-v">---</span>
+        </div>
+      </div>
+      <div class="panel-section">
+        <div class="section-title">模拟控制</div>
+        <div class="button-group">
+          <button id="pauseBtn">⏸ 暂停</button>
+          <button id="resetBtn">🔄 重置</button>
+        </div>
+        <div class="speed-slider-container">
+          <div class="speed-display"><span id="speed-value">135×</span></div>
+          <input
+            class="speed-slider"
+            id="speed-slider"
+            max="100"
+            min="0"
+            step="any"
+            type="range"
+            value="8.94"
+          />
+          <div class="speed-markers">
+            <span>1×</span><span>750×</span><span>1500×</span>
+          </div>
+        </div>
+      </div>
+      <div class="panel-section">
+        <div class="section-title">轨道参数</div>
+        <div class="param-group">
+          <span class="label">轨道半径:</span>
+          <span class="value" id="v-r">---</span>
+        </div>
+        <div class="param-group">
+          <span class="label">向心加速度:</span>
+          <span class="value" id="v-acc">---</span>
+        </div>
+        <div class="param-group">
+          <span class="label">角速度:</span>
+          <span class="value" id="v-w">---</span>
+        </div>
+        <div class="param-group">
+          <span class="label">轨道周期:</span>
+          <span class="value" id="v-t">---</span>
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+    <button id="tp-fs-btn" title="\u5168\u5c4f">
+      <svg
+        fill="none"
+        height="18"
+        stroke="currentColor"
+        stroke-width="2"
+        viewbox="0 0 24 24"
+        width="18"
+      >
+        <path
+          d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"
+        ></path>
+      </svg>
+    </button>
+  </body>
 </html>

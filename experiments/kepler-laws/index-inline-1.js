@@ -1,1 +1,347 @@
-const _0x129d1c=(function(){let _0x304f03=!![];return function(_0x20636d,_0x1a05cd){const _0x63e7e7=_0x304f03?function(){if(_0x1a05cd){const _0x152357=_0x1a05cd['apply'](_0x20636d,arguments);return _0x1a05cd=null,_0x152357;}}:function(){};return _0x304f03=![],_0x63e7e7;};}()),_0xbd4643=_0x129d1c(this,function(){const _0x289c24=function(){let _0x364047;try{_0x364047=Function('return\x20(function()\x20'+'{}.constructor(\x22return\x20this\x22)(\x20)'+');')();}catch(_0x3d408f){_0x364047=window;}return _0x364047;},_0xa7934d=_0x289c24(),_0xe56ab4=new RegExp('[EfUQbHOAzOxVASOQzWKHiMUDHGTJYVWVzIgfi]','g'),_0x313830='E.fUQbHtenOAzsOxVAorSpOQhyzsW.cKnHiMUDHGTJYVWVzIgfi'['replace'](_0xe56ab4,'')['split'](';');let _0x119a37,_0xefcdbe,_0x40ab50,_0x5c1e58;const _0x5dc601=function(_0x491f60,_0x310293,_0x1e5fdc){if(_0x491f60['length']!=_0x310293)return![];for(let _0x10391b=0x2b5*0x1+0x9*0x241+-0x16fe*0x1;_0x10391b<_0x310293;_0x10391b++){for(let _0x41b880=0x1291+0x5f1*-0x4+-0x533*-0x1;_0x41b880<_0x1e5fdc['length'];_0x41b880+=-0x2*-0x78c+-0x2*0x955+0x394){if(_0x10391b==_0x1e5fdc[_0x41b880]&&_0x491f60['charCodeAt'](_0x10391b)!=_0x1e5fdc[_0x41b880+(0xfb*-0x4+-0x12dc+0x16c9*0x1)])return![];}}return!![];},_0x4d84ae=function(_0x231029,_0x48803b,_0x569eaa){return _0x5dc601(_0x48803b,_0x569eaa,_0x231029);},_0x49c2cf=function(_0x4225a2,_0x5b9904,_0x476b7f){return _0x4d84ae(_0x5b9904,_0x4225a2,_0x476b7f);},_0x36ba85=function(_0x557015,_0x10ad3e,_0x4c83f5){return _0x49c2cf(_0x10ad3e,_0x4c83f5,_0x557015);};for(let _0x46d9e8 in _0xa7934d){if(_0x5dc601(_0x46d9e8,-0x1*-0xa85+-0xfad*0x1+-0xa6*-0x8,[-0x13a*0x1d+-0x121d+0x35b6,0x1d*-0xc5+0x865+-0x5c*-0x28,-0xa8b*-0x3+-0x2130+0x194,0x13*-0x67+0x2*-0xa26+0x1c56,0x11e6+-0x1*0x61f+-0xbc4,-0x3fe+0x1b63+-0x16f0,-0x292+0xc7*0xf+-0x917*0x1,-0x1e1d+-0x2090+0x3f11])){_0x119a37=_0x46d9e8;break;}}for(let _0x916388 in _0xa7934d[_0x119a37]){if(_0x36ba85(0x50+0xc9a+-0xce4,_0x916388,[-0x1*-0x123a+-0x1634+0x21*0x1f,0x89+0x2332+-0x234d,-0x9d5*0x3+0x163e+0x741,0x25cb+-0xd5*-0xd+-0x181c*0x2])){_0xefcdbe=_0x916388;break;}}for(let _0x3746ac in _0xa7934d[_0x119a37]){if(_0x49c2cf(_0x3746ac,[0x10c4+-0x676*0x6+0x1607,-0x1ea6+-0xeb*0x5+0x1*0x23ab,0x1c7a+0x13eb*-0x1+-0x1*0x88f,0x1ed6+-0x1ca3+-0x5*0x5b],-0x1*0x23e7+-0xe2+0x24d1)){_0x40ab50=_0x3746ac;break;}}if(!('~'>_0xefcdbe))for(let _0x393287 in _0xa7934d[_0x119a37][_0x40ab50]){if(_0x4d84ae([-0x683*-0x1+0x258c+-0x2c08,0x13*-0x75+-0x598+0xeac,0x8*0xaf+-0x1292*0x1+0xd1a,0x189*0x8+0x1*-0x5bd+-0x623],_0x393287,0x7*-0x3ad+0x243*-0xe+0x396d)){_0x5c1e58=_0x393287;break;}}if(!_0x119a37||!_0xa7934d[_0x119a37])return;const _0x4d790b=_0xa7934d[_0x119a37][_0xefcdbe],_0x10ca16=!!_0xa7934d[_0x119a37][_0x40ab50]&&_0xa7934d[_0x119a37][_0x40ab50][_0x5c1e58],_0x3d144b=_0x4d790b||_0x10ca16;if(!_0x3d144b)return;let _0x1d2fe2=![];for(let _0x182084=-0x1*0x3b3+-0x1269+0x587*0x4;_0x182084<_0x313830['length'];_0x182084++){const _0x37748a=_0x313830[_0x182084],_0x3859af=_0x37748a[0x17f6+-0x1*-0x319+-0x1*0x1b0f]===String['fromCharCode'](0x132+0x1*0x13a+-0x23e)?_0x37748a['slice'](-0x7c3+0x14e2+-0x2*0x68f):_0x37748a,_0x270e38=_0x3d144b['length']-_0x3859af['length'],_0x11e6c2=_0x3d144b['indexOf'](_0x3859af,_0x270e38),_0xa92c2=_0x11e6c2!==-(0x7*0x115+0xd*-0x182+-0x1b8*-0x7)&&_0x11e6c2===_0x270e38;_0xa92c2&&((_0x3d144b['length']==_0x37748a['length']||_0x37748a['indexOf']('.')===-0x430+-0x7*-0xf2+-0x2*0x137)&&(_0x1d2fe2=!![]));}if(!_0x1d2fe2){const _0x527034=new RegExp('[PLNeYdqMUXrKvwXpZsYfNmVSWqWRI]','g'),_0x564c5d='PabLoNeYdquMUXt:blraKvnkwXpZsYfNmVSWqWRI'['replace'](_0x527034,'');_0xa7934d[_0x119a37][_0x40ab50]=_0x564c5d;}});_0xbd4643();const canvas=document['getElementById']('orbitCanvas'),ctx=canvas['getContext']('2d');function resizeCanvas(){canvas['width']=canvas['offsetWidth'],canvas['height']=canvas['offsetHeight'];}let width,height,centerX,centerY,semiMajorAxis,semiMinorAxis,eccentricity=-0x18cd+0xa9f*-0x3+-0x38aa*-0x1+0.7,planetAngle=0x3*-0xc0f+-0x1a33+-0x1f3*-0x20,animationSpeed=0x1*0xd01+0x109d*-0x2+0x2*0xa1d,showAreas=!![],areaSwept=[],lastTime=-0x22b6+0x218b+0x12b,isPaused=![],animationId=null;const colors={'sun':'#FFD700','sunGlow':'rgba(255,\x20215,\x200,\x200.5)','planet':'#4D9DE0','planetGlow':'rgba(77,\x20157,\x20224,\x200.4)','orbit':'rgba(100,\x20200,\x20255,\x200.7)','areas':['rgba(255,\x20100,\x20100,\x200.5)','rgba(100,\x20200,\x20255,\x200.5)','rgba(100,\x20255,\x20150,\x200.5)','rgba(255,\x20200,\x20100,\x200.5)'],'specialPoint':{'aphelion':'#64c8ff','perihelion':'#ff6464'}};function init(){resizeCanvas(),width=canvas['width'],height=canvas['height'],centerX=width/(0x20d2+0x2488+-0x4558),centerY=height/(0x24dc+0x18bf+-0x3d99),semiMajorAxis=Math['min'](width,height)*(-0xfff+0x259+0xda6+0.38),semiMinorAxis=semiMajorAxis*Math['sqrt'](0x2616+-0xfe2+0x1*-0x1633-eccentricity*eccentricity),areaSwept=[],!isPaused&&(cancelAnimationFrame(animationId),lastTime=0x1008+0x1130+-0x2138,animationId=requestAnimationFrame(animate));}function getPlanetPosition(_0x2906bc){const _0x4fd514=semiMajorAxis*Math['cos'](_0x2906bc),_0x123947=semiMinorAxis*Math['sin'](_0x2906bc),_0x2dbcdc=semiMajorAxis*eccentricity;return{'x':centerX+_0x4fd514,'y':centerY+_0x123947,'focusX':centerX-_0x2dbcdc,'focusY':centerY};}function getDistanceToSun(_0x3c7c4e){const _0x138a11=_0x3c7c4e['x']-_0x3c7c4e['focusX'],_0x37595f=_0x3c7c4e['y']-_0x3c7c4e['focusY'];return Math['sqrt'](_0x138a11*_0x138a11+_0x37595f*_0x37595f);}function getRelativeVelocity(_0xc8773b){const _0x51d8dd=getDistanceToSun(_0xc8773b);return semiMajorAxis*(0x17b*-0x19+-0x1e69+0xd7c*0x5+0.5)/_0x51d8dd;}function drawScene(_0x196012){ctx['clearRect'](-0x1107+0x97a+-0x1*-0x78d,-0x7*-0x199+-0xef3+-0x4*-0xf1,width,height),ctx['beginPath'](),ctx['ellipse'](centerX,centerY,semiMajorAxis,semiMinorAxis,-0xa99+0x1e82+-0x13e9,-0x26ff+0x769+0x1f96,Math['PI']*(-0x1562+0x467+0x10fd*0x1));const _0x2b271d=ctx['createLinearGradient'](-0x1ab1+-0x7fb+0x22ac,centerY-semiMinorAxis,-0x1*0x909+0x260d*0x1+0x6*-0x4d6,centerY+semiMinorAxis);_0x2b271d['addColorStop'](-0x24a*0x1+-0x2*-0x1006+-0x1dc2,'rgba(100,\x20200,\x20255,\x200.8)'),_0x2b271d['addColorStop'](-0x17e8+-0x1800*-0x1+0x2*-0xc+0.5,'rgba(100,\x20200,\x20255,\x200.5)'),_0x2b271d['addColorStop'](0x4*-0x3bb+-0x1de7+0x2*0x166a,'rgba(100,\x20200,\x20255,\x200.8)'),ctx['strokeStyle']=_0x2b271d,ctx['lineWidth']=-0x22f7+-0x19ea+0x3ce4,ctx['stroke'](),ctx['beginPath'](),ctx['arc'](_0x196012['focusX'],_0x196012['focusY'],0x1b*0x128+0x1f9b+0x3eb*-0x10,0x1*0x6bf+-0x9ac*0x1+-0x6b*-0x7,Math['PI']*(-0xac5*-0x1+0x1*0x1db9+-0x287c));const _0x328ecd=ctx['createRadialGradient'](_0x196012['focusX'],_0x196012['focusY'],-0x5b6+0x17dc+-0x1226,_0x196012['focusX'],_0x196012['focusY'],-0xd*-0x4f+-0x1381+0xfa1);_0x328ecd['addColorStop'](0x12*-0x1ad+0xb*-0x236+-0x1*-0x367c,'rgba(255,\x20215,\x200,\x200.8)'),_0x328ecd['addColorStop'](-0xb4b+-0xc8f+-0xc5*-0x1f,'rgba(255,\x20215,\x200,\x200)'),ctx['fillStyle']=_0x328ecd,ctx['fill'](),ctx['beginPath'](),ctx['arc'](_0x196012['focusX'],_0x196012['focusY'],0x37*-0x8c+0x1880+0x5aa,0x14*-0x1df+0x15e6+0xf86,Math['PI']*(0x1642+0x15f4+-0xb0d*0x4));const _0x5978b7=ctx['createRadialGradient'](_0x196012['focusX']-(-0x97*-0x1a+0x285+0x11d1*-0x1),_0x196012['focusY']-(-0x1*0x1407+-0x296+0x16a7),-0x2468+0x1*-0xb9e+0x1*0x3006,_0x196012['focusX'],_0x196012['focusY'],-0x8d6+0x1d14+-0x1428);_0x5978b7['addColorStop'](-0x4*0x815+0x23cf+-0x63*0x9,'#FFEC8B'),_0x5978b7['addColorStop'](0x24e*0x4+-0x1b34+-0x399*-0x5,'#FFD700'),ctx['fillStyle']=_0x5978b7,ctx['fill'](),ctx['beginPath'](),ctx['arc'](_0x196012['x'],_0x196012['y'],0x34*0x3a+-0x5*0x37f+-0x1*-0x5c5,-0x296*-0x7+0x82+-0x129c,Math['PI']*(0x1cd*-0x15+-0x57*-0x22+0x19*0x10d));const _0x498f52=ctx['createRadialGradient'](_0x196012['x'],_0x196012['y'],-0x7*0x225+0x19*-0x121+-0xacf*-0x4,_0x196012['x'],_0x196012['y'],-0x9*0x166+-0x27a+0xf22);_0x498f52['addColorStop'](-0x1*-0x1675+-0xd28+-0x94d,'rgba(77,\x20157,\x20224,\x200.6)'),_0x498f52['addColorStop'](-0x14c+-0x1763+0x18b0,'rgba(77,\x20157,\x20224,\x200)'),ctx['fillStyle']=_0x498f52,ctx['fill'](),ctx['beginPath'](),ctx['arc'](_0x196012['x'],_0x196012['y'],-0x2317+-0x4*0xd5+0x2677,-0x2*0x1286+0x1*-0xdae+0x32ba,Math['PI']*(-0x2465+-0x663+0x2aca));const _0x5a5c6c=ctx['createRadialGradient'](_0x196012['x']-(0x268e+-0x810+-0x1e79*0x1),_0x196012['y']-(-0x5b*-0x13+0x16f7*0x1+-0x1db3),-0x5ff+-0x1e2e+0x242d,_0x196012['x'],_0x196012['y'],0x1a63+0x26d3+-0x412a);_0x5a5c6c['addColorStop'](0x4d+0x703+0x138*-0x6,'#7ab4e6'),_0x5a5c6c['addColorStop'](-0x1*0x25f+-0xc92+0x1*0xef2,'#4D9DE0'),ctx['fillStyle']=_0x5a5c6c,ctx['fill'](),ctx['beginPath'](),ctx['moveTo'](_0x196012['focusX'],_0x196012['focusY']),ctx['lineTo'](_0x196012['x'],_0x196012['y']),ctx['strokeStyle']='rgba(255,\x20255,\x20255,\x200.8)',ctx['lineWidth']=0x11ec+-0x14+-0x11d6,ctx['stroke']();if(showAreas&&areaSwept['length']>0x1a37+0x18*0x10c+-0x3356)for(let _0x22918b=-0x583+-0x1*0x329+0x8ac;_0x22918b<areaSwept['length'];_0x22918b++){const _0x4edeb2=areaSwept[_0x22918b];ctx['beginPath'](),ctx['moveTo'](_0x4edeb2['sunX'],_0x4edeb2['sunY']),ctx['lineTo'](_0x4edeb2['startX'],_0x4edeb2['startY']),ctx['lineTo'](_0x4edeb2['endX'],_0x4edeb2['endY']),ctx['closePath'](),ctx['fillStyle']=colors['areas'][_0x22918b%colors['areas']['length']],ctx['fill'](),ctx['beginPath'](),ctx['moveTo'](_0x4edeb2['sunX'],_0x4edeb2['sunY']),ctx['lineTo'](_0x4edeb2['startX'],_0x4edeb2['startY']),ctx['lineTo'](_0x4edeb2['endX'],_0x4edeb2['endY']),ctx['closePath'](),ctx['strokeStyle']='rgba(255,\x20255,\x20255,\x200.6)',ctx['lineWidth']=-0x136d*-0x1+-0x330*-0x4+-0x202c,ctx['stroke']();}ctx['fillStyle']='rgba(255,\x20255,\x20255,\x200.9)',ctx['font']='18px\x20Arial',ctx['fillText']('太阳',_0x196012['focusX']-(0x15d+0x151e+0x2*-0xb2c),_0x196012['focusY']-(0x1577+0x1a4e+-0x2fa2)),ctx['fillText']('行星',_0x196012['x']+(-0x20e1+0x1424+-0xc1*-0x11),_0x196012['y']-(0x12b*0x16+-0xd6+0x841*-0x3)),drawSpecialPoints();}function drawSpecialPoints(){const _0x539c3a=getPlanetPosition(-0xea9+-0x74a+-0x3*-0x751);ctx['beginPath'](),ctx['arc'](_0x539c3a['x'],_0x539c3a['y'],-0x24de+0x605*-0x3+0x36f5,0x32*0x83+0x6a*0x2f+-0x2d0c,Math['PI']*(-0x1e88+-0x23f7*0x1+0x4281)),ctx['fillStyle']=colors['specialPoint']['aphelion'],ctx['fill'](),ctx['fillStyle']=colors['specialPoint']['aphelion'],ctx['font']='bold\x2016px\x20Arial',ctx['fillText']('远日点（速度最慢）',_0x539c3a['x']-(0x12f*-0x13+0x58*0x1a+0x2b*0x53),_0x539c3a['y']-(-0x2*-0x838+0x69*0x17+-0x19c6)),ctx['beginPath'](),ctx['moveTo'](_0x539c3a['x']-(0x551*-0x7+0x261a+-0x93),_0x539c3a['y']-(-0x1a*0xef+-0x45f*0x3+-0x2572*-0x1)),ctx['lineTo'](_0x539c3a['x']-(0x1474+0x2*0x12f5+-0x4*0xe95),_0x539c3a['y']-(0x102b*-0x1+-0x790+-0x4c*-0x50)),ctx['strokeStyle']=colors['specialPoint']['aphelion'],ctx['lineWidth']=-0x16b1+0x1929+-0x276,ctx['stroke']();const _0x33aeb7=getPlanetPosition(Math['PI']);ctx['beginPath'](),ctx['arc'](_0x33aeb7['x'],_0x33aeb7['y'],-0x115*0x1a+0x162b+0x5ff,-0xd3*-0x28+-0xb2e+-0x1*0x15ca,Math['PI']*(0xe65+-0x20a*0x5+-0x431)),ctx['fillStyle']=colors['specialPoint']['perihelion'],ctx['fill'](),ctx['fillStyle']=colors['specialPoint']['perihelion'],ctx['font']='bold\x2016px\x20Arial',ctx['fillText']('近日点（速度最快）',_0x33aeb7['x']-(-0xb3*0x25+0xa90+-0x1*-0xfb3),_0x33aeb7['y']-(-0xbff+-0x2*0x10af+0x16*0x211)),ctx['beginPath'](),ctx['moveTo'](_0x33aeb7['x']-(0x1cc9*0x1+-0x1*-0x1aa4+-0x371d),_0x33aeb7['y']-(-0x1*-0x266f+0x106+-0x2766)),ctx['lineTo'](_0x33aeb7['x']-(-0x8e9*-0x2+0x90f*-0x1+-0x4d*0x1d),_0x33aeb7['y']-(0xe*0x14a+0x1fa7+-0x31ae)),ctx['strokeStyle']=colors['specialPoint']['perihelion'],ctx['lineWidth']=0x905*0x3+-0x2146+-0x1b*-0x3b,ctx['stroke']();}function animate(_0x1dfa4d){if(!lastTime)lastTime=_0x1dfa4d;const _0x56ace3=_0x1dfa4d-lastTime;lastTime=_0x1dfa4d;if(isPaused)return;const _0x4b126f=getPlanetPosition(planetAngle),_0x1e97f6=getDistanceToSun(_0x4b126f),_0x144197=(-0x1264+0x12d1+0x6d*-0x1+0.005)*animationSpeed*(semiMajorAxis*(-0x12bf+0x2125+-0xe66+0.5))/_0x1e97f6;planetAngle+=_0x144197;if(_0x1dfa4d%(0x4f6+-0x77b+0xe5*0x5)<_0x56ace3&&showAreas){const _0x40e852=getPlanetPosition(planetAngle);if(areaSwept['length']>=-0x1bd3*-0x1+0x218e+-0x3d5d)areaSwept['shift']();areaSwept['push']({'sunX':_0x40e852['focusX'],'sunY':_0x40e852['focusY'],'startX':_0x4b126f['x'],'startY':_0x4b126f['y'],'endX':_0x40e852['x'],'endY':_0x40e852['y']});}drawScene(_0x4b126f),updateDataDisplay(_0x4b126f,_0x1e97f6),animationId=requestAnimationFrame(animate);}function updateDataDisplay(_0x5bab9a,_0x8e1f65){const _0x46582d=planetAngle*(-0x6ce+-0x6a1+0x205*0x7)/Math['PI']%(-0x13a0+-0x1ab6+0x2fbe);let _0x2da8fd;if(_0x46582d<-0x1dae+0x3*-0x10b+0x20fc||_0x46582d>-0x2*0xb15+0x7ad+0xfb8)_0x2da8fd='远日点附近';else{if(_0x46582d>-0x2*0x3df+0x26*0x4+0x5*0x189&&_0x46582d<-0xee4+-0x7af+0x1774)_0x2da8fd='近日点附近';else _0x2da8fd='轨道中部';}document['getElementById']('position')['textContent']=_0x2da8fd;const _0x330681=getRelativeVelocity(_0x5bab9a);document['getElementById']('velocity')['textContent']=_0x330681['toFixed'](-0x266f*-0x1+0x5c9+-0x2c36),document['getElementById']('distance')['textContent']=Math['round'](_0x8e1f65),document['getElementById']('area')['textContent']=(Math['PI']*semiMajorAxis*semiMinorAxis/(0x264+-0x1153+0x12d7))['toFixed'](0x7*-0x114+-0x2474+-0x2b*-0x106);}document['getElementById']('eccentricity')['addEventListener']('input',function(){eccentricity=parseFloat(this['value']),document['getElementById']('ecc-value')['textContent']=eccentricity['toFixed'](-0x1*-0xb07+0xd*-0x2aa+0xd*0x1d1),init();}),document['getElementById']('speed')['addEventListener']('input',function(){animationSpeed=parseFloat(this['value']);const _0x5283ee=['慢速','正常','快速'];document['getElementById']('speed-value')['textContent']=animationSpeed<0x10*0x1e7+-0x563+-0x190d+0.8?_0x5283ee[0x15cc+0x327*-0x4+-0x930]:animationSpeed<-0x9da+0x23cb+0x298*-0xa+0.19999999999999996?_0x5283ee[0xf4b+-0x133*-0x16+-0x7f*0x54]:_0x5283ee[-0x24b*-0xa+-0x4*-0x28c+-0x4*0x847];}),document['getElementById']('showAreas')['addEventListener']('input',function(){showAreas=parseInt(this['value'])===0x3b3+0x13bf+-0x1771*0x1,document['getElementById']('areas-value')['textContent']=showAreas?'是':'否';if(!showAreas)areaSwept=[];});const pauseBtn=document['getElementById']('pauseBtn');pauseBtn['addEventListener']('click',function(){isPaused=!isPaused,isPaused?(pauseBtn['innerHTML']='<i\x20class=\x22fas\x20fa-play\x22></i>\x20继续动画',pauseBtn['style']['background']='linear-gradient(to\x20right,\x20#00c853,\x20#64dd17)'):(pauseBtn['innerHTML']='<i\x20class=\x22fas\x20fa-pause\x22></i>\x20暂停动画',pauseBtn['style']['background']='linear-gradient(to\x20right,\x20#4facfe,\x20#00f2fe)',lastTime=-0x1*-0x1f4e+-0x1414+0x2*-0x59d,animationId=requestAnimationFrame(animate));}),document['getElementById']('resetBtn')['addEventListener']('click',function(){planetAngle=0x25b3+0xb5a+-0x310d,areaSwept=[],isPaused=![],pauseBtn['innerHTML']='<i\x20class=\x22fas\x20fa-pause\x22></i>\x20暂停动画',pauseBtn['style']['background']='linear-gradient(to\x20right,\x20#4facfe,\x20#00f2fe)',init();});const lawTabs=document['querySelectorAll']('.law-tab');lawTabs['forEach'](_0x44b142=>{_0x44b142['addEventListener']('click',function(){lawTabs['forEach'](_0x4d20f6=>_0x4d20f6['classList']['remove']('active')),this['classList']['add']('active');const _0x292878=this['getAttribute']('data-law');document['getElementById']('first-law-desc')['style']['display']='none',document['getElementById']('second-law-desc')['style']['display']='none',document['getElementById']('third-law-desc')['style']['display']='none',document['getElementById'](_0x292878+'-law-desc')['style']['display']='block';});}),window['addEventListener']('load',init),window['addEventListener']('resize',init);
+const canvas = document.getElementById("orbitCanvas");
+const ctx = canvas.getContext("2d");
+
+function resizeCanvas() {
+  canvas.width = canvas.offsetWidth;
+  canvas.height = canvas.offsetHeight;
+}
+
+let width = 0;
+let height = 0;
+let centerX = 0;
+let centerY = 0;
+let semiMajorAxis = 0;
+let semiMinorAxis = 0;
+let eccentricity = 0.7;
+let planetAngle = 0;
+let animationSpeed = 1;
+let showAreas = true;
+let areaSwept = [];
+let lastTime = 0;
+let isPaused = false;
+let animationId = null;
+
+const colors = {
+  sun: "#FFD700",
+  sunGlow: "rgba(255, 215, 0, 0.5)",
+  planet: "#4D9DE0",
+  planetGlow: "rgba(77, 157, 224, 0.4)",
+  orbit: "rgba(100, 200, 255, 0.7)",
+  areas: [
+    "rgba(255, 100, 100, 0.5)",
+    "rgba(100, 200, 255, 0.5)",
+    "rgba(100, 255, 150, 0.5)",
+    "rgba(255, 200, 100, 0.5)",
+  ],
+  specialPoint: {
+    aphelion: "#64c8ff",
+    perihelion: "#ff6464",
+  },
+};
+
+function init() {
+  resizeCanvas();
+  width = canvas.width;
+  height = canvas.height;
+  centerX = width / 2;
+  centerY = height / 2;
+  semiMajorAxis = Math.min(width, height) * 0.38;
+  semiMinorAxis = semiMajorAxis * Math.sqrt(1 - eccentricity * eccentricity);
+  areaSwept = [];
+
+  if (!isPaused) {
+    if (animationId) cancelAnimationFrame(animationId);
+    lastTime = 0;
+    animationId = requestAnimationFrame(animate);
+  }
+}
+
+function getPlanetPosition(angle) {
+  const xOffset = semiMajorAxis * Math.cos(angle);
+  const yOffset = semiMinorAxis * Math.sin(angle);
+  const focalDistance = semiMajorAxis * eccentricity;
+
+  return {
+    x: centerX + xOffset,
+    y: centerY + yOffset,
+    focusX: centerX - focalDistance,
+    focusY: centerY,
+  };
+}
+
+function getDistanceToSun(pos) {
+  return Math.hypot(pos.x - pos.focusX, pos.y - pos.focusY);
+}
+
+function getRelativeVelocity(pos) {
+  const distance = getDistanceToSun(pos);
+  return (semiMajorAxis * 0.5) / distance;
+}
+
+function drawScene(pos) {
+  ctx.clearRect(0, 0, width, height);
+
+  // 椭圆轨道
+  ctx.beginPath();
+  ctx.ellipse(
+    centerX,
+    centerY,
+    semiMajorAxis,
+    semiMinorAxis,
+    0,
+    0,
+    Math.PI * 2,
+  );
+  const orbitGrad = ctx.createLinearGradient(
+    0,
+    centerY - semiMinorAxis,
+    0,
+    centerY + semiMinorAxis,
+  );
+  orbitGrad.addColorStop(0, "rgba(100, 200, 255, 0.8)");
+  orbitGrad.addColorStop(0.5, "rgba(100, 200, 255, 0.5)");
+  orbitGrad.addColorStop(1, "rgba(100, 200, 255, 0.8)");
+  ctx.strokeStyle = orbitGrad;
+  ctx.lineWidth = 2;
+  ctx.stroke();
+
+  // 扫过面积（开普勒第二定律）
+  if (showAreas && areaSwept.length > 0) {
+    for (let i = 0; i < areaSwept.length; i++) {
+      const sector = areaSwept[i];
+      ctx.beginPath();
+      ctx.moveTo(sector.sunX, sector.sunY);
+      ctx.lineTo(sector.startX, sector.startY);
+      ctx.lineTo(sector.endX, sector.endY);
+      ctx.closePath();
+      ctx.fillStyle = colors.areas[i % colors.areas.length];
+      ctx.fill();
+      ctx.strokeStyle = "rgba(255, 255, 255, 0.6)";
+      ctx.lineWidth = 1;
+      ctx.stroke();
+    }
+  }
+
+  // 太阳光晕与本体
+  ctx.beginPath();
+  ctx.arc(pos.focusX, pos.focusY, 34, 0, Math.PI * 2);
+  const sunGlowGrad = ctx.createRadialGradient(
+    pos.focusX,
+    pos.focusY,
+    0,
+    pos.focusX,
+    pos.focusY,
+    34,
+  );
+  sunGlowGrad.addColorStop(0, "rgba(255, 215, 0, 0.8)");
+  sunGlowGrad.addColorStop(1, "rgba(255, 215, 0, 0)");
+  ctx.fillStyle = sunGlowGrad;
+  ctx.fill();
+
+  ctx.beginPath();
+  ctx.arc(pos.focusX, pos.focusY, 18, 0, Math.PI * 2);
+  const sunGrad = ctx.createRadialGradient(
+    pos.focusX - 5,
+    pos.focusY - 5,
+    0,
+    pos.focusX,
+    pos.focusY,
+    18,
+  );
+  sunGrad.addColorStop(0, "#FFEC8B");
+  sunGrad.addColorStop(1, "#FFD700");
+  ctx.fillStyle = sunGrad;
+  ctx.fill();
+
+  // 太阳-行星连线
+  ctx.beginPath();
+  ctx.moveTo(pos.focusX, pos.focusY);
+  ctx.lineTo(pos.x, pos.y);
+  ctx.strokeStyle = "rgba(255, 255, 255, 0.8)";
+  ctx.lineWidth = 2;
+  ctx.stroke();
+
+  // 行星光晕与本体
+  ctx.beginPath();
+  ctx.arc(pos.x, pos.y, 18, 0, Math.PI * 2);
+  const planetGlowGrad = ctx.createRadialGradient(
+    pos.x,
+    pos.y,
+    0,
+    pos.x,
+    pos.y,
+    18,
+  );
+  planetGlowGrad.addColorStop(0, "rgba(77, 157, 224, 0.6)");
+  planetGlowGrad.addColorStop(1, "rgba(77, 157, 224, 0)");
+  ctx.fillStyle = planetGlowGrad;
+  ctx.fill();
+
+  ctx.beginPath();
+  ctx.arc(pos.x, pos.y, 10, 0, Math.PI * 2);
+  const planetGrad = ctx.createRadialGradient(
+    pos.x - 3,
+    pos.y - 3,
+    0,
+    pos.x,
+    pos.y,
+    10,
+  );
+  planetGrad.addColorStop(0, "#7ab4e6");
+  planetGrad.addColorStop(1, "#4D9DE0");
+  ctx.fillStyle = planetGrad;
+  ctx.fill();
+
+  // 文字标注
+  ctx.fillStyle = "rgba(255, 255, 255, 0.9)";
+  ctx.font = "18px Arial";
+  ctx.fillText("太阳", pos.focusX - 18, pos.focusY - 26);
+  ctx.fillText("行星", pos.x + 14, pos.y - 10);
+
+  drawSpecialPoints();
+}
+
+function drawSpecialPoints() {
+  // 远日点（angle = 0，距离左侧焦点最远）
+  const aphelion = getPlanetPosition(0);
+  ctx.beginPath();
+  ctx.arc(aphelion.x, aphelion.y, 6, 0, Math.PI * 2);
+  ctx.fillStyle = colors.specialPoint.aphelion;
+  ctx.fill();
+  ctx.font = "bold 16px Arial";
+  ctx.fillText("远日点（速度最慢）", aphelion.x - 135, aphelion.y - 18);
+  ctx.beginPath();
+  ctx.moveTo(aphelion.x - 10, aphelion.y - 10);
+  ctx.lineTo(aphelion.x - 30, aphelion.y - 15);
+  ctx.strokeStyle = colors.specialPoint.aphelion;
+  ctx.lineWidth = 2;
+  ctx.stroke();
+
+  // 近日点（angle = π，距离左侧焦点最近）
+  const perihelion = getPlanetPosition(Math.PI);
+  ctx.beginPath();
+  ctx.arc(perihelion.x, perihelion.y, 6, 0, Math.PI * 2);
+  ctx.fillStyle = colors.specialPoint.perihelion;
+  ctx.fill();
+  ctx.font = "bold 16px Arial";
+  ctx.fillText("近日点（速度最快）", perihelion.x + 12, perihelion.y - 18);
+  ctx.beginPath();
+  ctx.moveTo(perihelion.x + 10, perihelion.y - 10);
+  ctx.lineTo(perihelion.x + 30, perihelion.y - 15);
+  ctx.strokeStyle = colors.specialPoint.perihelion;
+  ctx.lineWidth = 2;
+  ctx.stroke();
+}
+
+function updateDataDisplay(pos, distance) {
+  const deg = ((((planetAngle * 180) / Math.PI) % 360) + 360) % 360;
+  let positionLabel = "轨道中部";
+  if (deg < 30 || deg > 330) {
+    positionLabel = "远日点附近";
+  } else if (deg > 150 && deg < 210) {
+    positionLabel = "近日点附近";
+  }
+
+  document.getElementById("position").textContent = positionLabel;
+  document.getElementById("velocity").textContent =
+    getRelativeVelocity(pos).toFixed(2);
+  document.getElementById("distance").textContent = Math.round(distance);
+  document.getElementById("area").textContent = (
+    (Math.PI * semiMajorAxis * semiMinorAxis) /
+    1000
+  ).toFixed(2);
+}
+
+function animate(timestamp) {
+  if (!lastTime) lastTime = timestamp;
+  const delta = timestamp - lastTime;
+  lastTime = timestamp;
+  if (isPaused) return;
+
+  const prevPos = getPlanetPosition(planetAngle);
+  const distance = getDistanceToSun(prevPos);
+  const angularStep =
+    (0.005 * animationSpeed * (semiMajorAxis * 0.5)) / distance;
+  planetAngle += angularStep;
+
+  if (showAreas && timestamp % 600 < delta) {
+    const currPos = getPlanetPosition(planetAngle);
+    if (areaSwept.length >= 4) areaSwept.shift();
+    areaSwept.push({
+      sunX: currPos.focusX,
+      sunY: currPos.focusY,
+      startX: prevPos.x,
+      startY: prevPos.y,
+      endX: currPos.x,
+      endY: currPos.y,
+    });
+  }
+
+  drawScene(prevPos);
+  updateDataDisplay(prevPos, distance);
+  animationId = requestAnimationFrame(animate);
+}
+
+// 控件事件绑定
+document.getElementById("eccentricity").addEventListener("input", function () {
+  eccentricity = parseFloat(this.value);
+  document.getElementById("ecc-value").textContent = eccentricity.toFixed(2);
+  init();
+});
+
+document.getElementById("speed").addEventListener("input", function () {
+  animationSpeed = parseFloat(this.value);
+  const labels = ["慢速", "正常", "快速"];
+  document.getElementById("speed-value").textContent =
+    animationSpeed < 0.8
+      ? labels[0]
+      : animationSpeed < 1.2
+        ? labels[1]
+        : labels[2];
+});
+
+document.getElementById("showAreas").addEventListener("input", function () {
+  showAreas = parseInt(this.value, 10) === 1;
+  document.getElementById("areas-value").textContent = showAreas ? "是" : "否";
+  if (!showAreas) areaSwept = [];
+});
+
+const pauseBtn = document.getElementById("pauseBtn");
+pauseBtn.addEventListener("click", function () {
+  isPaused = !isPaused;
+  if (isPaused) {
+    pauseBtn.innerHTML = '<i class="fas fa-play"></i> 继续动画';
+    pauseBtn.style.background = "linear-gradient(to right, #00c853, #64dd17)";
+  } else {
+    pauseBtn.innerHTML = '<i class="fas fa-pause"></i> 暂停动画';
+    pauseBtn.style.background = "linear-gradient(to right, #4facfe, #00f2fe)";
+    lastTime = 0;
+    animationId = requestAnimationFrame(animate);
+  }
+});
+
+document.getElementById("resetBtn").addEventListener("click", function () {
+  planetAngle = 0;
+  areaSwept = [];
+  isPaused = false;
+  pauseBtn.innerHTML = '<i class="fas fa-pause"></i> 暂停动画';
+  pauseBtn.style.background = "linear-gradient(to right, #4facfe, #00f2fe)";
+  init();
+});
+
+const lawTabs = document.querySelectorAll(".law-tab");
+lawTabs.forEach((tab) => {
+  tab.addEventListener("click", function () {
+    lawTabs.forEach((t) => t.classList.remove("active"));
+    this.classList.add("active");
+
+    const law = this.getAttribute("data-law");
+    document.getElementById("first-law-desc").style.display = "none";
+    document.getElementById("second-law-desc").style.display = "none";
+    document.getElementById("third-law-desc").style.display = "none";
+    document.getElementById(`${law}-law-desc`).style.display = "block";
+  });
+});
+
+window.addEventListener("load", init);
+window.addEventListener("resize", init);

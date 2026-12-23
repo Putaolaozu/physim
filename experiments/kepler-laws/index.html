@@ -1,9 +1,258 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-
-<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
-<head><!--tp:⁡‍⁤‍⁡⁣⁠​--><script src="../../assets/js/experiment-ui.js"></script>
-<meta charset="utf-8"/><meta content="noindex,follow" name="robots"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>开普勒三定律完整演示</title><link href="../../assets/vendor/css/vendor/cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="index-attributes.css">
-</head><body><div class="container"><header><h1><i class="fas fa-star-and-crescent"></i> 开普勒行星运动定律</h1><p class="subtitle">探索开普勒三大行星运动定律：轨道定律、面积定律和周期定律，了解行星如何围绕太阳运动</p><div class="law-tabs"><div class="law-tab active" data-law="first">第一定律（轨道定律）</div><div class="law-tab" data-law="second">第二定律（面积定律）</div><div class="law-tab" data-law="third">第三定律（周期定律）</div></div></header><div class="content"><div class="animation-container"><div class="canvas-header"><h2 class="canvas-title"><i class="fas fa-satellite"></i> 行星轨道模拟系统</h2><div class="controls-row"><button class="control-btn" id="pauseBtn"><i class="fas fa-pause"></i> 暂停动画</button> <button class="control-btn reset" id="resetBtn"><i class="fas fa-redo"></i> 重置模拟</button></div></div><canvas id="orbitCanvas"></canvas></div><div class="info-panel"><h2 class="panel-title"><i class="fas fa-info-circle"></i> 定律说明</h2><div class="law-description"><div id="first-law-desc"><p><strong>开普勒第一定律（轨道定律）</strong>：所有行星绕太阳运动的轨道都是椭圆，太阳处在椭圆的一个焦点上。</p><p>这打破了古希腊天文学家认为天体运动轨道是完美的圆形的观念。</p></div><div id="second-law-desc" class="physim-inline-1"><p><strong>开普勒第二定律（面积定律）</strong>：在相等的时间内，行星与太阳的连线所扫过的面积相等。</p><p>这意味着行星在近日点附近运行速度更快，在远日点附近运行速度更慢。</p></div><div id="third-law-desc" class="physim-inline-2"><p><strong>开普勒第三定律（周期定律）</strong>：行星公转周期的平方与其轨道半长轴的立方成正比。</p><p>数学表达式：<strong>T²/a³ = 常数</strong>（对于太阳系所有行星，这个常数都相同）</p></div></div><h2 class="panel-title"><i class="fas fa-sliders-h"></i> 参数控制</h2><div class="controls"><div class="control-group"><label for="eccentricity"><span><i class="fas fa-oval"></i> 轨道离心率:</span> <span id="ecc-value">0.7</span></label> <input id="eccentricity" max="0.9" min="0.1" step="0.01" type="range" value="0.7"/></div><div class="control-group"><label for="speed"><span><i class="fas fa-tachometer-alt"></i> 动画速度:</span> <span id="speed-value">正常</span></label> <input id="speed" max="2" min="0.5" step="0.1" type="range" value="1"/></div><div class="control-group"><label for="showAreas"><span><i class="fas fa-shapes"></i> 显示扫过面积:</span> <span id="areas-value">是</span></label> <input id="showAreas" max="1" min="0" step="1" type="range" value="1"/></div></div><h2 class="panel-title"><i class="fas fa-chart-line"></i> 轨道数据</h2><div class="data-display"><div class="data-item"><div class="data-label"><i class="fas fa-map-marker-alt"></i> 当前位置</div><div class="data-value" id="position">远日点</div></div><div class="data-item"><div class="data-label"><i class="fas fa-tachometer-alt"></i> 相对速度</div><div class="data-value" id="velocity">0.3</div></div><div class="data-item"><div class="data-label"><i class="fas fa-ruler"></i> 太阳距离</div><div class="data-value" id="distance">350</div></div><div class="data-item"><div class="data-label"><i class="fas fa-chart-area"></i> 扫过面积</div><div class="data-value" id="area">0.78</div></div></div></div></div><div class="explanation"><h2><i class="fas fa-atom"></i> 开普勒第三定律详解</h2><div class="physics-principles"><p>开普勒第三定律（周期定律）揭示了行星轨道大小与公转周期之间的精确数学关系：行星公转周期的平方与其轨道半长轴的立方成正比。</p><div class="formula">T² ∝ a³   或   T²/a³ = K</div><p>其中：</p><ul><li><strong>T</strong> 是行星绕太阳公转的周期（以地球年为单位）</li><li><strong>a</strong> 是行星轨道的半长轴（以天文单位AU为单位）</li><li><strong>K</strong> 是开普勒常数（对于太阳系所有行星都相同）</li></ul><div class="planet-comparison"><div class="planet-card"><div class="planet-icon mercury"><i class="fas fa-globe-americas"></i></div><h3>水星</h3><p>a = 0.387 AU</p><p>T = 0.241 年</p><p>T²/a³ = 1.000</p></div><div class="planet-card"><div class="planet-icon earth"><i class="fas fa-globe-americas"></i></div><h3>地球</h3><p>a = 1.000 AU</p><p>T = 1.000 年</p><p>T²/a³ = 1.000</p></div><div class="planet-card"><div class="planet-icon mars"><i class="fas fa-globe-americas"></i></div><h3>火星</h3><p>a = 1.524 AU</p><p>T = 1.881 年</p><p>T²/a³ = 1.000</p></div><div class="planet-card"><div class="planet-icon jupiter"><i class="fas fa-globe-americas"></i></div><h3>木星</h3><p>a = 5.203 AU</p><p>T = 11.86 年</p><p>T²/a³ = 0.999</p></div></div></div><div class="key-points"><div class="point"><h3><i class="fas fa-calculator"></i> 物理意义</h3><p>开普勒第三定律表明，轨道越大的行星公转周期越长。例如，海王星（a=30.07 AU）的公转周期约为165年，而水星（a=0.39 AU）的公转周期只有88天。</p></div><div class="point"><h3><i class="fas fa-gavel"></i> 牛顿的贡献</h3><p>牛顿用万有引力定律证明了开普勒第三定律的物理基础：</p><div class="formula">T²/a³ = 4π²/[G(M+m)]</div><p>其中G是引力常数，M是太阳质量，m是行星质量。当m远小于M时，公式简化为T²/a³ = 4π²/(GM)。</p></div><div class="point"><h3><i class="fas fa-satellite"></i> 实际应用</h3><p>1. 计算行星轨道：已知周期可计算轨道大小</p><p>2. 测量恒星质量：通过观测系外行星的轨道参数计算其母恒星质量</p><p>3. 验证行星系统：确认新发现的天体是否为行星系统的一部分</p></div><div class="point"><h3><i class="fas fa-history"></i> 历史意义</h3><p>开普勒第三定律是第一个精确描述太阳系运动的数学定律。它打破了天体运动必须是匀速圆周运动的传统观念，为牛顿万有引力定律的发现奠定了基础，并促进了近代天文学的发展。</p></div></div></div></div><script src="index-inline-1.js"></script><button id="tp-fs-btn" title="\u5168\u5c4f"><svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"></path></svg></button></body>
-
+  <meta content="text/html;charset=utf-8" http-equiv="content-type" />
+  <head>
+    <!--tp:⁡‍⁤‍⁡⁣⁠​-->
+    <script src="../../assets/js/experiment-ui.js"></script>
+    <meta charset="utf-8" />
+    <meta content="noindex,follow" name="robots" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>开普勒三定律完整演示</title>
+    <link
+      href="../../assets/vendor/css/vendor/cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="index-attributes.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1><i class="fas fa-star-and-crescent"></i> 开普勒行星运动定律</h1>
+        <p class="subtitle">
+          探索开普勒三大行星运动定律：轨道定律、面积定律和周期定律，了解行星如何围绕太阳运动
+        </p>
+        <div class="law-tabs">
+          <div class="law-tab active" data-law="first">
+            第一定律（轨道定律）
+          </div>
+          <div class="law-tab" data-law="second">第二定律（面积定律）</div>
+          <div class="law-tab" data-law="third">第三定律（周期定律）</div>
+        </div>
+      </header>
+      <div class="content">
+        <div class="animation-container">
+          <div class="canvas-header">
+            <h2 class="canvas-title">
+              <i class="fas fa-satellite"></i> 行星轨道模拟系统
+            </h2>
+            <div class="controls-row">
+              <button class="control-btn" id="pauseBtn">
+                <i class="fas fa-pause"></i> 暂停动画
+              </button>
+              <button class="control-btn reset" id="resetBtn">
+                <i class="fas fa-redo"></i> 重置模拟
+              </button>
+            </div>
+          </div>
+          <canvas id="orbitCanvas"></canvas>
+        </div>
+        <div class="info-panel">
+          <h2 class="panel-title">
+            <i class="fas fa-info-circle"></i> 定律说明
+          </h2>
+          <div class="law-description">
+            <div id="first-law-desc">
+              <p>
+                <strong>开普勒第一定律（轨道定律）</strong
+                >：所有行星绕太阳运动的轨道都是椭圆，太阳处在椭圆的一个焦点上。
+              </p>
+              <p>这打破了古希腊天文学家认为天体运动轨道是完美的圆形的观念。</p>
+            </div>
+            <div id="second-law-desc" class="physim-inline-1">
+              <p>
+                <strong>开普勒第二定律（面积定律）</strong
+                >：在相等的时间内，行星与太阳的连线所扫过的面积相等。
+              </p>
+              <p>
+                这意味着行星在近日点附近运行速度更快，在远日点附近运行速度更慢。
+              </p>
+            </div>
+            <div id="third-law-desc" class="physim-inline-2">
+              <p>
+                <strong>开普勒第三定律（周期定律）</strong
+                >：行星公转周期的平方与其轨道半长轴的立方成正比。
+              </p>
+              <p>
+                数学表达式：<strong>T²/a³ = 常数</strong
+                >（对于太阳系所有行星，这个常数都相同）
+              </p>
+            </div>
+          </div>
+          <h2 class="panel-title"><i class="fas fa-sliders-h"></i> 参数控制</h2>
+          <div class="controls">
+            <div class="control-group">
+              <label for="eccentricity"
+                ><span><i class="fas fa-oval"></i> 轨道离心率:</span>
+                <span id="ecc-value">0.7</span></label
+              >
+              <input
+                id="eccentricity"
+                max="0.9"
+                min="0.1"
+                step="0.01"
+                type="range"
+                value="0.7"
+              />
+            </div>
+            <div class="control-group">
+              <label for="speed"
+                ><span><i class="fas fa-tachometer-alt"></i> 动画速度:</span>
+                <span id="speed-value">正常</span></label
+              >
+              <input
+                id="speed"
+                max="2"
+                min="0.5"
+                step="0.1"
+                type="range"
+                value="1"
+              />
+            </div>
+            <div class="control-group">
+              <label for="showAreas"
+                ><span><i class="fas fa-shapes"></i> 显示扫过面积:</span>
+                <span id="areas-value">是</span></label
+              >
+              <input
+                id="showAreas"
+                max="1"
+                min="0"
+                step="1"
+                type="range"
+                value="1"
+              />
+            </div>
+          </div>
+          <h2 class="panel-title">
+            <i class="fas fa-chart-line"></i> 轨道数据
+          </h2>
+          <div class="data-display">
+            <div class="data-item">
+              <div class="data-label">
+                <i class="fas fa-map-marker-alt"></i> 当前位置
+              </div>
+              <div class="data-value" id="position">远日点</div>
+            </div>
+            <div class="data-item">
+              <div class="data-label">
+                <i class="fas fa-tachometer-alt"></i> 相对速度
+              </div>
+              <div class="data-value" id="velocity">0.3</div>
+            </div>
+            <div class="data-item">
+              <div class="data-label">
+                <i class="fas fa-ruler"></i> 太阳距离
+              </div>
+              <div class="data-value" id="distance">350</div>
+            </div>
+            <div class="data-item">
+              <div class="data-label">
+                <i class="fas fa-chart-area"></i> 扫过面积
+              </div>
+              <div class="data-value" id="area">0.78</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="explanation">
+        <h2><i class="fas fa-atom"></i> 开普勒第三定律详解</h2>
+        <div class="physics-principles">
+          <p>
+            开普勒第三定律（周期定律）揭示了行星轨道大小与公转周期之间的精确数学关系：行星公转周期的平方与其轨道半长轴的立方成正比。
+          </p>
+          <div class="formula">T² ∝ a³   或   T²/a³ = K</div>
+          <p>其中：</p>
+          <ul>
+            <li><strong>T</strong> 是行星绕太阳公转的周期（以地球年为单位）</li>
+            <li><strong>a</strong> 是行星轨道的半长轴（以天文单位AU为单位）</li>
+            <li><strong>K</strong> 是开普勒常数（对于太阳系所有行星都相同）</li>
+          </ul>
+          <div class="planet-comparison">
+            <div class="planet-card">
+              <div class="planet-icon mercury">
+                <i class="fas fa-globe-americas"></i>
+              </div>
+              <h3>水星</h3>
+              <p>a = 0.387 AU</p>
+              <p>T = 0.241 年</p>
+              <p>T²/a³ = 1.000</p>
+            </div>
+            <div class="planet-card">
+              <div class="planet-icon earth">
+                <i class="fas fa-globe-americas"></i>
+              </div>
+              <h3>地球</h3>
+              <p>a = 1.000 AU</p>
+              <p>T = 1.000 年</p>
+              <p>T²/a³ = 1.000</p>
+            </div>
+            <div class="planet-card">
+              <div class="planet-icon mars">
+                <i class="fas fa-globe-americas"></i>
+              </div>
+              <h3>火星</h3>
+              <p>a = 1.524 AU</p>
+              <p>T = 1.881 年</p>
+              <p>T²/a³ = 1.000</p>
+            </div>
+            <div class="planet-card">
+              <div class="planet-icon jupiter">
+                <i class="fas fa-globe-americas"></i>
+              </div>
+              <h3>木星</h3>
+              <p>a = 5.203 AU</p>
+              <p>T = 11.86 年</p>
+              <p>T²/a³ = 0.999</p>
+            </div>
+          </div>
+        </div>
+        <div class="key-points">
+          <div class="point">
+            <h3><i class="fas fa-calculator"></i> 物理意义</h3>
+            <p>
+              开普勒第三定律表明，轨道越大的行星公转周期越长。例如，海王星（a=30.07
+              AU）的公转周期约为165年，而水星（a=0.39 AU）的公转周期只有88天。
+            </p>
+          </div>
+          <div class="point">
+            <h3><i class="fas fa-gavel"></i> 牛顿的贡献</h3>
+            <p>牛顿用万有引力定律证明了开普勒第三定律的物理基础：</p>
+            <div class="formula">T²/a³ = 4π²/[G(M+m)]</div>
+            <p>
+              其中G是引力常数，M是太阳质量，m是行星质量。当m远小于M时，公式简化为T²/a³
+              = 4π²/(GM)。
+            </p>
+          </div>
+          <div class="point">
+            <h3><i class="fas fa-satellite"></i> 实际应用</h3>
+            <p>1. 计算行星轨道：已知周期可计算轨道大小</p>
+            <p>2. 测量恒星质量：通过观测系外行星的轨道参数计算其母恒星质量</p>
+            <p>3. 验证行星系统：确认新发现的天体是否为行星系统的一部分</p>
+          </div>
+          <div class="point">
+            <h3><i class="fas fa-history"></i> 历史意义</h3>
+            <p>
+              开普勒第三定律是第一个精确描述太阳系运动的数学定律。它打破了天体运动必须是匀速圆周运动的传统观念，为牛顿万有引力定律的发现奠定了基础，并促进了近代天文学的发展。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="index-inline-1.js"></script>
+    <button id="tp-fs-btn" title="\u5168\u5c4f">
+      <svg
+        fill="none"
+        height="18"
+        stroke="currentColor"
+        stroke-width="2"
+        viewbox="0 0 24 24"
+        width="18"
+      >
+        <path
+          d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"
+        ></path>
+      </svg>
+    </button>
+  </body>
 </html>

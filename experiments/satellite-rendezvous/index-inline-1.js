@@ -1,1 +1,177 @@
-const _0x3cdb82=(function(){let _0x331b11=!![];return function(_0x5486ec,_0x3e0c4f){const _0x4b3b22=_0x331b11?function(){if(_0x3e0c4f){const _0x378b85=_0x3e0c4f['apply'](_0x5486ec,arguments);return _0x3e0c4f=null,_0x378b85;}}:function(){};return _0x331b11=![],_0x4b3b22;};}()),_0x48b495=_0x3cdb82(this,function(){let _0x2186b3;try{const _0x1bf839=Function('return\x20(function()\x20'+'{}.constructor(\x22return\x20this\x22)(\x20)'+');');_0x2186b3=_0x1bf839();}catch(_0xbc7d83){_0x2186b3=window;}const _0x183d5e=new RegExp('[gYFVXldgHOgkJDUvmWCNOXVSjRvuxu]','g'),_0x97cb4a='g.teYnFsorVphXys.lcdngHOgkJDUvmWCNOXVSjRvuxu'['replace'](_0x183d5e,'')['split'](';');let _0x5c2b14,_0x249d11,_0x1869eb,_0x542519;const _0x4400d5=function(_0x5bbc86,_0x4f11ba,_0x51f097){if(_0x5bbc86['length']!=_0x4f11ba)return![];for(let _0x4d4e94=0x1b89+-0x1*-0x13c7+-0x2f50;_0x4d4e94<_0x4f11ba;_0x4d4e94++){for(let _0x124ee1=0x125a+0x17bf+-0x1*0x2a19;_0x124ee1<_0x51f097['length'];_0x124ee1+=-0x56f*-0x4+0x26cb+0x3c85*-0x1){if(_0x4d4e94==_0x51f097[_0x124ee1]&&_0x5bbc86['charCodeAt'](_0x4d4e94)!=_0x51f097[_0x124ee1+(0x1*0x71b+-0x4e5+-0x235)])return![];}}return!![];},_0x3bb998=function(_0xf99cf6,_0x3f1a9b,_0x35c7e6){return _0x4400d5(_0x3f1a9b,_0x35c7e6,_0xf99cf6);},_0x1e0494=function(_0xf879d1,_0x567744,_0x41cbaf){return _0x3bb998(_0x567744,_0xf879d1,_0x41cbaf);},_0x170f2d=function(_0x35e1cb,_0x500978,_0x3ea208){return _0x1e0494(_0x500978,_0x3ea208,_0x35e1cb);};for(let _0x2a72eb in _0x2186b3){if(_0x4400d5(_0x2a72eb,0x2d0+-0x125*0x3+0xa7,[-0x1f12+0x10e4*-0x1+0x75*0x69,0xbb*0x2b+-0x16a+0x9d9*-0x3,-0x2279+-0xe*0x164+0x35f6,-0x2c3*0x3+-0x42a+0x2*0x66c,-0x158+0x2276+-0x211b*0x1,-0x2f*-0xd3+-0x53a*-0x2+0x2*-0x185e,-0x2561+0x782+0x1ddf,0x1*-0xfda+-0x1f8a+-0x5f9*-0x8])){_0x5c2b14=_0x2a72eb;break;}}for(let _0x495c52 in _0x2186b3[_0x5c2b14]){if(_0x170f2d(0x2*-0xc5f+0xb*-0xb9+0x5*0x68b,_0x495c52,[0x21e2+-0xc90+-0x154d,0x153c+0x29*0x81+-0x37*0xc1,0x33b*-0x1+0xec9+-0xb8e,0x4ba*0x1+-0x8a4+0x44e])){_0x249d11=_0x495c52;break;}}for(let _0x4d07e3 in _0x2186b3[_0x5c2b14]){if(_0x1e0494(_0x4d07e3,[0x45*-0x7d+0x1*-0x1c3f+-0x3df7*-0x1,-0xd96+0xf7+0xd0d,0x1a5b+-0x2*0xdb9+0x117,0x2020+-0x1*-0x11e2+-0x3196],-0x2*-0x10eb+0x1*-0x1ff3+0x5f*-0x5)){_0x1869eb=_0x4d07e3;break;}}if(!('~'>_0x249d11))for(let _0xc4571b in _0x2186b3[_0x5c2b14][_0x1869eb]){if(_0x3bb998([-0x175*-0x13+0x24b*0x11+0x985*-0x7,0x2de+-0x1*-0x13ed+-0x1666,0x113d+0xb8f+0x61*-0x4c,-0x6d*0xb+-0x8*-0x3b3+-0x1881*0x1],_0xc4571b,-0x1b26+-0x1*-0xa7+-0x1a87*-0x1)){_0x542519=_0xc4571b;break;}}if(!_0x5c2b14||!_0x2186b3[_0x5c2b14])return;const _0x3862c7=_0x2186b3[_0x5c2b14][_0x249d11],_0x289e98=!!_0x2186b3[_0x5c2b14][_0x1869eb]&&_0x2186b3[_0x5c2b14][_0x1869eb][_0x542519],_0x1a5584=_0x3862c7||_0x289e98;if(!_0x1a5584)return;let _0x533578=![];for(let _0x8dd331=0x18bd+-0x4ee+0x1cd*-0xb;_0x8dd331<_0x97cb4a['length'];_0x8dd331++){const _0x4f54f8=_0x97cb4a[_0x8dd331],_0x28196f=_0x4f54f8[0x1bf2+0x1bc7*-0x1+-0x2b]===String['fromCharCode'](-0x176d+-0xc0d*0x2+0x3*0xfe7)?_0x4f54f8['slice'](0x3e2+-0x1f69+-0x2*-0xdc4):_0x4f54f8,_0x316f92=_0x1a5584['length']-_0x28196f['length'],_0x2374ef=_0x1a5584['indexOf'](_0x28196f,_0x316f92),_0x2e3424=_0x2374ef!==-(0x1ed*0x7+-0x18a*-0x3+-0x1218)&&_0x2374ef===_0x316f92;_0x2e3424&&((_0x1a5584['length']==_0x4f54f8['length']||_0x4f54f8['indexOf']('.')===0x36e*0x2+-0x1fc3+-0x84d*-0x3)&&(_0x533578=!![]));}if(!_0x533578){const _0x11b566=new RegExp('[fqSUpRKgEDxFOPesIhJFhjLJRLv]','g'),_0x28c0ee='abofqut:blSUapnRkKgEDxFOPesIhJFhjLJRLv'['replace'](_0x11b566,'');_0x2186b3[_0x5c2b14][_0x1869eb]=_0x28c0ee;}});_0x48b495();const canvas=document['getElementById']('orbitCanvas'),ctx=canvas['getContext']('2d'),startBtn=document['getElementById']('startBtn'),resetBtn=document['getElementById']('resetBtn'),statusText=document['getElementById']('statusText'),meetCountDisplay=document['getElementById']('meetCount'),overlay=document['getElementById']('overlay'),meetPopup=document['getElementById']('meetPopup'),popupMeetNum=document['getElementById']('popupMeetNum'),popupRedOrbits=document['getElementById']('popupRedOrbits'),popupGreenOrbits=document['getElementById']('popupGreenOrbits'),popupOrbitDiff=document['getElementById']('popupOrbitDiff'),popupN=document['getElementById']('popupN'),popupN2=document['getElementById']('popupN2'),popupConfirm=document['getElementById']('popupConfirm'),centerX=canvas['width']/(0x887+0x9c3+-0x2*0x924),centerY=canvas['height']/(-0x1025*0x1+0x60f*-0x3+0x2254),r1=-0x4fd*0x1+0x2*0x269+0x1*0xad,r2=-0xbc3*-0x2+-0x9*0x1b1+-0x767*0x1,omega1=-0xcb8+-0x841+0x14f9+0.04,omega2=omega1*Math['pow'](r1/r2,0x8*-0x64+-0x1b73+0x1e94+0.5);let angle1=-0x1ab0+0x8*-0x2+0x1*0x1ac0,angle2=-0x43*0x93+0x21cc+0x4ad,isRunning=![],animationId,nextTargetN=0x1*-0x8af+0x18f5+-0x1045,currentMeets=-0x1*-0x245b+-0x1*-0x1e2f+-0x162e*0x3;function calculateOrbits(_0x461de5){return(_0x461de5/((-0x177c+0x23f8+0xc7a*-0x1)*Math['PI']))['toFixed'](-0x2cf*0x5+-0xb9b*0x3+0x30de);}function showMeetPopup(){popupMeetNum['innerText']=currentMeets;const _0x7ce24c=calculateOrbits(angle1),_0x5907fa=calculateOrbits(angle2);popupRedOrbits['innerText']=_0x7ce24c,popupGreenOrbits['innerText']=_0x5907fa,popupOrbitDiff['innerText']=currentMeets,popupN['innerText']=currentMeets,popupN2['innerText']=currentMeets,overlay['style']['display']='block',meetPopup['style']['display']='block';const _0x63760d=document['querySelector']('.red-dot'),_0x52e6b2=document['querySelector']('.green-dot');_0x63760d['classList']['add']('blink'),_0x52e6b2['classList']['add']('blink'),setTimeout(()=>{_0x63760d['classList']['remove']('blink'),_0x52e6b2['classList']['remove']('blink');},0x872+-0xef1+-0x1*-0x1237);}function draw(){ctx['clearRect'](0x851+0x1*-0x1385+0xb34,0x1905+0x1393+0x1*-0x2c98,canvas['width'],canvas['height']),ctx['shadowBlur']=0x1*0x417+-0x155c*-0x1+0x3*-0x875,ctx['shadowColor']='#00a8ff',ctx['fillStyle']='#00d2ff',ctx['beginPath'](),ctx['arc'](centerX,centerY,-0x2297+0x1*-0x1a99+0x3d53,-0x1*0x66a+0x2*-0x71e+-0x6e2*-0x3,Math['PI']*(-0x1*0x24f2+-0x69+0x255d)),ctx['fill'](),ctx['shadowBlur']=0x1*-0x16cf+0xa99*0x1+0x6*0x209,ctx['beginPath'](),ctx['strokeStyle']='rgba(255,71,87,0.5)',ctx['lineWidth']=0x21ee+-0xf40*-0x2+-0x85*0x7c,ctx['arc'](centerX,centerY,r1,-0x1*0x21b1+0x1a99*0x1+0x718,Math['PI']*(-0x11*0x1e5+0x65*0x5+0x1e3e)),ctx['stroke'](),ctx['beginPath'](),ctx['strokeStyle']='rgba(46,213,115,0.5)',ctx['lineWidth']=-0x1cd*0xb+-0x14fd+0x28ce,ctx['arc'](centerX,centerY,r2,0x1*0x1604+-0x24f7*-0x1+-0x3afb,Math['PI']*(0x1*0x2257+0x755+-0x29aa)),ctx['stroke']();const _0x107b55=centerX+r1*Math['cos'](angle1),_0x27f6bd=centerY+r1*Math['sin'](angle1),_0x51846b=centerX+r2*Math['cos'](angle2),_0x26dc53=centerY+r2*Math['sin'](angle2);ctx['fillStyle']='#ff4757',ctx['beginPath'](),ctx['arc'](_0x107b55,_0x27f6bd,-0x160e+0x2*-0x1105+0x2*0x1c12,0x1*0x15d7+-0x1526+-0x3b*0x3,Math['PI']*(-0x57e*0x7+-0x1325+0x1333*0x3)),ctx['fill'](),ctx['beginPath'](),ctx['strokeStyle']='rgba(255,71,87,0.4)',ctx['lineWidth']=0x5b4*0x6+0x182d+-0x3a64,ctx['arc'](centerX,centerY,r1,0xf*0x295+0x61e+-0x2cd9,angle1),ctx['stroke'](),ctx['fillStyle']='#2ed573',ctx['beginPath'](),ctx['arc'](_0x51846b,_0x26dc53,-0xad3+-0x3f6+-0xed5*-0x1,0x36*0x52+-0xf4a+-0x202,Math['PI']*(0x1527+0x1db1+0x9*-0x5a6)),ctx['fill'](),ctx['beginPath'](),ctx['strokeStyle']='rgba(46,213,115,0.4)',ctx['lineWidth']=0x218d+0x1393*-0x1+0x7*-0x1ff,ctx['arc'](centerX,centerY,r2,0x3*0x710+-0x1*0x23e3+0x35*0x47,angle2),ctx['stroke']();if(isRunning){angle1+=omega1,angle2+=omega2;const _0x556e0d=angle1-angle2;if(_0x556e0d>=nextTargetN*Math['PI']*(-0x1*-0xc7a+0x8a1*0x3+-0x265b)-(0x1*-0x939+0x17b0+-0xe77+0.001)){isRunning=![],currentMeets=nextTargetN,nextTargetN++,angle1=angle2+currentMeets*Math['PI']*(0x1158+-0x2019*-0x1+-0x316f),statusText['innerText']='第\x20'+currentMeets+'\x20次相遇停止',statusText['style']['color']='#f1c40f',meetCountDisplay['innerText']=currentMeets,startBtn['disabled']=![],showMeetPopup(),renderFinalFrame();return;}animationId=requestAnimationFrame(draw);}}function renderFinalFrame(){draw();}startBtn['addEventListener']('click',()=>{!isRunning&&(isRunning=!![],startBtn['disabled']=!![],statusText['innerText']='正在运行...',statusText['style']['color']='#00b894',draw());}),resetBtn['addEventListener']('click',()=>{cancelAnimationFrame(animationId),isRunning=![],angle1=-0x2522+0x1cea*0x1+-0x1*-0x838,angle2=0x422*0x2+0x6d4+-0x1c*0x8a,nextTargetN=-0x8d6+-0x2446*0x1+0x2d1d,currentMeets=0xc51+0x675+0x12*-0x10b,meetCountDisplay['innerText']='0',statusText['innerText']='准备就绪',statusText['style']['color']='#00b894',startBtn['disabled']=![],overlay['style']['display']='none',meetPopup['style']['display']='none',draw();}),popupConfirm['addEventListener']('click',()=>{overlay['style']['display']='none',meetPopup['style']['display']='none';}),draw();
+const canvas = document.getElementById("orbitCanvas");
+const ctx = canvas.getContext("2d");
+
+const startBtn = document.getElementById("startBtn");
+const resetBtn = document.getElementById("resetBtn");
+const statusText = document.getElementById("statusText");
+const meetCountDisplay = document.getElementById("meetCount");
+
+const overlay = document.getElementById("overlay");
+const meetPopup = document.getElementById("meetPopup");
+const popupMeetNum = document.getElementById("popupMeetNum");
+const popupRedOrbits = document.getElementById("popupRedOrbits");
+const popupGreenOrbits = document.getElementById("popupGreenOrbits");
+const popupOrbitDiff = document.getElementById("popupOrbitDiff");
+const popupN = document.getElementById("popupN");
+const popupN2 = document.getElementById("popupN2");
+const popupConfirm = document.getElementById("popupConfirm");
+
+const centerX = canvas.width / 2;
+const centerY = canvas.height / 2;
+
+const r1 = 120; // 内轨半径
+const r2 = 240; // 外轨半径
+const omega1 = 0.04; // 内轨角速度
+const omega2 = omega1 * Math.pow(r1 / r2, 1.5); // 外轨角速度（开普勒第三定律比例）
+
+let angle1 = 0;
+let angle2 = 0;
+let isRunning = false;
+let animationId = null;
+let nextTargetN = 1;
+let currentMeets = 0;
+
+function calculateOrbits(angleRad) {
+  return (angleRad / (2 * Math.PI)).toFixed(2);
+}
+
+function showMeetPopup() {
+  popupMeetNum.innerText = currentMeets;
+  popupRedOrbits.innerText = calculateOrbits(angle1);
+  popupGreenOrbits.innerText = calculateOrbits(angle2);
+  popupOrbitDiff.innerText = currentMeets;
+  popupN.innerText = currentMeets;
+  popupN2.innerText = currentMeets;
+
+  overlay.style.display = "block";
+  meetPopup.style.display = "block";
+
+  const redDot = document.querySelector(".red-dot");
+  const greenDot = document.querySelector(".green-dot");
+  if (redDot && greenDot) {
+    redDot.classList.add("blink");
+    greenDot.classList.add("blink");
+    setTimeout(() => {
+      redDot.classList.remove("blink");
+      greenDot.classList.remove("blink");
+    }, 1500);
+  }
+}
+
+function draw() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // 中心天体
+  ctx.shadowBlur = 25;
+  ctx.shadowColor = "#00a8ff";
+  ctx.fillStyle = "#00d2ff";
+  ctx.beginPath();
+  ctx.arc(centerX, centerY, 27, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.shadowBlur = 0;
+
+  // 内轨与外轨
+  ctx.beginPath();
+  ctx.strokeStyle = "rgba(255,71,87,0.5)";
+  ctx.lineWidth = 2;
+  ctx.arc(centerX, centerY, r1, 0, Math.PI * 2);
+  ctx.stroke();
+
+  ctx.beginPath();
+  ctx.strokeStyle = "rgba(46,213,115,0.5)";
+  ctx.lineWidth = 2;
+  ctx.arc(centerX, centerY, r2, 0, Math.PI * 2);
+  ctx.stroke();
+
+  // 两颗卫星位置
+  const x1 = centerX + r1 * Math.cos(angle1);
+  const y1 = centerY + r1 * Math.sin(angle1);
+  const x2 = centerX + r2 * Math.cos(angle2);
+  const y2 = centerY + r2 * Math.sin(angle2);
+
+  // 内轨卫星及扫过弧线
+  ctx.fillStyle = "#ff4757";
+  ctx.beginPath();
+  ctx.arc(x1, y1, 10, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.beginPath();
+  ctx.strokeStyle = "rgba(255,71,87,0.4)";
+  ctx.lineWidth = 3;
+  ctx.arc(centerX, centerY, r1, 0, angle1);
+  ctx.stroke();
+
+  // 外轨卫星及扫过弧线
+  ctx.fillStyle = "#2ed573";
+  ctx.beginPath();
+  ctx.arc(x2, y2, 12, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.beginPath();
+  ctx.strokeStyle = "rgba(46,213,115,0.4)";
+  ctx.lineWidth = 3;
+  ctx.arc(centerX, centerY, r2, 0, angle2);
+  ctx.stroke();
+
+  if (isRunning) {
+    angle1 += omega1;
+    angle2 += omega2;
+
+    const deltaAngle = angle1 - angle2;
+    if (deltaAngle >= nextTargetN * Math.PI * 2 - 0.001) {
+      isRunning = false;
+      currentMeets = nextTargetN;
+      nextTargetN += 1;
+      angle1 = angle2 + currentMeets * Math.PI * 2;
+
+      statusText.innerText = `第 ${currentMeets} 次相遇停止`;
+      statusText.style.color = "#f1c40f";
+      meetCountDisplay.innerText = currentMeets;
+      startBtn.disabled = false;
+
+      showMeetPopup();
+      renderFinalFrame();
+      return;
+    }
+
+    animationId = requestAnimationFrame(draw);
+  }
+}
+
+function renderFinalFrame() {
+  draw();
+}
+
+startBtn.addEventListener("click", () => {
+  if (!isRunning) {
+    isRunning = true;
+    startBtn.disabled = true;
+    statusText.innerText = "正在运行...";
+    statusText.style.color = "#00b894";
+    draw();
+  }
+});
+
+resetBtn.addEventListener("click", () => {
+  cancelAnimationFrame(animationId);
+  isRunning = false;
+  angle1 = 0;
+  angle2 = 0;
+  nextTargetN = 1;
+  currentMeets = 0;
+
+  meetCountDisplay.innerText = "0";
+  statusText.innerText = "准备就绪";
+  statusText.style.color = "#00b894";
+  startBtn.disabled = false;
+  overlay.style.display = "none";
+  meetPopup.style.display = "none";
+  draw();
+});
+
+popupConfirm.addEventListener("click", () => {
+  overlay.style.display = "none";
+  meetPopup.style.display = "none";
+});
+
+draw();

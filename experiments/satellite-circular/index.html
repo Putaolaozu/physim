@@ -1,9 +1,179 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh">
+  <meta content="text/html;charset=utf-8" http-equiv="content-type" />
+  <head>
+    <!--tp:⁡‍⁤‍⁡⁣⁠​-->
+    <script src="../../assets/js/experiment-ui.js"></script>
+    <meta charset="utf-8" />
+    <meta content="noindex,follow" name="robots" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>卫星圆周运动模型</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta
+      content="QQABLYa8hwi4gIRACYwrAUUoCgmYkJAxLIgEgUAVOARCyQNIFAA="
+      name="signature"
+    />
+    <link rel="stylesheet" href="index-attributes.css" />
+  </head>
+  <body>
+    <header><h1>卫星的圆周运动模型</h1></header>
+    <div class="container">
+      <div class="left-panel"><canvas id="orbitCanvas"></canvas></div>
+      <div class="center-panel">
+        <div class="panel-box physim-inline-1">
+          <h3 class="panel-title">实时参数</h3>
+          <div class="scrollable-content">
+            <div class="data-grid">
+              <div class="data-item">
+                <div class="data-label">轨道高度</div>
+                <div class="data-value">
+                  <span id="currentHeight">500</span
+                  ><span class="unit"> km</span>
+                </div>
+              </div>
+              <div class="data-item">
+                <div class="data-label">轨道半径</div>
+                <div class="data-value">
+                  <span id="orbitRadius">6871</span
+                  ><span class="unit"> km</span>
+                </div>
+              </div>
+              <div class="data-item">
+                <div class="data-label">线速度</div>
+                <div class="data-value">
+                  <span id="linearVelocity">7.62</span
+                  ><span class="unit"> km/s</span>
+                </div>
+              </div>
+              <div class="data-item">
+                <div class="data-label">角速度</div>
+                <div class="data-value">
+                  <span id="angularVelocity">1.13</span
+                  ><span class="unit"> ×10⁻³ rad/s</span>
+                </div>
+              </div>
+              <div class="data-item">
+                <div class="data-label">向心加速度</div>
+                <div class="data-value">
+                  <span id="acceleration">8.67</span
+                  ><span class="unit"> m/s²</span>
+                </div>
+              </div>
+              <div class="data-item">
+                <div class="data-label">轨道周期</div>
+                <div class="data-value">
+                  <span id="orbitalPeriod">1.57</span
+                  ><span class="unit"> 小时</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="panel-box controls-wrapper">
+          <h3 class="panel-title">控制面板</h3>
+          <div class="control-group">
+            <label
+              >轨道高度:
+              <span class="highlight-val" id="heightValue">500</span> km</label
+            >
+            <input
+              id="heightControl"
+              max="40000"
+              min="0"
+              step="100"
+              type="range"
+              value="500"
+            />
+            <div class="value-display">0 km ← → 40,000 km</div>
+          </div>
+          <div class="control-group">
+            <label
+              >动画速度:
+              <span class="highlight-val" id="speedValue">1.0</span> 倍</label
+            >
+            <input
+              id="speedControl"
+              max="80"
+              min="1"
+              step="1"
+              type="range"
+              value="1"
+            />
+            <div class="value-display">1倍 ← → 80倍</div>
+          </div>
+        </div>
+      </div>
+      <div class="right-panel">
+        <div class="panel-box">
+          <h3 class="panel-title">物理公式</h3>
+          <div class="scrollable-content">
+            <div class="conclusion-box">
+              <div class="conclusion-text">高轨低速大周期</div>
+            </div>
+            <div class="formula-item">
+              <div class="formula-name">线速度 v</div>
+              <div class="formula-equation">
+                v = <span class="sqrt-symbol">√</span
+                ><span class="radicand">GM / r</span>
+              </div>
+            </div>
+            <div class="formula-item">
+              <div class="formula-name">角速度 ω</div>
+              <div class="formula-equation">
+                ω = v / r = <span class="sqrt-symbol">√</span
+                ><span class="radicand">GM / r³</span>
+              </div>
+            </div>
+            <div class="formula-item">
+              <div class="formula-name">
+                向心加速度 a<img
+                  src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAkUlEQVR42u1UQQ7AIAjr/x8Ny5IdVGhFsyNkWTYIRdsq/A0b3unv8j1mkgAvLf0M2uIk8H6RMTL7K4FDeAE0pwJ8134yYCpB1EIyHZzsEkTr2KP1mR4Qo4jFCld4BHXuEiuYxCKn0fyCR2HtSX1GvO/WmPRCWr0ujvLpVp8SFduzz24Wv7tQ7qNBG7RBG/S3eACfhyZzQBNnCgAAAABJRU5ErkJggg=="
+                  class="physim-inline-2"
+                />
+              </div>
+              <div class="formula-equation">a = v² / r = GM / r²</div>
+            </div>
+            <div class="formula-item">
+              <div class="formula-name">轨道周期 T</div>
+              <div class="formula-equation">
+                T = 2π<span class="sqrt-symbol">√</span
+                ><span class="radicand">r³ / GM</span>
+              </div>
+            </div>
+            <div class="symbol-explanation">
+              <div class="formula-name">常量说明</div>
+              <div class="symbol-item">
+                <div class="symbol">G:</div>
+                <div class="formula-desc">万有引力常量 (6.67×10⁻¹¹)</div>
+              </div>
+              <div class="symbol-item">
+                <div class="symbol">M:</div>
+                <div class="formula-desc">地球质量 (5.97×10²⁴ kg)</div>
+              </div>
+              <div class="symbol-item">
+                <div class="symbol">r:</div>
+                <div class="formula-desc">轨道半径 (R地 + h)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
-<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
-<head><!--tp:⁡‍⁤‍⁡⁣⁠​--><script src="../../assets/js/experiment-ui.js"></script>
-<meta charset="utf-8"/><meta content="noindex,follow" name="robots"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>卫星圆周运动模型</title><link rel="stylesheet" href="style.css"><meta content="QQABLYa8hwi4gIRACYwrAUUoCgmYkJAxLIgEgUAVOARCyQNIFAA=" name="signature"/><link rel="stylesheet" href="index-attributes.css">
-</head><body><header><h1>卫星的圆周运动模型</h1></header><div class="container"><div class="left-panel"><canvas id="orbitCanvas"></canvas></div><div class="center-panel"><div class="panel-box physim-inline-1"><h3 class="panel-title">实时参数</h3><div class="scrollable-content"><div class="data-grid"><div class="data-item"><div class="data-label">轨道高度</div><div class="data-value"><span id="currentHeight">500</span><span class="unit"> km</span></div></div><div class="data-item"><div class="data-label">轨道半径</div><div class="data-value"><span id="orbitRadius">6871</span><span class="unit"> km</span></div></div><div class="data-item"><div class="data-label">线速度</div><div class="data-value"><span id="linearVelocity">7.62</span><span class="unit"> km/s</span></div></div><div class="data-item"><div class="data-label">角速度</div><div class="data-value"><span id="angularVelocity">1.13</span><span class="unit"> ×10⁻³ rad/s</span></div></div><div class="data-item"><div class="data-label">向心加速度</div><div class="data-value"><span id="acceleration">8.67</span><span class="unit"> m/s²</span></div></div><div class="data-item"><div class="data-label">轨道周期</div><div class="data-value"><span id="orbitalPeriod">1.57</span><span class="unit"> 小时</span></div></div></div></div></div><div class="panel-box controls-wrapper"><h3 class="panel-title">控制面板</h3><div class="control-group"><label>轨道高度: <span class="highlight-val" id="heightValue">500</span> km</label> <input id="heightControl" max="40000" min="0" step="100" type="range" value="500"/><div class="value-display">0 km ← → 40,000 km</div></div><div class="control-group"><label>动画速度: <span class="highlight-val" id="speedValue">1.0</span> 倍</label> <input id="speedControl" max="80" min="1" step="1" type="range" value="1"/><div class="value-display">1倍 ← → 80倍</div></div></div></div><div class="right-panel"><div class="panel-box"><h3 class="panel-title">物理公式</h3><div class="scrollable-content"><div class="conclusion-box"><div class="conclusion-text">高轨低速大周期</div></div><div class="formula-item"><div class="formula-name">线速度 v</div><div class="formula-equation">v = <span class="sqrt-symbol">√</span><span class="radicand">GM / r</span></div></div><div class="formula-item"><div class="formula-name">角速度 ω</div><div class="formula-equation">ω = v / r = <span class="sqrt-symbol">√</span><span class="radicand">GM / r³</span></div></div><div class="formula-item"><div class="formula-name">向心加速度 a<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAkUlEQVR42u1UQQ7AIAjr/x8Ny5IdVGhFsyNkWTYIRdsq/A0b3unv8j1mkgAvLf0M2uIk8H6RMTL7K4FDeAE0pwJ8134yYCpB1EIyHZzsEkTr2KP1mR4Qo4jFCld4BHXuEiuYxCKn0fyCR2HtSX1GvO/WmPRCWr0ujvLpVp8SFduzz24Wv7tQ7qNBG7RBG/S3eACfhyZzQBNnCgAAAABJRU5ErkJggg==" class="physim-inline-2"/></div><div class="formula-equation">a = v² / r = GM / r²</div></div><div class="formula-item"><div class="formula-name">轨道周期 T</div><div class="formula-equation">T = 2π<span class="sqrt-symbol">√</span><span class="radicand">r³ / GM</span></div></div><div class="symbol-explanation"><div class="formula-name">常量说明</div><div class="symbol-item"><div class="symbol">G:</div><div class="formula-desc">万有引力常量 (6.67×10⁻¹¹)</div></div><div class="symbol-item"><div class="symbol">M:</div><div class="formula-desc">地球质量 (5.97×10²⁴ kg)</div></div><div class="symbol-item"><div class="symbol">r:</div><div class="formula-desc">轨道半径 (R地 + h)</div></div></div></div></div></div></div><script src="index-inline-1.js"></script><button id="tp-fs-btn" title="\u5168\u5c4f"><svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"></path></svg></button></body>
-
+    <button id="tp-fs-btn" title="\u5168\u5c4f">
+      <svg
+        fill="none"
+        height="18"
+        stroke="currentColor"
+        stroke-width="2"
+        viewbox="0 0 24 24"
+        width="18"
+      >
+        <path
+          d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"
+        ></path>
+      </svg>
+    </button>
+    <script src="app.js"></script>
+  </body>
 </html>
