@@ -1,10 +1,199 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6f8">
+  <title>油膜法测分子直径｜仿真实验</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div>
+        <div class="eyebrow">高中物理 · 分子动理论</div>
+        <h1>油膜法测分子直径</h1>
+      </div>
+      <div class="top-meta"><span class="live-dot"></span> 离线仿真实验</div>
+    </header>
 
-<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
-<head><!--tp:⁡‍⁤‍⁡⁣⁠​--><script src="../../assets/js/experiment-ui.js"></script>
-<meta charset="utf-8"/><meta content="noindex,follow" name="robots"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>油膜法测分子直径（数格子演示）- Physim Physim</title><meta content="高中物理选修三分子动理论：用油膜法测量分子直径，GeoGebra 交互式数格子动态演示，拖动油膜观察格数与直径关系。" name="description"/><meta content="油膜法,分子直径,数格子,GeoGebra,高中物理,分子动理论,选修3" name="keywords"/><link href="index.html" rel="canonical"/><link href="../../assets/images/favicon.svg" rel="icon" type="image/svg+xml"/><link href="../../assets/css/simulation-theme.css" rel="stylesheet"/><link rel="stylesheet" href="style.css">
-</head><body><div id="physim-offline-note" class="physim-inline-1">此实验需要原网站提供的在线 GeoGebra 模型接口，当前离线包未包含该接口，无法完全离线运行。</div><header><a href="../../index.html">← 首页</a><h1>油膜法测分子直径 · 数格子演示</h1></header><main><div class="ggb-wrap" data-physim-events="e1"><div id="ggb-host"><div class="status">正在加载 GeoGebra 引擎 ...</div></div></div><div class="tip"><strong>操作提示：</strong>拖动油膜边缘改变其在方格纸上覆盖的面积，观察"完整格 + 不足半格舍去 + 超过半格按一格"的数格子约定；由 d = V<sub>滴</sub> / S<sub>膜</sub> 即可估算单分子直径 d（油酸分子近似看作球体或单层膜层厚）。</div></main><footer>© 2026 Physim</footer><script src="../../assets/js/physim/sim/_deployggb.js"></script><script src="page-script-1.js"></script><button id="tp-fs-btn" title="\u5168\u5c4f"><svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"></path></svg></button><script src="events.js"></script>
+    <main class="workspace">
+      <aside class="panel controls-panel">
+        <div class="panel-heading">
+          <div>
+            <div class="section-tag">01 / EXPERIMENT SETUP</div>
+            <h2>实验参数</h2>
+          </div>
+          <span class="step-number">01</span>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label-row">
+            <label for="concentration">油酸溶液浓度</label>
+            <output id="concentrationValue" for="concentration">1 : 2000</output>
+          </div>
+          <input id="concentration" type="range" min="1000" max="5000" step="100" value="2000">
+          <div class="range-hints"><span>较浓 1:1000</span><span>较稀 1:5000</span></div>
+          <p class="field-note">体积比：油酸 : 溶液。数值越大，溶液越稀。</p>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label-row">
+            <label for="dropVolume">每滴溶液体积</label>
+            <output id="dropVolumeValue" for="dropVolume">50 μL</output>
+          </div>
+          <input id="dropVolume" type="range" min="20" max="80" step="5" value="50">
+          <div class="range-hints"><span>20 μL</span><span>80 μL</span></div>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label-row">
+            <label for="dropCount">滴入水面的滴数</label>
+            <output id="dropCountValue" for="dropCount">1 滴</output>
+          </div>
+          <input id="dropCount" type="range" min="1" max="3" step="1" value="1">
+          <div class="range-hints"><span>1 滴</span><span>3 滴</span></div>
+        </div>
+
+        <div class="control-group two-col-control">
+          <div>
+            <label for="gridSize">方格边长</label>
+            <select id="gridSize">
+              <option value="0.5">0.5 cm</option>
+              <option value="1" selected>1 cm</option>
+              <option value="2">2 cm</option>
+            </select>
+          </div>
+          <div>
+            <label for="traySize">浅盘边长</label>
+            <select id="traySize">
+              <option value="24">24 cm</option>
+              <option value="28" selected>28 cm</option>
+              <option value="32">32 cm</option>
+              <option value="36">36 cm</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="control-divider"></div>
+        <div class="button-stack">
+          <button class="btn btn-primary" id="newSampleBtn" type="button">
+            <span class="btn-icon">↻</span> 生成新实验样本
+          </button>
+          <button class="btn btn-secondary" id="reshapeBtn" type="button">
+            <span class="btn-icon">⌁</span> 随机改变油膜形状
+          </button>
+        </div>
+        <p class="small-hint">改变形状只改变边界，不改变油膜面积；生成新样本才会更换隐藏的分子直径。</p>
+      </aside>
+
+      <section class="panel experiment-panel">
+        <div class="panel-heading experiment-heading">
+          <div>
+            <div class="section-tag">02 / OBSERVATION</div>
+            <h2>观察油膜，估算面积</h2>
+          </div>
+          <div class="canvas-tools">
+            <span class="status-pill" id="filmStatus"><i></i> 油膜已形成</span>
+            <button class="icon-btn" id="gridToggle" type="button" aria-pressed="true" title="显示或隐藏方格">▦</button>
+          </div>
+        </div>
+
+        <div class="canvas-wrap" id="canvasWrap">
+          <canvas id="experimentCanvas" aria-label="浅盘俯视图，显示随机形状的油膜和测量方格"></canvas>
+          <div class="canvas-label label-top-left">俯视图 · 示意比例</div>
+          <div class="canvas-label label-bottom-right" id="trayLabel">浅盘 28 cm × 28 cm</div>
+          <div class="canvas-empty" id="canvasEmpty" hidden>
+            <div class="empty-symbol">!</div>
+            <strong>油膜超出浅盘范围</strong>
+            <span>请增大浅盘、减小滴数或调低油酸浓度。</span>
+          </div>
+        </div>
+        <div class="legend-row">
+          <span><i class="legend-film"></i> 油膜区域</span>
+          <span><i class="legend-grid"></i> 测量方格</span>
+          <span class="legend-note">边界不规则是正常现象</span>
+        </div>
+
+        <div class="observation-strip">
+          <div class="observation-item">
+            <span class="obs-label">投入油酸体积</span>
+            <strong id="oilVolumeValue">0.0250</strong>
+            <small>mm³</small>
+          </div>
+          <div class="observation-item">
+            <span class="obs-label">单格面积</span>
+            <strong id="cellAreaValue">1.00</strong>
+            <small>cm²</small>
+          </div>
+          <div class="observation-item">
+            <span class="obs-label">测量方法</span>
+            <strong>数格法</strong>
+            <small>整格 + 边界格折算</small>
+          </div>
+        </div>
+
+        <div class="model-note">
+          <span class="note-icon">i</span>
+          <p><strong>观察提示：</strong>整格按 1 格计；不足一格的边界格，按油膜覆盖面积估算后相加。不要把每个边界格都简单地算作 1 格。</p>
+        </div>
+      </section>
+
+      <aside class="panel calculation-panel">
+        <div class="panel-heading">
+          <div>
+            <div class="section-tag">03 / MEASUREMENT</div>
+            <h2>你的测量记录</h2>
+          </div>
+          <span class="step-number">03</span>
+        </div>
+
+        <div class="record-fields">
+          <div class="record-field">
+            <label for="fullSquares">完整方格数</label>
+            <div class="input-with-unit"><input id="fullSquares" type="number" min="0" step="1" placeholder="例如 85"><span>格</span></div>
+          </div>
+          <div class="record-field">
+            <label for="partialSquares">边界格折合数</label>
+            <div class="input-with-unit"><input id="partialSquares" type="number" min="0" step="0.1" placeholder="例如 24.5"><span>格</span></div>
+            <p class="field-note">把所有边界格的覆盖面积加起来，折合成整格数。</p>
+          </div>
+        </div>
+
+        <div class="formula-card">
+          <div class="formula-title">计算关系</div>
+          <div class="formula-line"><span>油酸体积</span><b>V = 滴数 × 每滴体积 ÷ 浓度分母</b></div>
+          <div class="formula-line"><span>油膜面积</span><b>S = (整格数 + 折合格数) × 单格面积</b></div>
+          <div class="formula-main">d = <span>V</span> / <span>S</span></div>
+          <div class="formula-caption">分子直径 ≈ 油膜厚度（单分子层模型）</div>
+        </div>
+
+        <button class="btn btn-primary check-btn" id="checkBtn" type="button">计算并校验</button>
+        <div class="student-result" id="studentResult" aria-live="polite">
+          <div class="result-placeholder"><span>↳</span> 输入数格结果后，点击“计算并校验”。</div>
+        </div>
+
+        <div class="answer-area">
+          <button class="text-btn" id="answerBtn" type="button" aria-expanded="false">显示参考答案 <span>＋</span></button>
+          <div class="answer-content" id="answerContent" hidden>
+            <div class="answer-grid">
+              <div><span>参考完整格</span><strong id="answerFull">—</strong></div>
+              <div><span>边界格折合</span><strong id="answerPartial">—</strong></div>
+              <div><span>参考面积</span><strong id="answerArea">—</strong></div>
+              <div><span>样本真实直径</span><strong id="answerDiameter">—</strong></div>
+            </div>
+            <p class="answer-footnote">参考值由油膜边界与方格的几何交叠面积计算。手工估算存在读数误差，结果接近即可。</p>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="bottom-info">
+      <div class="assumption-copy"><strong>模型假设</strong><span>酒精挥发后油酸全部留在水面；油酸形成连续单分子层；油分子紧密排列且分子直径近似相等。</span></div>
+      <div class="bottom-right">本模型用于教学估算 · 非真实实验数据</div>
+    </footer>
+  </div>
+  <script src="app.js"></script>
 </body>
-
 </html>

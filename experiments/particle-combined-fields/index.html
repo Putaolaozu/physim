@@ -1,10 +1,161 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-
-<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
-<head><!--tp:⁡‍⁤‍⁡⁣⁠​--><script src="../../assets/js/experiment-ui.js"></script>
-<meta charset="utf-8"/><meta content="width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1" name="viewport"/><meta content="Physim 高中物理「带电粒子在独立场、组合场与叠加场中的运动」交互仿真，配合磁场的课堂演示与自主探究。" name="description"/><title>带电粒子在独立场、组合场与叠加场中的运动 — Physim 物理仿真实验室</title><link rel="stylesheet" href="style.css">
-</head><body><div id="app"><div id="control-panel"><h3 class="physim-inline-1">混合场精密仿真</h3><div class="group"><div class="group-title">实验控制</div><div class="btn-grid"><button class="active" id="playBtn">▶ 运行</button> <button data-physim-events="e1">↺ 重置轨迹</button></div></div><div class="stats-overlay" id="stats"><div class="stats-title">数据面板</div>等待运行...</div><div class="group"><div class="group-title">添加物理场区域</div><div class="btn-grid"><button data-physim-events="e2">+ 矩形电场</button> <button data-physim-events="e3">+ 矩形磁场</button> <button data-physim-events="e4">+ 圆形电场</button> <button data-physim-events="e5">+ 圆形磁场</button> <button data-physim-events="e6">+ 三角形电场</button> <button data-physim-events="e7">+ 三角形磁场</button></div></div><div id="editor-zone"></div><div class="group"><div class="group-title">粒子属性</div><div class="slider-item"><label>电荷量 q (C)</label><div class="slider-row"><input id="q-val" max="10" min="-10" step="1" type="range" value="2"/><span class="val-display" id="q-txt">2</span></div></div><div class="slider-item"><label>质量 m (kg)</label><div class="slider-row"><input id="m-val" max="10" min="0.5" step="0.5" type="range" value="1"/><span class="val-display" id="m-txt">1</span></div></div><div class="slider-item"><label>初速度 v₀</label><div class="slider-row"><input id="v0-val" max="150" min="0" step="5" type="range" value="50"/><span class="val-display" id="v0-txt">50</span></div></div><div class="slider-item"><label>角度 (°)</label><div class="slider-row"><input id="deg-val" max="360" min="0" step="1" type="range" value="0"/><span class="val-display" id="deg-txt">0</span></div></div></div><div class="group"><div class="group-title">显示与矢量控制</div><label class="check-item"><input checked="checked" id="showAxes" type="checkbox"/> 显示坐标网格</label> <label class="check-item physim-inline-2"><input id="enableSnap" type="checkbox"/> 开启网格吸附 (50px)</label><hr/><label class="check-item physim-inline-3"><input checked="checked" id="showVectV" type="checkbox"/> 显示速度矢量 (v)</label> <label class="check-item physim-inline-4"><input id="showVectNet" type="checkbox"/> 显示合力矢量 (F<sub>合</sub>)</label> <label class="check-item"><input id="showVectE" type="checkbox"/> 显示电场力矢量 (F<sub>e</sub>)</label> <label class="check-item"><input id="showVectB" type="checkbox"/> 显示洛伦兹力矢量 (f)</label> <label class="check-item"><input id="showVectG" type="checkbox"/> 显示重力矢量 (G)</label><hr/><label class="check-item"><input id="enableG" type="checkbox"/> 开启重力 g: <input id="g-val" type="number" value="9.8" class="physim-inline-5"/></label></div><button class="physim-inline-6" data-physim-events="e8">清空所有场区域</button><div class="group"></div></div><div id="canvas-container"><canvas id="canvas"></canvas></div></div><script src="main.js"></script><button id="tp-fs-btn" title="\u5168\u5c4f"><svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"></path></svg></button><script src="events.js"></script>
-</body>
-
+  <meta content="text/html;charset=utf-8" http-equiv="content-type" />
+  <head>
+    <!--tp:⁡‍⁤‍⁡⁣⁠​-->
+    <meta charset="utf-8" />
+    <meta
+      content="width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1"
+      name="viewport"
+    />
+    <meta
+      content="Physim 高中物理「带电粒子在独立场、组合场与叠加场中的运动」交互仿真，配合磁场的课堂演示与自主探究。"
+      name="description"
+    />
+    <title>
+      带电粒子在独立场、组合场与叠加场中的运动 — Physim 物理仿真实验室
+    </title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="control-panel">
+        <h3 class="physim-inline-1">混合场精密仿真</h3>
+        <div class="group">
+          <div class="group-title">实验控制</div>
+          <div class="btn-grid">
+            <button class="active" id="playBtn">▶ 运行</button>
+            <button data-physim-events="e1">↺ 重置轨迹</button>
+          </div>
+        </div>
+        <div class="stats-overlay" id="stats">
+          <div class="stats-title">数据面板</div>
+          等待运行...
+        </div>
+        <div class="group">
+          <div class="group-title">添加物理场区域</div>
+          <div class="btn-grid">
+            <button data-physim-events="e2">+ 矩形电场</button>
+            <button data-physim-events="e3">+ 矩形磁场</button>
+            <button data-physim-events="e4">+ 圆形电场</button>
+            <button data-physim-events="e5">+ 圆形磁场</button>
+            <button data-physim-events="e6">+ 三角形电场</button>
+            <button data-physim-events="e7">+ 三角形磁场</button>
+          </div>
+        </div>
+        <div id="editor-zone"></div>
+        <div class="group">
+          <div class="group-title">粒子属性</div>
+          <div class="slider-item">
+            <label>电荷量 q (C)</label>
+            <div class="slider-row">
+              <input
+                id="q-val"
+                max="10"
+                min="-10"
+                step="1"
+                type="range"
+                value="2"
+              /><span class="val-display" id="q-txt">2</span>
+            </div>
+          </div>
+          <div class="slider-item">
+            <label>质量 m (kg)</label>
+            <div class="slider-row">
+              <input
+                id="m-val"
+                max="10"
+                min="0.5"
+                step="0.5"
+                type="range"
+                value="1"
+              /><span class="val-display" id="m-txt">1</span>
+            </div>
+          </div>
+          <div class="slider-item">
+            <label>初速度 v₀</label>
+            <div class="slider-row">
+              <input
+                id="v0-val"
+                max="150"
+                min="0"
+                step="5"
+                type="range"
+                value="50"
+              /><span class="val-display" id="v0-txt">50</span>
+            </div>
+          </div>
+          <div class="slider-item">
+            <label>角度 (°)</label>
+            <div class="slider-row">
+              <input
+                id="deg-val"
+                max="360"
+                min="0"
+                step="1"
+                type="range"
+                value="0"
+              /><span class="val-display" id="deg-txt">0</span>
+            </div>
+          </div>
+        </div>
+        <div class="group">
+          <div class="group-title">显示与矢量控制</div>
+          <label class="check-item"
+            ><input checked="checked" id="showAxes" type="checkbox" />
+            显示坐标网格</label
+          >
+          <label class="check-item physim-inline-2"
+            ><input id="enableSnap" type="checkbox" /> 开启网格吸附
+            (50px)</label
+          >
+          <hr />
+          <label class="check-item physim-inline-3"
+            ><input checked="checked" id="showVectV" type="checkbox" />
+            显示速度矢量 (v)</label
+          >
+          <label class="check-item physim-inline-4"
+            ><input id="showVectNet" type="checkbox" /> 显示合力矢量
+            (F<sub>合</sub>)</label
+          >
+          <label class="check-item"
+            ><input id="showVectE" type="checkbox" /> 显示电场力矢量
+            (F<sub>e</sub>)</label
+          >
+          <label class="check-item"
+            ><input id="showVectB" type="checkbox" /> 显示洛伦兹力矢量
+            (f)</label
+          >
+          <label class="check-item"
+            ><input id="showVectG" type="checkbox" /> 显示重力矢量 (G)</label
+          >
+          <hr />
+          <label class="check-item"
+            ><input id="enableG" type="checkbox" /> 开启重力 g:
+            <input id="g-val" type="number" value="9.8" class="physim-inline-5"
+          /></label>
+        </div>
+        <button class="physim-inline-6" data-physim-events="e8">
+          清空所有场区域
+        </button>
+        <div class="group"></div>
+      </div>
+      <div id="canvas-container"><canvas id="canvas"></canvas></div>
+    </div>
+    <button id="tp-fs-btn" title="\u5168\u5c4f">
+      <svg
+        fill="none"
+        height="18"
+        stroke="currentColor"
+        stroke-width="2"
+        viewbox="0 0 24 24"
+        width="18"
+      >
+        <path
+          d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"
+        ></path>
+      </svg>
+    </button>
+    <script src="main.js"></script>
+  </body>
 </html>
