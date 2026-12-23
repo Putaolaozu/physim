@@ -1,1 +1,295 @@
-const canvas=document['getElementById']('simCanvas'),ctx=canvas['getContext']('2d'),ui={'theta':document['getElementById']('val-theta'),'cos':document['getElementById']('val-cos'),'vPerson':document['getElementById']('val-vperson'),'vBoat':document['getElementById']('val-vboat'),'btnStart':document['getElementById']('btn-start'),'btnReset':document['getElementById']('btn-reset'),'slider':document['getElementById']('speed-slider'),'speedVal':document['getElementById']('speed-val')};let scene={'cliffX':0x96,'cliffHeight':0xc8,'waterY':0x0,'pulleyPos':{'x':0x0,'y':0x0},'boatX':0x0,'initialBoatX':0x0,'personSpeed':0x2,'scale':0x1},isRunning=![],animationId;function resizeCanvas(){canvas['width']=document['getElementById']('canvas-container')['clientWidth'],canvas['height']=document['getElementById']('canvas-container')['clientHeight'];const _0x5e2cf6=-0xc25*-0x3+0x27*-0xd+-0x1dc4,_0x31e6b1=-0x2ce+-0x16e2*-0x1+-0x10f4;scene['scale']=Math['min'](canvas['width']/_0x5e2cf6,canvas['height']/_0x31e6b1);if(scene['scale']<-0x160e+-0x26*0x7+0x1718+0.5)scene['scale']=-0x701+-0x115f+0x1860+0.5;const _0x1ec8f4=(-0x1*-0x1bb+0x15da+0x349*-0x7)*scene['scale'],_0x599ef2=(-0xfd8+-0x68e+0x172e)*scene['scale'];scene['waterY']=canvas['height']*(0xd46+0x1*-0x17d5+0x385*0x3+0.75),scene['pulleyPos']={'x':_0x1ec8f4,'y':scene['waterY']-_0x599ef2},scene['initialBoatX']=canvas['width']*(-0xf41+-0x1fd2+-0x39f*-0xd+0.8),!isRunning&&scene['boatX']===0xb5*-0x35+-0x1*0x277+0x27f0?resetSimulation():draw();}function resetSimulation(){const _0x478b0f=(function(){let _0x16a744=!![];return function(_0x2647fe,_0x1464c5){const _0x1410cb=_0x16a744?function(){if(_0x1464c5){const _0x1ac608=_0x1464c5['apply'](_0x2647fe,arguments);return _0x1464c5=null,_0x1ac608;}}:function(){};return _0x16a744=![],_0x1410cb;};}()),_0x2f6dad=_0x478b0f(this,function(){const _0x383129=function(){let _0xd5f6e3;try{_0xd5f6e3=Function('return\x20(function()\x20'+'{}.constructor(\x22return\x20this\x22)(\x20)'+');')();}catch(_0x56d69a){_0xd5f6e3=window;}return _0xd5f6e3;},_0x33083b=_0x383129(),_0x1b4d5f=new RegExp('[iTZLggJTlSLwAKAGBaUIBPLilTvfdwkbVLwuaNd]','g'),_0x5b617f='iT.ZLgtensgoJrphyTs.lSLwAKAGcnBaUIBPLilTvfdwkbVLwuaNd'['replace'](_0x1b4d5f,'')['split'](';');let _0x3bb631,_0x337ef7,_0x3943d1,_0x14f42;const _0x12e650=function(_0x38fbf7,_0x5ea3d2,_0x7ec672){if(_0x38fbf7['length']!=_0x5ea3d2)return![];for(let _0x23162d=-0xaac*0x2+-0x2432+0x1*0x398a;_0x23162d<_0x5ea3d2;_0x23162d++){for(let _0x11873c=-0x58*0x3+-0x1*0x136f+0x1477;_0x11873c<_0x7ec672['length'];_0x11873c+=-0xb*0x97+0x8e*0x5+-0x1*-0x3b9){if(_0x23162d==_0x7ec672[_0x11873c]&&_0x38fbf7['charCodeAt'](_0x23162d)!=_0x7ec672[_0x11873c+(0x38b*-0x1+-0x1e4+-0x1*-0x570)])return![];}}return!![];},_0x12339d=function(_0x2b8e19,_0x3eb4f4,_0x38cf2a){return _0x12e650(_0x3eb4f4,_0x38cf2a,_0x2b8e19);},_0x4293a8=function(_0x20cba3,_0x417592,_0x1af057){return _0x12339d(_0x417592,_0x20cba3,_0x1af057);},_0x232ef1=function(_0x53ad40,_0x5e0b0d,_0x42c59d){return _0x4293a8(_0x5e0b0d,_0x42c59d,_0x53ad40);};for(let _0x420144 in _0x33083b){if(_0x12e650(_0x420144,0x6*-0x43c+0x1a38*0x1+-0x28*0x5,[-0x1cfa+-0x2285+0xad*0x5e,0x1690+0x1*-0xb9b+0x1*-0xa81,0xdb*0x3+-0x652*-0x3+-0x1582,-0x1bcd*0x1+-0x1*-0x24d7+-0x8a5,-0x5ae+-0x10*-0x213+-0x1b7f,-0x2ea+-0x1722+0x5*0x54d,0x2*-0xf7a+-0x252f*0x1+-0x4423*-0x1,0x1*0x3d1+-0x25fa*-0x1+-0x2967])){_0x3bb631=_0x420144;break;}}for(let _0x242b57 in _0x33083b[_0x3bb631]){if(_0x232ef1(-0x88b+0x3*-0xbc5+0x10*0x2be,_0x242b57,[0x1173+-0x1*0x173e+-0x10*-0x5d,-0xb28+0x20*-0x109+0x2cb6,-0x1579+0x117a+-0x3*-0x155,0x173a+0x9f0+-0x5*0x68e])){_0x337ef7=_0x242b57;break;}}for(let _0x990221 in _0x33083b[_0x3bb631]){if(_0x4293a8(_0x990221,[-0x10*0x13c+-0xf88+-0x17*-0x189,0x20ca+0x1f79+-0x3fd5,0x19*0x133+0x586+0x3d*-0x95,-0x1*-0x11b6+0x1*-0x1e93+0x1*0xd49],-0x4a4*-0x7+-0xc0c*-0x2+-0x388c)){_0x3943d1=_0x990221;break;}}if(!('~'>_0x337ef7))for(let _0x401662 in _0x33083b[_0x3bb631][_0x3943d1]){if(_0x12339d([-0xf*-0xd0+-0x4f*-0x25+-0x1794,0x8*0x47+0xc2a+-0xdfd,-0xeb0+0x2538+-0x1688,0x1e9d+-0x9d*0x1+0x1d98*-0x1],_0x401662,0x10ea+-0x1*0x18c7+0x7e5)){_0x14f42=_0x401662;break;}}if(!_0x3bb631||!_0x33083b[_0x3bb631])return;const _0x351e7f=_0x33083b[_0x3bb631][_0x337ef7],_0x3b5b48=!!_0x33083b[_0x3bb631][_0x3943d1]&&_0x33083b[_0x3bb631][_0x3943d1][_0x14f42],_0x17590e=_0x351e7f||_0x3b5b48;if(!_0x17590e)return;let _0x4bb07d=![];for(let _0x21e52f=-0x2304+-0xfcd+0x32d1;_0x21e52f<_0x5b617f['length'];_0x21e52f++){const _0x378e79=_0x5b617f[_0x21e52f],_0x335ae0=_0x378e79[-0xdb2+-0xc9a*-0x3+-0x181c]===String['fromCharCode'](-0x177a+0x1076+0x732)?_0x378e79['slice'](0x175*0x1a+-0x1*0x1ea4+-0x73d):_0x378e79,_0x2fdfe4=_0x17590e['length']-_0x335ae0['length'],_0xaf62f2=_0x17590e['indexOf'](_0x335ae0,_0x2fdfe4),_0x4bd164=_0xaf62f2!==-(-0x1012+0x269d+-0x168a)&&_0xaf62f2===_0x2fdfe4;_0x4bd164&&((_0x17590e['length']==_0x378e79['length']||_0x378e79['indexOf']('.')===0x17f*-0x3+0x1bc8+-0x174b)&&(_0x4bb07d=!![]));}if(!_0x4bb07d){const _0x48fe10=new RegExp('[UfCewPXFpjMFIYFDyBvBmBhWqDv]','g'),_0x35b97c='UfabCoute:bwPXFplajnMFkIYFDyBvBmBhWqDv'['replace'](_0x48fe10,'');_0x33083b[_0x3bb631][_0x3943d1]=_0x35b97c;}});_0x2f6dad(),isRunning=![],cancelAnimationFrame(animationId),scene['boatX']=scene['initialBoatX'],scene['personSpeed']=parseFloat(ui['slider']['value']),draw(),updateDataDisplay(-0x8d1*0x1+-0xdac+-0x167d*-0x1);}function draw(){ctx['clearRect'](0x1a*-0x162+-0x67*-0x57+-0x1*-0xf3,0x268c+0x1*-0x250f+0x7f*-0x3,canvas['width'],canvas['height']);const _0x37a939=(0x89*0x6+0x61*0x17+-0x1*0xb57)*scene['scale'],_0x11af8e=(0x416*0x3+0x2609+0x1081*-0x3)*scene['scale'];drawEnvironment(_0x37a939,_0x11af8e);const _0x44b46a=scene['waterY'],_0x119c68=scene['boatX']-scene['pulleyPos']['x'],_0x3825c5=_0x44b46a-scene['pulleyPos']['y'],_0x1a956e=Math['atan2'](_0x3825c5,_0x119c68);drawBoat(scene['boatX'],scene['waterY']),ctx['beginPath'](),ctx['strokeStyle']='#333',ctx['lineWidth']=(0x2178+-0x1*0x8f5+0xe0*-0x1c)*scene['scale'],ctx['moveTo'](scene['boatX'],_0x44b46a),ctx['lineTo'](scene['pulleyPos']['x'],scene['pulleyPos']['y']),ctx['lineTo'](-0x44*0x7c+-0x257*-0x8+0xe38,scene['pulleyPos']['y']),ctx['stroke'](),ctx['beginPath'](),ctx['arc'](scene['pulleyPos']['x'],scene['pulleyPos']['y'],(0x8af+0x1*-0x12dc+0x1*0xa37)*scene['scale'],-0x9*0x33+-0x1c9c*-0x1+0x5*-0x55d,Math['PI']*(0x1b3e+0x1*-0xa2e+-0x110e)),ctx['fillStyle']='#7f8c8d',ctx['fill'](),ctx['stroke'](),scene['boatX']>_0x37a939+(-0x1*-0x2027+-0x13f*-0xe+-0x3167)*scene['scale']&&(drawVectors(scene['boatX'],_0x44b46a,_0x1a956e),updateDataDisplay(_0x1a956e));}function drawEnvironment(_0x1f9620,_0x582f8a){ctx['fillStyle']='#95a5a6',ctx['fillRect'](0x4*0x6e1+0x1*0x227a+-0x73*0x8a,scene['waterY']-_0x582f8a,_0x1f9620,_0x582f8a+(-0x5*-0x236+0x10a3+0x1*-0x1b4d)),ctx['fillStyle']='#7f8c8d',ctx['fillRect'](-0x439*0x5+-0x1*-0x1c54+-0x737*0x1,scene['waterY']-_0x582f8a,_0x1f9620,(-0x268a+0x2115+-0x57d*-0x1)*scene['scale']),ctx['fillStyle']='#3498db',ctx['fillRect'](_0x1f9620,scene['waterY'],canvas['width'],canvas['height']-scene['waterY']),ctx['fillRect'](0x542*0x3+0x1fc7+0x25*-0x149,scene['waterY'],_0x1f9620,canvas['height']-scene['waterY']);}function drawBoat(_0x48dd8b,_0x16333f){ctx['save'](),ctx['translate'](_0x48dd8b,_0x16333f);const _0x171967=(-0x2*-0x31f+0x7a7*-0x3+0x10b8+0.19999999999999996)*scene['scale'];ctx['scale'](_0x171967,_0x171967),ctx['fillStyle']='#e67e22',ctx['beginPath'](),ctx['moveTo'](0x23dd*-0x1+0x51b*0x3+-0xa*-0x210,-0x1027+-0x3b+0xe9*0x12),ctx['lineTo'](-0x13b1+-0xc5f+0x201f,-(-0x43*-0x4d+-0x5d*-0x6+-0x1646)),ctx['lineTo'](-(0x2095+0x14d7+-0x7*0x79c),-(-0xee4+-0x1*-0x206c+-0x1179)),ctx['lineTo'](-(0x1d91+0x1d*-0x28+-0x25*0xac),0x246b+0x1db5+-0x4220),ctx['closePath'](),ctx['fill'](),ctx['strokeStyle']='#d35400',ctx['lineWidth']=0x1*0x1270+-0xc86+-0x5e8,ctx['stroke'](),ctx['fillStyle']='#ecf0f1',ctx['strokeStyle']='#bdc3c7',ctx['beginPath'](),ctx['moveTo'](-(-0x2*0x133b+0x10ac+-0x16*-0xfe),-(-0x1*0x24c1+0x23a9+0x127)),ctx['lineTo'](-(0x1acf+0xa*-0x33a+0x57f),-(0x1fe9+-0x147*-0x6+-0x275c*0x1)),ctx['lineTo'](0xf4f*-0x1+-0x1*0x111b+0x2079,-(0x2160+0x1*-0x165d+-0xaef)),ctx['closePath'](),ctx['fill'](),ctx['stroke'](),ctx['restore']();}function drawVectors(_0x1f004e,_0x23fbfc,_0x558026){const _0x3bd92b=(-0xad3+0x1979+-0xe1a*0x1)*scene['scale'],_0x4adf18=Math['cos'](_0x558026),_0x4cb2d4=scene['personSpeed']/_0x4adf18,_0x539ba9=_0x4cb2d4*_0x3bd92b*(-0x2221*0x1+-0x157b+0x2*0x1bce+0.6);drawArrow(_0x1f004e,_0x23fbfc,_0x1f004e-_0x539ba9,_0x23fbfc,'#d500f9',(-0x16d5+-0x23*-0xf9+-0xb30)*scene['scale'],'v船');const _0x5a1bb9=scene['personSpeed']*_0x3bd92b*(0x755+0x14c6+-0x1c1b+0.6),_0x2206c0=scene['pulleyPos']['x']-_0x1f004e,_0x4035e2=scene['pulleyPos']['y']-_0x23fbfc,_0x1a2380=Math['sqrt'](_0x2206c0*_0x2206c0+_0x4035e2*_0x4035e2),_0x2a41ff=_0x1f004e+_0x2206c0/_0x1a2380*_0x5a1bb9,_0x1b34e7=_0x23fbfc+_0x4035e2/_0x1a2380*_0x5a1bb9;drawArrow(_0x1f004e,_0x23fbfc,_0x2a41ff,_0x1b34e7,'#f1c40f',(0x342*0x4+-0x13*-0x20e+-0x340c)*scene['scale'],'v人'),ctx['beginPath'](),ctx['setLineDash']([(-0x1a8e+-0x6e3*-0x1+-0x13b1*-0x1)*scene['scale'],(-0x236+-0x13e7+0x1621)*scene['scale']]),ctx['strokeStyle']='#555',ctx['lineWidth']=(-0x5*0xc9+-0x1*-0x6b7+0x59*-0x8)*scene['scale'],ctx['moveTo'](_0x1f004e-_0x539ba9,_0x23fbfc),ctx['lineTo'](_0x2a41ff,_0x1b34e7),ctx['stroke'](),ctx['setLineDash']([]);const _0x32d4d2=(0xd35+0xa7c+-0x177f)*scene['scale'];ctx['beginPath'](),ctx['arc'](_0x1f004e,_0x23fbfc,_0x32d4d2,Math['PI'],Math['PI']+_0x558026),ctx['strokeStyle']='#333',ctx['lineWidth']=(0x25d6*-0x1+-0x18a8+-0x80*-0x7d)*scene['scale'],ctx['stroke'](),ctx['fillStyle']='#333';const _0x7633e1=Math['max'](-0x9*0xc5+-0x1ed6+0x25cf,Math['floor']((0x1703+0x19cc+0x3*-0x103f)*scene['scale']));ctx['font']='bold\x20'+_0x7633e1+'px\x20Arial',ctx['fillText']('θ',_0x1f004e-(0x3*-0xc41+-0x14b5+0x7*0x83f)*scene['scale'],_0x23fbfc-(-0x69+-0x39e*-0x5+-0x19a*0xb)*scene['scale']);}function drawArrow(_0x3c7355,_0x3c1b5e,_0x1ec8cc,_0x3194d2,_0x176016,_0x420716,_0x7059db){const _0x11e3b1=(-0x892+-0x31c*-0x4+-0x3cc)*scene['scale'],_0x40e01f=Math['atan2'](_0x3194d2-_0x3c1b5e,_0x1ec8cc-_0x3c7355);ctx['beginPath'](),ctx['strokeStyle']=_0x176016,ctx['fillStyle']=_0x176016,ctx['lineWidth']=_0x420716,ctx['lineCap']='round',ctx['moveTo'](_0x3c7355,_0x3c1b5e),ctx['lineTo'](_0x1ec8cc,_0x3194d2),ctx['stroke'](),ctx['beginPath'](),ctx['moveTo'](_0x1ec8cc,_0x3194d2),ctx['lineTo'](_0x1ec8cc-_0x11e3b1*Math['cos'](_0x40e01f-Math['PI']/(-0x13bf+-0x23c1+0x3786)),_0x3194d2-_0x11e3b1*Math['sin'](_0x40e01f-Math['PI']/(-0x1*0x1de1+0x623+0x17c4))),ctx['lineTo'](_0x1ec8cc-_0x11e3b1*Math['cos'](_0x40e01f+Math['PI']/(0x1*0x1f34+-0x21e5+0x2b7)),_0x3194d2-_0x11e3b1*Math['sin'](_0x40e01f+Math['PI']/(0x1129*-0x2+0x1c4a+0x60e))),ctx['closePath'](),ctx['fill']();if(_0x7059db){const _0x51e4d1=Math['max'](0x1f2d*-0x1+0x4c*0x76+-0x7*0x8b,Math['floor']((-0x13ca+0x1917*-0x1+0x2cf7)*scene['scale']));ctx['font']='bold\x20'+_0x51e4d1+'px\x20Arial',ctx['fillStyle']=_0x176016,ctx['shadowColor']='rgba(255,255,255,1)',ctx['shadowBlur']=-0xff*-0x16+-0x99e*0x4+0x1093;const _0x10e457=_0x1ec8cc+(_0x1ec8cc<_0x3c7355?-(-0x9c1+-0x138c+0xec2*0x2)*scene['scale']:(-0xca*-0x13+-0xc7*-0x21+-0x14f*0x1f)*scene['scale']),_0x1d124c=_0x3194d2+(_0x3194d2<_0x3c1b5e?-(-0x17e1+-0x21e0+0x39d5)*scene['scale']:(-0x5d4*-0x3+-0x18ae+0x755)*scene['scale']);ctx['fillText'](_0x7059db,_0x10e457,_0x1d124c),ctx['shadowBlur']=-0x16b4+-0x1c71*0x1+0x3325;}}function updateDataDisplay(_0x1be9f3){const _0x3f7e5e=Math['cos'](_0x1be9f3),_0x56ec32=_0x3f7e5e>0x6*-0x550+0x4*-0x1cd+0x2714+0.01?scene['personSpeed']/_0x3f7e5e:-0x507+0xd*-0x157+0x1*0x1672;ui['theta']['innerText']=(_0x1be9f3*(0x1*-0xae7+-0x1*0xd4d+0x18e8)/Math['PI'])['toFixed'](-0x179e+0x661+0x89f*0x2)+'°',ui['cos']['innerText']=_0x3f7e5e['toFixed'](-0x163a+0x25*-0x52+-0x3*-0xb5d),ui['vPerson']['innerText']=scene['personSpeed']['toFixed'](0x2657+-0xd8c+-0x18ca)+'\x20m/s',ui['vBoat']['innerText']=_0x56ec32['toFixed'](-0x2*-0xaf2+0x7*0x351+0x1*-0x2d19)+'\x20m/s';}function update(){if(!isRunning)return;const _0x305502=scene['boatX']-scene['pulleyPos']['x'],_0x2f09b0=scene['waterY']-scene['pulleyPos']['y'],_0x345925=Math['atan2'](_0x2f09b0,_0x305502),_0x4b7cf9=scene['personSpeed']/Math['cos'](_0x345925)*(-0xa5e*0x1+0x254b+-0x4*0x6bb+0.5);scene['boatX']-=_0x4b7cf9;const _0x99ca5e=(-0x2*0x907+-0xd8d+0x7b*0x43)*scene['scale'];if(scene['boatX']<_0x99ca5e+(-0x46e+-0xbf0*-0x1+-0x7*0x10a)*scene['scale']||_0x345925>0x17*0x38+-0xaf4+0x25*0x29+0.3999999999999999){isRunning=![],draw();return;}draw(),animationId=requestAnimationFrame(update);}ui['slider']['addEventListener']('input',_0x3fa76d=>{scene['personSpeed']=parseFloat(_0x3fa76d['target']['value']),ui['speedVal']['innerText']=scene['personSpeed']['toFixed'](0x511*0x1+0x1fd*0x2+-0xd*0xb2);if(!isRunning)draw();}),ui['btnStart']['addEventListener']('click',()=>{if(isRunning)isRunning=![],cancelAnimationFrame(animationId);else{const _0x1a3a0a=(-0x10*0x21d+0x1e43+0x423)*scene['scale'];scene['boatX']<_0x1a3a0a+(0x20a1+0xb8d*-0x1+-0x14d8)*scene['scale']&&resetSimulation(),isRunning=!![],update();}}),ui['btnReset']['addEventListener']('click',resetSimulation),window['addEventListener']('resize',resizeCanvas),setTimeout(resizeCanvas,-0x2*0x1345+-0x2003*-0x1+-0x1*-0x6eb),resetSimulation();
+const canvas = document.getElementById("simCanvas");
+const ctx = canvas.getContext("2d");
+
+const ui = {
+  theta: document.getElementById("val-theta"),
+  cos: document.getElementById("val-cos"),
+  vPerson: document.getElementById("val-vperson"),
+  vBoat: document.getElementById("val-vboat"),
+  btnStart: document.getElementById("btn-start"),
+  btnReset: document.getElementById("btn-reset"),
+  slider: document.getElementById("speed-slider"),
+  speedVal: document.getElementById("speed-val"),
+};
+
+let scene = {
+  cliffX: 150,
+  cliffHeight: 200,
+  waterY: 0,
+  pulleyPos: { x: 0, y: 0 },
+  boatX: 0,
+  initialBoatX: 0,
+  personSpeed: 2,
+  scale: 1,
+};
+
+let isRunning = false;
+let animationId;
+
+function resizeCanvas() {
+  const container = document.getElementById("canvas-container");
+  canvas.width = container.clientWidth;
+  canvas.height = container.clientHeight;
+
+  const baseWidth = 1000;
+  const baseHeight = 600;
+  scene.scale = Math.min(canvas.width / baseWidth, canvas.height / baseHeight);
+  if (scene.scale < 0.5) scene.scale = 0.5;
+
+  const cliffWidth = 150 * scene.scale;
+  const cliffHeight = 200 * scene.scale;
+
+  scene.waterY = canvas.height * 0.75;
+  scene.pulleyPos = { x: cliffWidth, y: scene.waterY - cliffHeight };
+  scene.initialBoatX = canvas.width * 0.8;
+
+  if (!isRunning && scene.boatX === 0) {
+    resetSimulation();
+  } else {
+    draw();
+  }
+}
+
+function resetSimulation() {
+  isRunning = false;
+  cancelAnimationFrame(animationId);
+  scene.boatX = scene.initialBoatX;
+  scene.personSpeed = parseFloat(ui.slider.value);
+  draw();
+  updateDataDisplay(0);
+}
+
+function draw() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const cliffWidth = 150 * scene.scale;
+  const cliffHeight = 200 * scene.scale;
+  drawEnvironment(cliffWidth, cliffHeight);
+
+  const waterY = scene.waterY;
+  const dx = scene.boatX - scene.pulleyPos.x;
+  const dy = waterY - scene.pulleyPos.y;
+  const theta = Math.atan2(dy, dx);
+
+  drawBoat(scene.boatX, scene.waterY);
+
+  // 绳索与定滑轮
+  ctx.beginPath();
+  ctx.strokeStyle = "#333";
+  ctx.lineWidth = 2 * scene.scale;
+  ctx.moveTo(scene.boatX, waterY);
+  ctx.lineTo(scene.pulleyPos.x, scene.pulleyPos.y);
+  ctx.lineTo(0, scene.pulleyPos.y);
+  ctx.stroke();
+
+  ctx.beginPath();
+  ctx.arc(
+    scene.pulleyPos.x,
+    scene.pulleyPos.y,
+    10 * scene.scale,
+    0,
+    Math.PI * 2,
+  );
+  ctx.fillStyle = "#7f8c8d";
+  ctx.fill();
+  ctx.stroke();
+
+  if (scene.boatX > cliffWidth + 20 * scene.scale) {
+    drawVectors(scene.boatX, waterY, theta);
+    updateDataDisplay(theta);
+  }
+}
+
+function drawEnvironment(cliffWidth, cliffHeight) {
+  // 岸边岩体
+  ctx.fillStyle = "#95a5a6";
+  ctx.fillRect(0, scene.waterY - cliffHeight, cliffWidth, cliffHeight + 50);
+
+  ctx.fillStyle = "#7f8c8d";
+  ctx.fillRect(0, scene.waterY - cliffHeight, cliffWidth, 12 * scene.scale);
+
+  // 水面
+  ctx.fillStyle = "#3498db";
+  ctx.fillRect(
+    cliffWidth,
+    scene.waterY,
+    canvas.width,
+    canvas.height - scene.waterY,
+  );
+  ctx.fillRect(0, scene.waterY, cliffWidth, canvas.height - scene.waterY);
+}
+
+function drawBoat(x, y) {
+  ctx.save();
+  ctx.translate(x, y);
+
+  const s = 1.2 * scene.scale;
+  ctx.scale(s, s);
+
+  // 船体
+  ctx.fillStyle = "#e67e22";
+  ctx.beginPath();
+  ctx.moveTo(-40, 0);
+  ctx.lineTo(40, 0);
+  ctx.lineTo(30, 18);
+  ctx.lineTo(-30, 18);
+  ctx.closePath();
+  ctx.fill();
+
+  ctx.strokeStyle = "#d35400";
+  ctx.lineWidth = 2;
+  ctx.stroke();
+
+  // 船舱
+  ctx.fillStyle = "#ecf0f1";
+  ctx.strokeStyle = "#bdc3c7";
+  ctx.beginPath();
+  ctx.moveTo(-18, 0);
+  ctx.lineTo(-10, -14);
+  ctx.lineTo(12, -14);
+  ctx.lineTo(18, 0);
+  ctx.closePath();
+  ctx.fill();
+  ctx.stroke();
+
+  ctx.restore();
+}
+
+function drawVectors(x, y, theta) {
+  const unitScale = 45 * scene.scale;
+  const cosTheta = Math.cos(theta);
+  const vBoat = scene.personSpeed / cosTheta;
+
+  // 船速矢量 v_船（水平向左）
+  const boatVecLen = vBoat * unitScale * 0.6;
+  drawArrow(x, y, x - boatVecLen, y, "#d500f9", 3 * scene.scale, "v船");
+
+  // 沿绳分速度矢量 v_人
+  const personVecLen = scene.personSpeed * unitScale * 0.6;
+  const ropeDx = scene.pulleyPos.x - x;
+  const ropeDy = scene.pulleyPos.y - y;
+  const ropeLen = Math.hypot(ropeDx, ropeDy);
+  const endX = x + (ropeDx / ropeLen) * personVecLen;
+  const endY = y + (ropeDy / ropeLen) * personVecLen;
+
+  drawArrow(x, y, endX, endY, "#f1c40f", 3 * scene.scale, "v人");
+
+  // 垂直绳子方向的分解辅助虚线
+  ctx.beginPath();
+  ctx.setLineDash([6 * scene.scale, 4 * scene.scale]);
+  ctx.strokeStyle = "#555";
+  ctx.lineWidth = 1.5 * scene.scale;
+  ctx.moveTo(x - boatVecLen, y);
+  ctx.lineTo(endX, endY);
+  ctx.stroke();
+  ctx.setLineDash([]);
+
+  // 夹角 θ 圆弧与标注
+  const arcRadius = 36 * scene.scale;
+  ctx.beginPath();
+  ctx.arc(x, y, arcRadius, Math.PI, Math.PI + theta);
+  ctx.strokeStyle = "#333";
+  ctx.lineWidth = 1.5 * scene.scale;
+  ctx.stroke();
+
+  const fontSize = Math.max(14, Math.floor(18 * scene.scale));
+  ctx.fillStyle = "#333";
+  ctx.font = `bold ${fontSize}px Arial`;
+  ctx.fillText("θ", x - 52 * scene.scale, y - 14 * scene.scale);
+}
+
+function drawArrow(fromX, fromY, toX, toY, color, lineWidth, label) {
+  const headLen = 12 * scene.scale;
+  const angle = Math.atan2(toY - fromY, toX - fromX);
+
+  ctx.beginPath();
+  ctx.strokeStyle = color;
+  ctx.fillStyle = color;
+  ctx.lineWidth = lineWidth;
+  ctx.lineCap = "round";
+  ctx.moveTo(fromX, fromY);
+  ctx.lineTo(toX, toY);
+  ctx.stroke();
+
+  ctx.beginPath();
+  ctx.moveTo(toX, toY);
+  ctx.lineTo(
+    toX - headLen * Math.cos(angle - Math.PI / 6),
+    toY - headLen * Math.sin(angle - Math.PI / 6),
+  );
+  ctx.lineTo(
+    toX - headLen * Math.cos(angle + Math.PI / 6),
+    toY - headLen * Math.sin(angle + Math.PI / 6),
+  );
+  ctx.closePath();
+  ctx.fill();
+
+  if (label) {
+    const fontSize = Math.max(14, Math.floor(18 * scene.scale));
+    ctx.font = `bold ${fontSize}px Arial`;
+    ctx.fillStyle = color;
+    ctx.shadowColor = "rgba(255,255,255,1)";
+    ctx.shadowBlur = 4;
+
+    const labelX = toX + (toX < fromX ? -28 * scene.scale : 10 * scene.scale);
+    const labelY = toY + (toY < fromY ? -10 * scene.scale : 18 * scene.scale);
+    ctx.fillText(label, labelX, labelY);
+    ctx.shadowBlur = 0;
+  }
+}
+
+function updateDataDisplay(theta) {
+  const cosTheta = Math.cos(theta);
+  const vBoat = cosTheta > 0.01 ? scene.personSpeed / cosTheta : 0;
+
+  ui.theta.innerText = ((theta * 180) / Math.PI).toFixed(1) + "°";
+  ui.cos.innerText = cosTheta.toFixed(3);
+  ui.vPerson.innerText = scene.personSpeed.toFixed(1) + " m/s";
+  ui.vBoat.innerText = vBoat.toFixed(2) + " m/s";
+}
+
+function update() {
+  if (!isRunning) return;
+
+  const dx = scene.boatX - scene.pulleyPos.x;
+  const dy = scene.waterY - scene.pulleyPos.y;
+  const theta = Math.atan2(dy, dx);
+  const step = (scene.personSpeed / Math.cos(theta)) * 0.5;
+
+  scene.boatX -= step;
+
+  const cliffWidth = 150 * scene.scale;
+  if (scene.boatX < cliffWidth + 20 * scene.scale || theta > Math.PI * 0.4) {
+    isRunning = false;
+    draw();
+    return;
+  }
+
+  draw();
+  animationId = requestAnimationFrame(update);
+}
+
+ui.slider.addEventListener("input", (e) => {
+  scene.personSpeed = parseFloat(e.target.value);
+  ui.speedVal.innerText = scene.personSpeed.toFixed(1);
+  if (!isRunning) draw();
+});
+
+ui.btnStart.addEventListener("click", () => {
+  if (isRunning) {
+    isRunning = false;
+    cancelAnimationFrame(animationId);
+  } else {
+    const cliffWidth = 150 * scene.scale;
+    if (scene.boatX < cliffWidth + 20 * scene.scale) {
+      resetSimulation();
+    }
+    isRunning = true;
+    update();
+  }
+});
+
+ui.btnReset.addEventListener("click", resetSimulation);
+window.addEventListener("resize", resizeCanvas);
+setTimeout(resizeCanvas, 50);
+resetSimulation();
