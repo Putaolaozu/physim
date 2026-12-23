@@ -15,7 +15,7 @@
         const playBtn = document.getElementById('playBtn');
         const resetBtn = document.getElementById('resetBtn');
         const voiceBtn = document.getElementById('voiceBtn');
-        const audio = new Audio('vendor/aZgdwZKcFVE5qkhFt9FqkL.mp3');
+        const audio = new Audio('audio/narration.mp3');
 
         // 物理参数
         let L = 15; // 杆长 15cm

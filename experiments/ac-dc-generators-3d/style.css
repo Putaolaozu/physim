@@ -1,0 +1,222 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #fff;
+}
+#canvas-container {
+  width: 100vw;
+  height: 100vh;
+}
+#ui-panel {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 300px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  z-index: 100;
+  border: 1px solid #ddd;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+#ui-panel.hidden {
+  transform: translateX(-500px);
+}
+.panel-toggle {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  width: 40px;
+  height: 40px;
+  background: #2c3e50;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px 8px 8px 8px;
+  cursor: pointer;
+  z-index: 1000;
+}
+.control-group {
+  margin-bottom: 10px;
+}
+label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 3px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+input[type="range"] {
+  width: 100%;
+  cursor: pointer;
+}
+.value-display {
+  float: right;
+  color: #e74c3c;
+  font-weight: 700;
+}
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  margin-top: 8px;
+  cursor: pointer;
+}
+.checkbox-group input {
+  cursor: pointer;
+  margin: 0;
+}
+.checkbox-group label {
+  display: inline;
+  cursor: pointer;
+  font-weight: 400;
+  margin: 0;
+}
+.btn-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  margin-top: 10px;
+}
+button {
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  background: #3498db;
+  color: #fff;
+  cursor: pointer;
+  font-size: 12px;
+}
+#btn-mode {
+  grid-column: span 2;
+  background: #e67e22;
+  font-weight: 700;
+}
+#graph-container {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 8px;
+  padding: 12px;
+  border: 1px solid #bbb;
+  pointer-events: none;
+}
+#stats-hud {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 5px;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-family: monospace;
+}
+canvas#graphCanvas {
+  width: 100%;
+  height: 180px;
+  background: #fdfdfd;
+}
+.legend {
+  display: flex;
+  font-size: 11px;
+  justify-content: space-around;
+  margin-top: 5px;
+}
+.legend i {
+  width: 10px;
+  height: 3px;
+  display: inline-block;
+  margin-right: 3px;
+}
+
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-1 {
+  margin: 5px 0 15px 0;
+  font-size: 16px;
+  color: #34495e;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-2 {
+  grid-column: span 2;
+  background: #7f8c8d;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-3 {
+  color: red;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-4 {
+  color: red;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-5 {
+  color: #00f;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-6 {
+  color: green;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-7 {
+  color: purple;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-8 {
+  background: red;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-9 {
+  background: #00f;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-10 {
+  background: green;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-11 {
+  background: purple;
+}
+:not(#_physim_inline_):not(#_physim_inline_).physim-inline-12 {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  padding: 4px 0;
+  font-size: 12px;
+  color: rgba(136, 146, 164, 0.6);
+  pointer-events: auto;
+  z-index: 9997;
+}
+
+/* Reserve room for the controls so the machine and circuit remain visible. */
+#canvas-container {
+  position: fixed;
+  top: 0;
+  left: 345px;
+  width: calc(100vw - 345px);
+  height: 100vh;
+}
+#canvas-container canvas { display: block; }
+body.panel-collapsed #canvas-container {
+  left: 0;
+  width: 100vw;
+}
+#ui-panel { top: 58px; max-height: calc(100vh - 78px); }
+@media (max-width: 650px) {
+  #canvas-container { left: 0; width: 100vw; }
+  #ui-panel { width: min(280px, calc(100vw - 50px)); }
+}
+
+#tp-fs-btn {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  width: 40px;
+  height: 40px;
+  background: rgba(19, 26, 43, 0.7);
+  border: 1px solid rgba(79, 195, 247, 0.3);
+  border-radius: 50%;
+  color: #4fc3f7;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 9998;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.5;
+  transition: opacity 0.3s;
+}
+#tp-fs-btn:hover {
+  opacity: 1;
+}

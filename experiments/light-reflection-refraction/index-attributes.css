@@ -1,7 +1,0 @@
-:not(#_physim_inline_):not(#_physim_inline_).physim-inline-1 {color:var(--incident-color)}
-:not(#_physim_inline_):not(#_physim_inline_).physim-inline-2 {color:var(--reflected-color)}
-:not(#_physim_inline_):not(#_physim_inline_).physim-inline-3 {color:var(--refracted-color)}
-:not(#_physim_inline_):not(#_physim_inline_).physim-inline-4 {color:#7f8c8d;font-size:.8rem}
-:not(#_physim_inline_):not(#_physim_inline_).physim-inline-5 {font-size:.85rem;color:#666;border-left:3px solid #3498db;padding-left:10px}
-:not(#_physim_inline_):not(#_physim_inline_).physim-inline-6 {display:none;pointer-events:none}
-:not(#_physim_inline_):not(#_physim_inline_).physim-inline-7 {position:fixed;bottom:0;left:0;right:0;text-align:center;padding:4px 0;font-size:12px;color:rgba(136,146,164,.6);pointer-events:auto;z-index:9997}
