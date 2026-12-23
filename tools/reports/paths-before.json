@@ -1,8 +1,0 @@
-{
-  "mode": "before",
-  "files_checked": 9,
-  "references": 9,
-  "errors": [
-    "lab/8/46/12/index.html -> bg.png (missing: lab/8/46/12/bg.png)"
-  ]
-}
