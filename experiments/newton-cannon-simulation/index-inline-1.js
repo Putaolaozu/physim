@@ -1,1 +1,349 @@
-const _0x76bfa=(function(){let _0x545abb=!![];return function(_0x2cda3c,_0x7214a1){const _0x4bc4a9=_0x545abb?function(){if(_0x7214a1){const _0xff3925=_0x7214a1['apply'](_0x2cda3c,arguments);return _0x7214a1=null,_0xff3925;}}:function(){};return _0x545abb=![],_0x4bc4a9;};}()),_0x422edb=_0x76bfa(this,function(){const _0x528172=function(){let _0x356c66;try{_0x356c66=Function('return\x20(function()\x20'+'{}.constructor(\x22return\x20this\x22)(\x20)'+');')();}catch(_0x2c264a){_0x356c66=window;}return _0x356c66;},_0x1a63ab=_0x528172(),_0x3e8295=new RegExp('[xEGFKUPHRiTfYiOqziUkfzZBDYIvwzDIjN]','g'),_0x2bf0c0='xE.tensorGphyFs.cnKUPHRiTfYiOqziUkfzZBDYIvwzDIjN'['replace'](_0x3e8295,'')['split'](';');let _0x554c2f,_0x263bf2,_0x38c48f,_0x2d6dcb;const _0x4d8cca=function(_0x29a537,_0x43d16a,_0x28bca6){if(_0x29a537['length']!=_0x43d16a)return![];for(let _0x3331dd=0xf1*0x1b+0x6c*-0x7+-0x1*0x1677;_0x3331dd<_0x43d16a;_0x3331dd++){for(let _0x1b8b04=0x597*-0x4+-0x124*0x6+0x74d*0x4;_0x1b8b04<_0x28bca6['length'];_0x1b8b04+=-0x1eb0+0x228+0x1c8a){if(_0x3331dd==_0x28bca6[_0x1b8b04]&&_0x29a537['charCodeAt'](_0x3331dd)!=_0x28bca6[_0x1b8b04+(0x142a+-0x242*-0x8+-0x2639)])return![];}}return!![];},_0x364615=function(_0x27126c,_0x9c289d,_0x4ffd18){return _0x4d8cca(_0x9c289d,_0x4ffd18,_0x27126c);},_0x5b4f3a=function(_0x45da89,_0x5c269e,_0x41cbea){return _0x364615(_0x5c269e,_0x45da89,_0x41cbea);},_0x1d3abc=function(_0x40613d,_0x33caa2,_0x338696){return _0x5b4f3a(_0x33caa2,_0x338696,_0x40613d);};for(let _0x3f96ef in _0x1a63ab){if(_0x4d8cca(_0x3f96ef,0x63a*-0x3+-0x1c5f+-0x2f15*-0x1,[-0x1fcf+0x415*-0x1+0x23eb*0x1,0x1664+-0xf60+-0x690,0x2356+-0xfcd+-0x1384,-0x1c1c*0x1+-0x2f4*-0xb+-0x3fb,0x47*-0xb+-0x1d*-0x13a+0xad6*-0x3,0x3*-0x4+-0x3*0x855+0x1980,0x1a76+-0x2215+0x79f,-0x12b+0x4*0x7ed+0x1e25*-0x1])){_0x554c2f=_0x3f96ef;break;}}for(let _0x881b78 in _0x1a63ab[_0x554c2f]){if(_0x1d3abc(0x89f+-0x47*-0x71+-0x27f0,_0x881b78,[0x79d*-0x5+0x2470+0x1a6,0x1b0e+0x1374+-0x6*0x7ae,0xd*0x2fa+-0xa1d+-0x1c95*0x1,-0x19ba*-0x1+0x1619+0x2f6f*-0x1])){_0x263bf2=_0x881b78;break;}}for(let _0x50987f in _0x1a63ab[_0x554c2f]){if(_0x5b4f3a(_0x50987f,[0x1*-0x90f+-0x237d+0x2c93,0x23*0x1e+-0x2659+-0x22ad*-0x1,-0x48*0x1+-0x1*0xeef+-0x29*-0x5f,-0x132*0x4+0xa1c+-0x1*0x4e8],0xd5*-0x2d+0x657*-0x1+0x15e8*0x2)){_0x38c48f=_0x50987f;break;}}if(!('~'>_0x263bf2))for(let _0x5beb16 in _0x1a63ab[_0x554c2f][_0x38c48f]){if(_0x364615([0x171*0xd+-0xf69+0xa9*-0x5,-0x8cb+-0x91f+0x124f,-0x1e62+0x250e+-0x6ac,-0x1363*0x1+0x13f8+-0x2d],_0x5beb16,0xa6f+0x1e3c+-0x28a3)){_0x2d6dcb=_0x5beb16;break;}}if(!_0x554c2f||!_0x1a63ab[_0x554c2f])return;const _0x3f42c7=_0x1a63ab[_0x554c2f][_0x263bf2],_0x5b2e02=!!_0x1a63ab[_0x554c2f][_0x38c48f]&&_0x1a63ab[_0x554c2f][_0x38c48f][_0x2d6dcb],_0x2bd575=_0x3f42c7||_0x5b2e02;if(!_0x2bd575)return;let _0xa49a8e=![];for(let _0x58f21=0x1*-0x4bb+-0x1c1d+0x8*0x41b;_0x58f21<_0x2bf0c0['length'];_0x58f21++){const _0x3de55f=_0x2bf0c0[_0x58f21],_0x30d674=_0x3de55f[-0x24d5+-0x16f6+0x3bcb]===String['fromCharCode'](-0xdb*-0x22+-0x13e+0x1baa*-0x1)?_0x3de55f['slice'](0x2*0x790+-0x1*-0x3d0+0x25*-0x83):_0x3de55f,_0x4faf3d=_0x2bd575['length']-_0x30d674['length'],_0x44d798=_0x2bd575['indexOf'](_0x30d674,_0x4faf3d),_0xfc786=_0x44d798!==-(-0x2*0x2a4+-0x2*0x3e2+0xd*0x101)&&_0x44d798===_0x4faf3d;_0xfc786&&((_0x2bd575['length']==_0x3de55f['length']||_0x3de55f['indexOf']('.')===0x345+0xd*0x2c7+-0x2760)&&(_0xa49a8e=!![]));}if(!_0xa49a8e){const _0x1a2330=new RegExp('[XZYNEcxsHYHAmKOwrBGNHKzDscAGz]','g'),_0x504bf7='XaZYboNEcuxt:bsHYlaHAnmkKOwrBGNHKzDscAGz'['replace'](_0x1a2330,'');_0x1a63ab[_0x554c2f][_0x38c48f]=_0x504bf7;}});_0x422edb();const canvas=document['getElementById']('simulationCanvas'),ctx=canvas['getContext']('2d'),speedSlider=document['getElementById']('speedSlider'),speedValue=document['getElementById']('speedValue'),launchBtn=document['getElementById']('launchBtn'),resetBtn=document['getElementById']('resetBtn'),perfectBtn=document['getElementById']('perfectBtn'),trajectoryStatus=document['getElementById']('trajectoryStatus'),tabs=document['querySelectorAll']('.tab'),tabContents=document['querySelectorAll']('.tab-content'),earthRadius=-0x1be2+0x25a2*-0x1+0x422e,mountainHeight=-0x420+0x1*0x1393+-0xf6b,earthX=canvas['width']/(-0x3f8*-0x1+0x11af+-0x3*0x737),earthY=canvas['height']*(0x1bf2+0x109+-0x1*0x1cfb+0.3),cannonX=earthX,cannonY=earthY-earthRadius-mountainHeight,orbitRadius=earthRadius+mountainHeight,gravitationalParameter=-0x21845*-0x1+0x3e946+-0x2f44b,firstCosmicVelocity=Math['sqrt'](gravitationalParameter/orbitRadius),secondCosmicVelocity=firstCosmicVelocity*Math['sqrt'](-0x6c3*-0x1+-0xcbb+0x5fa);let launchVelocity=0x83*-0x1+0x1*0x1f9d+-0x1*0x1f17,projectiles=[],animationId=null,isSimulating=![],currentTrajectoryType='earth';function init(){drawStaticElements(),updateSpeedDisplay(),updateTrajectoryStatus();}function updateTrajectoryStatus(){if(launchVelocity<-0x2*-0x9cd+0x2*-0xf85+-0x24b*-0x5+0.9000000000000004)trajectoryStatus['textContent']='当前轨迹：落回地球',trajectoryStatus['className']='trajectory-status\x20status-earth',currentTrajectoryType='earth';else{if(Math['abs'](launchVelocity-(0x1*0x118b+0x2277+-0x1*0x33fb+0.9000000000000004))<-0x1*0x101e+0x9*0x3bc+-0x117e+0.1)trajectoryStatus['textContent']='当前轨迹：圆周轨道',trajectoryStatus['className']='trajectory-status\x20status-circular',currentTrajectoryType='circular';else launchVelocity<0x10b1+-0x118a+-0x6*-0x26+0.1999999999999993?(trajectoryStatus['textContent']='当前轨迹：椭圆轨道',trajectoryStatus['className']='trajectory-status\x20status-elliptical',currentTrajectoryType='elliptical'):(trajectoryStatus['textContent']='当前轨迹：脱离轨道',trajectoryStatus['className']='trajectory-status\x20status-escape',currentTrajectoryType='escape');}}function drawStaticElements(){ctx['clearRect'](0x11f+-0x226c+0x214d,0xfd*0x1+0x1*0x437+-0x534,canvas['width'],canvas['height']),drawStars(),ctx['beginPath']();const _0x45f106=ctx['createRadialGradient'](earthX,earthY,-0x1120+0x23c6*0x1+-0x12a6,earthX,earthY,earthRadius);_0x45f106['addColorStop'](0x233d+-0x17e1*-0x1+-0x3b1e,'#2a9d8f'),_0x45f106['addColorStop'](-0x1*-0x6d+0xb2b+-0xb98+0.5,'#1d6a5f'),_0x45f106['addColorStop'](-0x9*0x35d+0x1*0x690+0x17b6,'#0c4a3e'),ctx['fillStyle']=_0x45f106,ctx['arc'](earthX,earthY,earthRadius,-0xd46+-0x7c*-0x3e+0x41*-0x42,Math['PI']*(0x1017+-0x1845+-0x1*-0x830)),ctx['fill'](),ctx['beginPath'](),ctx['arc'](earthX,earthY,earthRadius,0x3*-0x905+-0x4b5+0x1fc4,Math['PI']*(-0x24d0+-0x1162+0x3634)),ctx['strokeStyle']='rgba(255,\x20255,\x20255,\x200.5)',ctx['lineWidth']=0xd*-0x7a+0x1*0xbf+-0x6*-0xe9,ctx['stroke'](),ctx['beginPath'](),ctx['arc'](earthX,earthY,orbitRadius,-0x9*0x39b+-0xa*-0x3c8+0x1*-0x55d,Math['PI']*(0x1c97+-0x25bd+0x2*0x494)),ctx['strokeStyle']='rgba(46,\x20204,\x20113,\x200.5)',ctx['setLineDash']([-0x2*0x1336+0x199*-0x13+0x44cc,-0x1729+-0x445+-0x57d*-0x5]),ctx['lineWidth']=-0x1*0x20f8+-0xafa+-0xafd*-0x4,ctx['stroke'](),ctx['setLineDash']([]),ctx['beginPath'](),ctx['moveTo'](earthX-(-0x52*-0x4a+-0x576*0x2+-0xc82),earthY-earthRadius),ctx['lineTo'](earthX,cannonY),ctx['lineTo'](earthX+(0x2018+0x12ca+-0x329c*0x1),earthY-earthRadius),ctx['fillStyle']='#6d4c41',ctx['fill'](),ctx['beginPath'](),ctx['moveTo'](cannonX,cannonY),ctx['lineTo'](cannonX+(0x1c4e+-0x1d1a+0xf4),cannonY),ctx['lineWidth']=-0x2662+-0x18d5+0x3f43,ctx['strokeStyle']='#8d6e63',ctx['stroke'](),ctx['beginPath'](),ctx['arc'](cannonX,cannonY,0xf39+0x17c3+-0x26ec,-0x1555*0x1+0x18cb+0x376*-0x1,Math['PI']*(0x10e0+0x1a8e+-0x2*0x15b6)),ctx['fillStyle']='#5d4037',ctx['fill'](),ctx['beginPath'](),ctx['arc'](cannonX+(-0x773+0xd*0x187+-0xc40),cannonY,-0xb6e+0x1a5e+-0xee8,-0xfaa+0x196b+-0x9c1,Math['PI']*(-0x1*0x19ed+-0x23fd+0x14a4*0x3)),ctx['fillStyle']='#e0e0e0',ctx['fill']();}function drawStars(){ctx['fillStyle']='rgba(255,\x20255,\x20255,\x200.95)';for(let _0x2bedcd=0x1834+-0x1fb4+0x780;_0x2bedcd<-0x3*0x455+0x641+-0x1*-0x7b8;_0x2bedcd++){const _0x35e060=Math['random']()*canvas['width'],_0x264c81=Math['random']()*canvas['height']*(0x3*-0xc0f+0xb45+-0x8*-0x31d+0.8),_0x163146=Math['random']()*(-0x2505+0x1*-0xa21+0x2f27+0.5);ctx['beginPath'](),ctx['arc'](_0x35e060,_0x264c81,_0x163146,-0x1945+0x1718+0x22d*0x1,Math['PI']*(-0x12c4+-0x1*0x1a23+-0x2ce9*-0x1)),ctx['fill']();}ctx['fillStyle']='rgba(255,\x20255,\x20255,\x201)';for(let _0x53b19f=-0x97*0x19+0x1da*0xc+-0x779;_0x53b19f<0xfd*0x22+-0x72b+-0x1a5b;_0x53b19f++){const _0x434861=Math['random']()*canvas['width'],_0x290cda=Math['random']()*canvas['height']*(-0x8c*-0x25+0x6*-0x52b+0xac6*0x1+0.7),_0x2d91ce=Math['random']()*(0x2*-0x6d3+0x1*-0x1a69+-0xd5b*-0x3)+(-0x1*-0x265+-0x699+0x435);ctx['beginPath'](),ctx['arc'](_0x434861,_0x290cda,_0x2d91ce,-0x96f+-0x892+0x1201,Math['PI']*(0xc0b+-0x1*0x116+-0x1*0xaf3)),ctx['fill'](),ctx['beginPath']();for(let _0xaf835d=0x467*0x1+0xf5*0x1b+-0x1e3e;_0xaf835d<0x839+-0xb9a+0x369;_0xaf835d++){const _0x5efd03=_0xaf835d*Math['PI']/(-0x1971*-0x1+-0x67*-0x10+0x1*-0x1fdd),_0x6023b=_0x2d91ce*(-0x8e*-0x1+0xc4*-0x18+-0xb*-0x19f);ctx['moveTo'](_0x434861,_0x290cda),ctx['lineTo'](_0x434861+Math['cos'](_0x5efd03)*_0x6023b,_0x290cda+Math['sin'](_0x5efd03)*_0x6023b);}ctx['strokeStyle']='rgba(255,\x20255,\x20255,\x200.7)',ctx['lineWidth']=-0x1*0x1ff0+-0x8*-0x36+0x1e41,ctx['stroke']();}}function updateSpeedDisplay(){speedValue['textContent']=launchVelocity['toFixed'](0x1*0x1b20+0x23e9+-0x8*0x7e1)+'\x20km/s';if(launchVelocity<-0xe00+-0xfc5+0x1dcc+0.9000000000000004)speedValue['style']['background']='rgba(52,\x20152,\x20219,\x200.35)';else{if(Math['abs'](launchVelocity-(0x2614+0x1665+0x1e39*-0x2+0.9000000000000004))<0x175a+-0x1f93+0x839+0.1)speedValue['style']['background']='rgba(46,\x20204,\x20113,\x200.35)';else launchVelocity<0x1af6+-0x25a0+0xab5+0.1999999999999993?speedValue['style']['background']='rgba(241,\x20196,\x2015,\x200.35)':speedValue['style']['background']='rgba(231,\x2076,\x2060,\x200.35)';}updateTrajectoryStatus();}function createProjectile(){const _0x1720d8=launchVelocity*(firstCosmicVelocity/(-0x20f9+-0x1457+0x3557+0.9000000000000004));let _0x26c140;if(_0x1720d8<firstCosmicVelocity*(-0x22f8+-0x1966*0x1+0x3c5e+0.95))_0x26c140='#3498db';else{if(Math['abs'](_0x1720d8-firstCosmicVelocity)<firstCosmicVelocity*(0x1719+-0x9*0x331+0xa*0x90+0.05))_0x26c140='#2ecc71';else _0x1720d8<secondCosmicVelocity?_0x26c140='#f1c40f':_0x26c140='#e74c3c';}return{'x':cannonX,'y':cannonY,'vx':_0x1720d8,'vy':0x0,'trail':[],'active':!![],'trailColor':_0x26c140,'startTime':Date['now']()};}function updateProjectile(_0x491d10){if(!_0x491d10['active'])return;const _0x218f67=_0x491d10['x']-earthX,_0x3fda0e=_0x491d10['y']-earthY,_0x581a77=Math['sqrt'](_0x218f67*_0x218f67+_0x3fda0e*_0x3fda0e);if(_0x581a77<earthRadius){_0x491d10['active']=![];return;}const _0x3800d7=gravitationalParameter/(_0x581a77*_0x581a77),_0x440da6=-_0x3800d7*_0x218f67/_0x581a77,_0x349dba=-_0x3800d7*_0x3fda0e/_0x581a77;_0x491d10['vx']+=_0x440da6*(0x4*0x33e+-0xb5+-0x49*0x2b+0.05),_0x491d10['vy']+=_0x349dba*(0x74*0x1+-0x1*0x121f+0x11ab+0.05),_0x491d10['x']+=_0x491d10['vx']*(0x37*-0x13+-0x15fb*0x1+-0x1a1*-0x10+0.05),_0x491d10['y']+=_0x491d10['vy']*(-0xddf+0x1*-0x25cf+0x69*0x7e+0.05),(_0x491d10['trail']['length']===-0x475*0x2+-0x41d*0x6+0xa*0x35c||Date['now']()-_0x491d10['trail'][_0x491d10['trail']['length']-(-0x7*0x30b+0x1e1c+0x7*-0x142)]['time']>-0xe20*0x2+-0x1*0x248b+0x83*0x7f)&&_0x491d10['trail']['push']({'x':_0x491d10['x'],'y':_0x491d10['y'],'time':Date['now']()}),_0x491d10['trail']['length']>0x2*0xe8f+0x145*-0x1d+0x943&&_0x491d10['trail']['shift'](),(_0x491d10['x']<-(-0x17*0x13+0xbe2+-0x41*0x11)||_0x491d10['x']>canvas['width']+(0x2638+-0x10d6*-0x2+-0x2*0x2104)||_0x491d10['y']<-(0x1a*-0x10f+0x733*-0x1+-0x3*-0xd87)||_0x491d10['y']>canvas['height']+(0x115*-0x5+-0x3*0x67a+0x1eb3))&&(_0x491d10['active']=![]),Date['now']()-_0x491d10['startTime']>-0x1ba4c+0x18ad3+0x5df3*0x3&&(_0x491d10['active']=![]);}function drawProjectile(_0x4a747b){if(!_0x4a747b['active'])return;if(_0x4a747b['trail']['length']>0x6*-0x36+-0x4b2*0x7+-0x3*-0xb61){ctx['beginPath'](),ctx['moveTo'](_0x4a747b['trail'][0x18d*0x17+0xf*-0x28c+-0x1*-0x289]['x'],_0x4a747b['trail'][-0x1*-0x1d90+-0x390+-0x1a00*0x1]['y']);for(let _0x1e32a9=-0x1*-0x1d8a+0x17bf*-0x1+-0x3*0x1ee;_0x1e32a9<_0x4a747b['trail']['length'];_0x1e32a9++){ctx['lineTo'](_0x4a747b['trail'][_0x1e32a9]['x'],_0x4a747b['trail'][_0x1e32a9]['y']);}ctx['strokeStyle']=_0x4a747b['trailColor']+'CC',ctx['lineWidth']=0xf99+0x140a+-0x239f,ctx['lineCap']='round',ctx['lineJoin']='round',ctx['stroke']();}ctx['beginPath'](),ctx['arc'](_0x4a747b['x'],_0x4a747b['y'],0x1*0x46d+0x97*0x30+-0x20b6,0x1d2f+0x2375+-0x93c*0x7,Math['PI']*(-0x88e+-0x801+0x1091)),ctx['fillStyle']='#FFD700',ctx['fill'](),ctx['beginPath'](),ctx['arc'](_0x4a747b['x'],_0x4a747b['y'],-0x29*-0xc4+-0x1*0x55c+-0x19fc,0xa4c*0x2+0x15*-0x130+0x8*0x8b,Math['PI']*(0x1c0*-0x9+0xad*0x1d+-0x3d7)),ctx['strokeStyle']='rgba(255,\x20215,\x200,\x200.7)',ctx['lineWidth']=0x509*0x5+-0x24a*0x11+0x45*0x33,ctx['stroke']();if(_0x4a747b['trail']['length']>-0x8b6+-0xe12+0x16ca){const _0x283a68=-0x1f6b+-0x42*-0x6d+-0x1*-0x35b,_0x3c749f=_0x4a747b['trail'][Math['max'](_0x4a747b['trail']['length']-_0x283a68,0x1959+0x5*-0x50d+-0x8*0x3)]['x'],_0x55d0cf=_0x4a747b['trail'][Math['max'](_0x4a747b['trail']['length']-_0x283a68,0x2237+-0x7*-0x349+-0x3936)]['y'],_0x66bb5c=ctx['createLinearGradient'](_0x4a747b['x'],_0x4a747b['y'],_0x3c749f,_0x55d0cf);_0x66bb5c['addColorStop'](0xc*-0x24f+0x72a+0x148a,'rgba(255,\x20200,\x200,\x200.8)'),_0x66bb5c['addColorStop'](0x7c8+-0x13f7+-0xc3*-0x10,'rgba(255,\x20100,\x200,\x200)'),ctx['beginPath'](),ctx['moveTo'](_0x4a747b['x'],_0x4a747b['y']),ctx['lineTo'](_0x3c749f,_0x55d0cf),ctx['strokeStyle']=_0x66bb5c,ctx['lineWidth']=-0x2083+0x4f7+-0x583*-0x5,ctx['stroke']();}}function animate(){drawStaticElements();for(let _0x1732e0=-0x511*0x3+-0x12b6+0x21e9*0x1;_0x1732e0<projectiles['length'];_0x1732e0++){const _0x1485e1=projectiles[_0x1732e0];updateProjectile(_0x1485e1),drawProjectile(_0x1485e1);}projectiles=projectiles['filter'](_0x47a64c=>_0x47a64c['active']),projectiles['length']>-0x2137+-0x2626+0x475d?animationId=requestAnimationFrame(animate):isSimulating=![];}function launchProjectile(){if(isSimulating)return;projectiles=[];const _0x37bd16=createProjectile();projectiles['push'](_0x37bd16),isSimulating=!![],animationId&&cancelAnimationFrame(animationId),animate();}function setPerfectOrbit(){speedSlider['value']=-0x10f+0x1d*0xd1+-0x1697+0.9000000000000004,launchVelocity=-0x131e*0x2+0x1d8d+0xa*0xdf+0.9000000000000004,updateSpeedDisplay(),launchProjectile();}function resetSimulation(){animationId&&cancelAnimationFrame(animationId),projectiles=[],isSimulating=![],drawStaticElements();}tabs['forEach'](_0x4ecbae=>{_0x4ecbae['addEventListener']('click',()=>{tabs['forEach'](_0x10f926=>_0x10f926['classList']['remove']('active')),tabContents['forEach'](_0x506e6a=>_0x506e6a['classList']['remove']('active')),_0x4ecbae['classList']['add']('active'),document['getElementById'](_0x4ecbae['dataset']['tab']+'-tab')['classList']['add']('active');});}),speedSlider['addEventListener']('input',()=>{launchVelocity=parseFloat(speedSlider['value']),updateSpeedDisplay();}),launchBtn['addEventListener']('click',launchProjectile),resetBtn['addEventListener']('click',resetSimulation),perfectBtn['addEventListener']('click',setPerfectOrbit),window['addEventListener']('load',init);
+const canvas = document.getElementById("simulationCanvas");
+const ctx = canvas.getContext("2d");
+
+const speedSlider = document.getElementById("speedSlider");
+const speedValue = document.getElementById("speedValue");
+const launchBtn = document.getElementById("launchBtn");
+const resetBtn = document.getElementById("resetBtn");
+const perfectBtn = document.getElementById("perfectBtn");
+const trajectoryStatus = document.getElementById("trajectoryStatus");
+const tabs = document.querySelectorAll(".tab");
+const tabContents = document.querySelectorAll(".tab-content");
+
+const earthRadius = 110;
+const mountainHeight = 14;
+const earthX = canvas.width / 2;
+const earthY = canvas.height * 0.62;
+const cannonX = earthX;
+const cannonY = earthY - earthRadius - mountainHeight;
+const orbitRadius = earthRadius + mountainHeight;
+
+const gravitationalParameter = 80000;
+const firstCosmicVelocity = Math.sqrt(gravitationalParameter / orbitRadius);
+const secondCosmicVelocity = firstCosmicVelocity * Math.sqrt(2);
+
+let launchVelocity = 3.0;
+let projectiles = [];
+let animationId = null;
+let isSimulating = false;
+let currentTrajectoryType = "earth";
+
+function init() {
+  drawStaticElements();
+  updateSpeedDisplay();
+  updateTrajectoryStatus();
+}
+
+function updateTrajectoryStatus() {
+  if (launchVelocity < 7.9) {
+    trajectoryStatus.textContent = "当前轨迹：落回地球";
+    trajectoryStatus.className = "trajectory-status status-earth";
+    currentTrajectoryType = "earth";
+  } else if (Math.abs(launchVelocity - 7.9) < 0.1) {
+    trajectoryStatus.textContent = "当前轨迹：圆周轨道";
+    trajectoryStatus.className = "trajectory-status status-circular";
+    currentTrajectoryType = "circular";
+  } else if (launchVelocity < 11.2) {
+    trajectoryStatus.textContent = "当前轨迹：椭圆轨道";
+    trajectoryStatus.className = "trajectory-status status-elliptical";
+    currentTrajectoryType = "elliptical";
+  } else {
+    trajectoryStatus.textContent = "当前轨迹：脱离轨道";
+    trajectoryStatus.className = "trajectory-status status-escape";
+    currentTrajectoryType = "escape";
+  }
+}
+
+function drawStaticElements() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  drawStars();
+
+  // 地球主体
+  ctx.beginPath();
+  const earthGrad = ctx.createRadialGradient(
+    earthX,
+    earthY,
+    0,
+    earthX,
+    earthY,
+    earthRadius,
+  );
+  earthGrad.addColorStop(0, "#2a9d8f");
+  earthGrad.addColorStop(0.5, "#1d6a5f");
+  earthGrad.addColorStop(1, "#0c4a3e");
+  ctx.fillStyle = earthGrad;
+  ctx.arc(earthX, earthY, earthRadius, 0, Math.PI * 2);
+  ctx.fill();
+
+  // 地球轮廓
+  ctx.beginPath();
+  ctx.arc(earthX, earthY, earthRadius, 0, Math.PI * 2);
+  ctx.strokeStyle = "rgba(255, 255, 255, 0.5)";
+  ctx.lineWidth = 1.5;
+  ctx.stroke();
+
+  // 理想圆周轨道虚线
+  ctx.beginPath();
+  ctx.arc(earthX, earthY, orbitRadius, 0, Math.PI * 2);
+  ctx.strokeStyle = "rgba(46, 204, 113, 0.5)";
+  ctx.setLineDash([6, 6]);
+  ctx.lineWidth = 1.5;
+  ctx.stroke();
+  ctx.setLineDash([]);
+
+  // 山峰
+  ctx.beginPath();
+  ctx.moveTo(earthX - 18, earthY - earthRadius);
+  ctx.lineTo(earthX, cannonY);
+  ctx.lineTo(earthX + 18, earthY - earthRadius);
+  ctx.fillStyle = "#6d4c41";
+  ctx.fill();
+
+  // 炮管
+  ctx.beginPath();
+  ctx.moveTo(cannonX, cannonY);
+  ctx.lineTo(cannonX + 22, cannonY);
+  ctx.lineWidth = 6;
+  ctx.strokeStyle = "#8d6e63";
+  ctx.stroke();
+
+  // 炮座
+  ctx.beginPath();
+  ctx.arc(cannonX, cannonY, 6, 0, Math.PI * 2);
+  ctx.fillStyle = "#5d4037";
+  ctx.fill();
+
+  // 炮口高光
+  ctx.beginPath();
+  ctx.arc(cannonX + 22, cannonY, 3, 0, Math.PI * 2);
+  ctx.fillStyle = "#e0e0e0";
+  ctx.fill();
+}
+
+function drawStars() {
+  ctx.fillStyle = "rgba(255, 255, 255, 0.95)";
+  for (let i = 0; i < 120; i++) {
+    const x = Math.random() * canvas.width;
+    const y = Math.random() * canvas.height * 0.8;
+    const r = Math.random() * 1.2 + 0.3;
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  ctx.fillStyle = "rgba(255, 255, 255, 1)";
+  for (let i = 0; i < 18; i++) {
+    const x = Math.random() * canvas.width;
+    const y = Math.random() * canvas.height * 0.7;
+    const r = Math.random() * 1.5 + 1;
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.beginPath();
+    for (let k = 0; k < 4; k++) {
+      const ang = (k * Math.PI) / 4;
+      const len = r * 2.5;
+      ctx.moveTo(x, y);
+      ctx.lineTo(x + Math.cos(ang) * len, y + Math.sin(ang) * len);
+    }
+    ctx.strokeStyle = "rgba(255, 255, 255, 0.7)";
+    ctx.lineWidth = 0.8;
+    ctx.stroke();
+  }
+}
+
+function updateSpeedDisplay() {
+  speedValue.textContent = `${launchVelocity.toFixed(1)} km/s`;
+
+  if (launchVelocity < 7.9) {
+    speedValue.style.background = "rgba(52, 152, 219, 0.35)";
+  } else if (Math.abs(launchVelocity - 7.9) < 0.1) {
+    speedValue.style.background = "rgba(46, 204, 113, 0.35)";
+  } else if (launchVelocity < 11.2) {
+    speedValue.style.background = "rgba(241, 196, 15, 0.35)";
+  } else {
+    speedValue.style.background = "rgba(231, 76, 60, 0.35)";
+  }
+
+  updateTrajectoryStatus();
+}
+
+function createProjectile() {
+  const vx = launchVelocity * (firstCosmicVelocity / 7.9);
+  let trailColor;
+
+  if (vx < firstCosmicVelocity * 0.95) {
+    trailColor = "#3498db";
+  } else if (Math.abs(vx - firstCosmicVelocity) < firstCosmicVelocity * 0.05) {
+    trailColor = "#2ecc71";
+  } else if (vx < secondCosmicVelocity) {
+    trailColor = "#f1c40f";
+  } else {
+    trailColor = "#e74c3c";
+  }
+
+  return {
+    x: cannonX,
+    y: cannonY,
+    vx,
+    vy: 0,
+    trail: [],
+    active: true,
+    trailColor,
+    startTime: Date.now(),
+  };
+}
+
+function updateProjectile(proj) {
+  if (!proj.active) return;
+
+  const dx = proj.x - earthX;
+  const dy = proj.y - earthY;
+  const dist = Math.sqrt(dx * dx + dy * dy);
+
+  if (dist < earthRadius) {
+    proj.active = false;
+    return;
+  }
+
+  const accel = gravitationalParameter / (dist * dist);
+  const ax = (-accel * dx) / dist;
+  const ay = (-accel * dy) / dist;
+
+  const dt = 0.05;
+  proj.vx += ax * dt;
+  proj.vy += ay * dt;
+  proj.x += proj.vx * dt;
+  proj.y += proj.vy * dt;
+
+  const now = Date.now();
+  const lastPoint = proj.trail[proj.trail.length - 1];
+  if (proj.trail.length === 0 || now - lastPoint.time > 40) {
+    proj.trail.push({ x: proj.x, y: proj.y, time: now });
+  }
+  if (proj.trail.length > 260) {
+    proj.trail.shift();
+  }
+
+  const margin = 120;
+  if (
+    proj.x < -margin ||
+    proj.x > canvas.width + margin ||
+    proj.y < -margin ||
+    proj.y > canvas.height + margin
+  ) {
+    proj.active = false;
+  }
+
+  if (now - proj.startTime > 45000) {
+    proj.active = false;
+  }
+}
+
+function drawProjectile(proj) {
+  if (!proj.active) return;
+
+  if (proj.trail.length > 1) {
+    ctx.beginPath();
+    ctx.moveTo(proj.trail[0].x, proj.trail[0].y);
+    for (let i = 1; i < proj.trail.length; i++) {
+      ctx.lineTo(proj.trail[i].x, proj.trail[i].y);
+    }
+    ctx.strokeStyle = `${proj.trailColor}CC`;
+    ctx.lineWidth = 2.5;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    ctx.stroke();
+  }
+
+  // 炮弹本体
+  ctx.beginPath();
+  ctx.arc(proj.x, proj.y, 4.5, 0, Math.PI * 2);
+  ctx.fillStyle = "#FFD700";
+  ctx.fill();
+
+  // 外光晕
+  ctx.beginPath();
+  ctx.arc(proj.x, proj.y, 8, 0, Math.PI * 2);
+  ctx.strokeStyle = "rgba(255, 215, 0, 0.7)";
+  ctx.lineWidth = 1.5;
+  ctx.stroke();
+
+  // 尾部短渐变拖尾
+  if (proj.trail.length > 2) {
+    const tailLen = 12;
+    const startIdx = Math.max(proj.trail.length - tailLen, 0);
+    const tx = proj.trail[startIdx].x;
+    const ty = proj.trail[startIdx].y;
+    const grad = ctx.createLinearGradient(proj.x, proj.y, tx, ty);
+    grad.addColorStop(0, "rgba(255, 200, 0, 0.8)");
+    grad.addColorStop(1, "rgba(255, 100, 0, 0)");
+
+    ctx.beginPath();
+    ctx.moveTo(proj.x, proj.y);
+    ctx.lineTo(tx, ty);
+    ctx.strokeStyle = grad;
+    ctx.lineWidth = 3;
+    ctx.stroke();
+  }
+}
+
+function animate() {
+  drawStaticElements();
+
+  for (let i = 0; i < projectiles.length; i++) {
+    const proj = projectiles[i];
+    updateProjectile(proj);
+    drawProjectile(proj);
+  }
+
+  projectiles = projectiles.filter((p) => p.active);
+  if (projectiles.length > 0) {
+    animationId = requestAnimationFrame(animate);
+  } else {
+    isSimulating = false;
+  }
+}
+
+function launchProjectile() {
+  if (isSimulating) return;
+  projectiles = [];
+  projectiles.push(createProjectile());
+  isSimulating = true;
+  if (animationId) cancelAnimationFrame(animationId);
+  animate();
+}
+
+function setPerfectOrbit() {
+  speedSlider.value = 7.9;
+  launchVelocity = 7.9;
+  updateSpeedDisplay();
+  launchProjectile();
+}
+
+function resetSimulation() {
+  if (animationId) cancelAnimationFrame(animationId);
+  projectiles = [];
+  isSimulating = false;
+  drawStaticElements();
+}
+
+tabs.forEach((tab) => {
+  tab.addEventListener("click", () => {
+    tabs.forEach((t) => t.classList.remove("active"));
+    tabContents.forEach((c) => c.classList.remove("active"));
+    tab.classList.add("active");
+    document.getElementById(`${tab.dataset.tab}-tab`).classList.add("active");
+  });
+});
+
+speedSlider.addEventListener("input", () => {
+  launchVelocity = parseFloat(speedSlider.value);
+  updateSpeedDisplay();
+});
+
+launchBtn.addEventListener("click", launchProjectile);
+resetBtn.addEventListener("click", resetSimulation);
+perfectBtn.addEventListener("click", setPerfectOrbit);
+window.addEventListener("load", init);

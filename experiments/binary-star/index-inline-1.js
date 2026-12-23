@@ -1,270 +1,89 @@
-const canvas = document["getElementById"]("canvas"),
-  ctx = canvas["getContext"]("2d"),
-  ratioSlider = document["getElementById"]("massRatio"),
-  ratioVal = document["getElementById"]("ratioVal"),
-  W = canvas["width"],
-  H = canvas["height"],
-  orbitRadius = -0x1fe1 + 0xc73 * -0x3 + 0x4602;
-let angle = -0x11fb + -0x19b5 + 0x30 * 0xe9;
-function draw(_0x4bcf2e) {
-  ctx["clearRect"](
-    0x1f87 + -0x10cb + -0xebc * 0x1,
-    -0x327 * 0x1 + 0x156c + -0x1245,
-    W,
-    H,
-  );
-  const _0x2d08b6 = _0x4bcf2e,
-    _0x3d9a3e = 0x883 * 0x3 + 0x3f * 0x72 + -0x3596,
-    _0x5250d7 = _0x2d08b6 + _0x3d9a3e,
-    _0x3cbb08 = (orbitRadius * _0x3d9a3e) / _0x5250d7,
-    _0x2e802e = (orbitRadius * _0x2d08b6) / _0x5250d7,
-    _0x219bcf = W / (0xe2 * 0x1a + -0x72b * 0x2 + -0x89c * 0x1),
-    _0x2c653c = H / (0x2 * 0x3f5 + -0x2491 + 0x1ca9),
-    _0xd948ed = _0x219bcf + _0x3cbb08 * Math["cos"](angle),
-    _0x4ba7dd = _0x2c653c + _0x3cbb08 * Math["sin"](angle),
-    _0x1f09c3 = _0x219bcf - _0x2e802e * Math["cos"](angle),
-    _0x4ccf03 = _0x2c653c - _0x2e802e * Math["sin"](angle);
-  ((ctx["strokeStyle"] = "rgba(255,255,255,0.2)"),
-    (ctx["lineWidth"] = -0x24cd + 0x1f * 0x3 + 0x13 * 0x1eb),
-    ctx["beginPath"](),
-    ctx["arc"](
-      _0x219bcf,
-      _0x2c653c,
-      _0x3cbb08,
-      0x51 * 0x3e + -0x1832 + 0x494,
-      Math["PI"] * (-0x126a + -0x1 * 0x167f + 0x28eb),
-    ),
-    ctx["stroke"](),
-    ctx["beginPath"](),
-    ctx["arc"](
-      _0x219bcf,
-      _0x2c653c,
-      _0x2e802e,
-      0x2b1 + 0x2d * 0x1a + -0x743,
-      Math["PI"] * (-0x38 * -0xa4 + 0x5a * 0x4e + -0x3f4a),
-    ),
-    ctx["stroke"](),
-    (ctx["strokeStyle"] = "rgba(255,255,255,0.3)"),
-    (ctx["lineWidth"] = 0x54a + -0x7 * 0x2ab + 0xd64 + 0.5),
-    ctx["beginPath"](),
-    ctx["moveTo"](_0xd948ed, _0x4ba7dd),
-    ctx["lineTo"](_0x1f09c3, _0x4ccf03),
-    ctx["stroke"](),
-    ctx["beginPath"](),
-    (ctx["fillStyle"] = "orange"),
-    (ctx["shadowColor"] = "orange"),
-    (ctx["shadowBlur"] = 0x7 * -0x14 + -0x7 * 0x27d + 0x1206),
-    ctx["arc"](
-      _0xd948ed,
-      _0x4ba7dd,
-      0x22b6 * -0x1 + 0x1efc + 0x2 * 0x1e2,
-      -0x6 * -0x27a + -0xf * 0xc5 + -0x1 * 0x351,
-      Math["PI"] * (-0x5ac + 0x1f7 * 0x13 + -0x25 * 0xdb),
-    ),
-    ctx["fill"](),
-    ctx["beginPath"](),
-    (ctx["fillStyle"] = "deepskyblue"),
-    (ctx["shadowColor"] = "deepskyblue"),
-    (ctx["shadowBlur"] = 0x2c * 0x3c + -0x1d96 * 0x1 + 0x1355),
-    ctx["arc"](
-      _0x1f09c3,
-      _0x4ccf03,
-      0x25d5 + -0x2f * 0xc7 + -0x146,
-      -0xa * -0x14 + -0x17 * 0x161 + -0x1 * -0x1eef,
-      Math["PI"] * (0x20e9 * 0x1 + 0x2195 + 0xa * -0x6a6),
-    ),
-    ctx["fill"](),
-    (ctx["shadowBlur"] = 0x18cc + -0x5 * 0x78b + 0xceb * 0x1),
-    ctx["beginPath"](),
-    (ctx["fillStyle"] = "#fff"),
-    ctx["arc"](
-      _0x219bcf,
-      _0x2c653c,
-      0x262e + 0x1f96 + 0x9f7 * -0x7,
-      -0xd06 + -0x6 * 0x5b9 + -0x1 * -0x2f5c,
-      Math["PI"] * (-0x40 * -0x7b + 0x19d1 * 0x1 + 0x388f * -0x1),
-    ),
-    ctx["fill"]());
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+
+const ratioSlider = document.getElementById("massRatio");
+const ratioVal = document.getElementById("ratioVal");
+
+const W = canvas.width;
+const H = canvas.height;
+const orbitRadius = 180; // 两星间距（像素）
+const centerX = W / 2;
+const centerY = H / 2;
+
+let angle = 0;
+
+function draw(massRatio) {
+  ctx.clearRect(0, 0, W, H);
+
+  // 质心分拆：m1 / m2 = massRatio，令 m2 = 1，则 m1 = massRatio
+  const m1 = massRatio;
+  const m2 = 1;
+  const totalMass = m1 + m2;
+
+  // 到质心的距离与质量成反比：r1 / r2 = m2 / m1
+  const r1 = (orbitRadius * m2) / totalMass;
+  const r2 = (orbitRadius * m1) / totalMass;
+
+  // 两颗星的当前坐标
+  const x1 = centerX + r1 * Math.cos(angle);
+  const y1 = centerY + r1 * Math.sin(angle);
+  const x2 = centerX - r2 * Math.cos(angle);
+  const y2 = centerY - r2 * Math.sin(angle);
+
+  // 轨道圆环
+  ctx.strokeStyle = "rgba(255,255,255,0.2)";
+  ctx.lineWidth = 1.5;
+  ctx.beginPath();
+  ctx.arc(centerX, centerY, r1, 0, Math.PI * 2);
+  ctx.stroke();
+
+  ctx.beginPath();
+  ctx.arc(centerX, centerY, r2, 0, Math.PI * 2);
+  ctx.stroke();
+
+  // 两星连线
+  ctx.strokeStyle = "rgba(255,255,255,0.3)";
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.moveTo(x1, y1);
+  ctx.lineTo(x2, y2);
+  ctx.stroke();
+
+  // 星体 M1（橙色）
+  ctx.beginPath();
+  ctx.fillStyle = "orange";
+  ctx.shadowColor = "orange";
+  ctx.shadowBlur = 18;
+  ctx.arc(x1, y1, 14, 0, Math.PI * 2);
+  ctx.fill();
+
+  // 星体 M2（天蓝色）
+  ctx.beginPath();
+  ctx.fillStyle = "deepskyblue";
+  ctx.shadowColor = "deepskyblue";
+  ctx.shadowBlur = 18;
+  ctx.arc(x2, y2, 12, 0, Math.PI * 2);
+  ctx.fill();
+
+  // 共同质心标记
+  ctx.shadowBlur = 0;
+  ctx.beginPath();
+  ctx.fillStyle = "#fff";
+  ctx.arc(centerX, centerY, 4, 0, Math.PI * 2);
+  ctx.fill();
 }
+
 function animate() {
-  const _0x4951e3 = (function () {
-      let _0x712816 = !![];
-      return function (_0x5a9b32, _0x1ec9d3) {
-        const _0x23055d = _0x712816
-          ? function () {
-              if (_0x1ec9d3) {
-                const _0x142331 = _0x1ec9d3["apply"](_0x5a9b32, arguments);
-                return ((_0x1ec9d3 = null), _0x142331);
-              }
-            }
-          : function () {};
-        return ((_0x712816 = ![]), _0x23055d);
-      };
-    })(),
-    _0x429325 = _0x4951e3(this, function () {
-      let _0x5a1058;
-      try {
-        const _0x54a1da = Function(
-          "return\x20(function()\x20" +
-            "{}.constructor(\x22return\x20this\x22)(\x20)" +
-            ");",
-        );
-        _0x5a1058 = _0x54a1da();
-      } catch (_0x16e544) {
-        _0x5a1058 = window;
-      }
-      const _0x1b0877 = new RegExp(
-          "[mTlJULHFTDBSLFINuBGUTBSuTvxaxVHSNqF]",
-          "g",
-        ),
-        _0x2d6766 = ".temnsTolJULHrFTpDBSLhysFINu.cnBGUTBSuTvxaxVHSNqF"
-          ["replace"](_0x1b0877, "")
-          ["split"](";");
-      let _0x53b822, _0x17eba6, _0x5f9712, _0x1bf11c;
-      const _0x5230ba = function (_0x26c08a, _0x1df28e, _0x49fbf8) {
-          if (_0x26c08a["length"] != _0x1df28e) return ![];
-          for (
-            let _0x3d518e = -0x1535 + -0x272 + 0xad * 0x23;
-            _0x3d518e < _0x1df28e;
-            _0x3d518e++
-          ) {
-            for (
-              let _0xbc43bd = 0x215a * -0x1 + 0x1de3 + 0x377;
-              _0xbc43bd < _0x49fbf8["length"];
-              _0xbc43bd += -0x50b * -0x2 + 0x1 * -0xf6b + 0x1 * 0x557
-            ) {
-              if (
-                _0x3d518e == _0x49fbf8[_0xbc43bd] &&
-                _0x26c08a["charCodeAt"](_0x3d518e) !=
-                  _0x49fbf8[_0xbc43bd + (0x735 + -0x1023 + 0x8ef)]
-              )
-                return ![];
-            }
-          }
-          return !![];
-        },
-        _0x51c306 = function (_0x4873b1, _0x191381, _0x25823e) {
-          return _0x5230ba(_0x191381, _0x25823e, _0x4873b1);
-        },
-        _0x24dbb4 = function (_0x5b12d0, _0x221dea, _0x247a47) {
-          return _0x51c306(_0x221dea, _0x5b12d0, _0x247a47);
-        },
-        _0x1f29cb = function (_0x26c3a2, _0x49c6a3, _0x140906) {
-          return _0x24dbb4(_0x49c6a3, _0x140906, _0x26c3a2);
-        };
-      for (let _0x1dff43 in _0x5a1058) {
-        if (
-          _0x5230ba(_0x1dff43, -0x23b3 + 0xe5b + 0x1560, [
-            -0x8ce + -0x3c8 + 0xc9d,
-            0x406 + -0x19e7 + 0x1655,
-            0x1a8d + 0x88f * 0x3 + -0x3435,
-            -0xb * -0x73 + 0x20e7 * -0x1 + 0x1c5b,
-            -0x8a * 0x29 + 0x1eb4 + -0x897,
-            0x1 * 0x3f3 + 0x11f9 * -0x1 + -0x1 * -0xe7b,
-            0x23 * 0xe5 + 0x35f * 0x1 + -0x22ae,
-            0xd * -0x11 + 0x1 * 0x1668 + -0x1527,
-          ])
-        ) {
-          _0x53b822 = _0x1dff43;
-          break;
-        }
-      }
-      for (let _0x383284 in _0x5a1058[_0x53b822]) {
-        if (
-          _0x1f29cb(0x5 * -0x4eb + 0x1918 + 0x29 * -0x3, _0x383284, [
-            -0xca1 * 0x1 + 0x19c2 * 0x1 + 0x1 * -0xd1c,
-            0x1907 * -0x1 + 0x17a6 + -0x1 * -0x1cf,
-            -0xe3 * -0x14 + 0x3 * -0x83 + -0x1033,
-            -0xaa9 + -0x9 * -0x8b + 0x3 * 0x20e,
-          ])
-        ) {
-          _0x17eba6 = _0x383284;
-          break;
-        }
-      }
-      for (let _0x339c88 in _0x5a1058[_0x53b822]) {
-        if (
-          _0x24dbb4(
-            _0x339c88,
-            [
-              0x1a0f * 0x1 + 0x2 * 0x160 + 0x18 * -0x133,
-              0xabf + -0x247d + 0x10c * 0x19,
-              -0x221 * 0x5 + -0x140f + 0x624 * 0x5,
-              0x3c4 + 0x1f99 * -0x1 + 0x1c41,
-            ],
-            -0xe73 + 0x5ba * 0x1 + 0x1 * 0x8c1,
-          )
-        ) {
-          _0x5f9712 = _0x339c88;
-          break;
-        }
-      }
-      if (!("~" > _0x17eba6))
-        for (let _0x421b69 in _0x5a1058[_0x53b822][_0x5f9712]) {
-          if (
-            _0x51c306(
-              [
-                -0x164e + -0x304 + 0x1959,
-                0x14af + 0x8f1 + -0x1d3b * 0x1,
-                -0x1eb9 + -0x5 * 0x70c + 0x41f5,
-                0x7 * -0x4f5 + -0xf73 + 0x2 * 0x1947,
-              ],
-              _0x421b69,
-              0x3bc + -0x26c8 + 0x2314,
-            )
-          ) {
-            _0x1bf11c = _0x421b69;
-            break;
-          }
-        }
-      if (!_0x53b822 || !_0x5a1058[_0x53b822]) return;
-      const _0x4dfab4 = _0x5a1058[_0x53b822][_0x17eba6],
-        _0x1b3395 =
-          !!_0x5a1058[_0x53b822][_0x5f9712] &&
-          _0x5a1058[_0x53b822][_0x5f9712][_0x1bf11c],
-        _0x325535 = _0x4dfab4 || _0x1b3395;
-      if (!_0x325535) return;
-      let _0x3e5b67 = ![];
-      for (
-        let _0x514edd = -0x1a3f + 0x29f * 0xd + 0x3ea * -0x2;
-        _0x514edd < _0x2d6766["length"];
-        _0x514edd++
-      ) {
-        const _0x3ce9a6 = _0x2d6766[_0x514edd],
-          _0x35e2fe =
-            _0x3ce9a6[0x1 * 0x264e + -0xbd7 + -0x19 * 0x10f] ===
-            String["fromCharCode"](-0x8d0 + -0xb16 + -0x1414 * -0x1)
-              ? _0x3ce9a6["slice"](0xa * 0x34 + -0x24 * -0xd9 + -0x208b)
-              : _0x3ce9a6,
-          _0x314aa8 = _0x325535["length"] - _0x35e2fe["length"],
-          _0x55f523 = _0x325535["indexOf"](_0x35e2fe, _0x314aa8),
-          _0x45081f =
-            _0x55f523 !== -(-0x939 + 0xdcd + 0x493 * -0x1) &&
-            _0x55f523 === _0x314aa8;
-        _0x45081f &&
-          (_0x325535["length"] == _0x3ce9a6["length"] ||
-            _0x3ce9a6["indexOf"](".") === 0xe27 * -0x2 + -0x239 + 0x1e87) &&
-          (_0x3e5b67 = !![]);
-      }
-      if (!_0x3e5b67) {
-        const _0x539cb9 = new RegExp("[jfIpwRfvKejUIIceCAphIdxQTwASvg]", "g"),
-          _0x47af26 = "jabfoIutp:blankwRfvKejUIIceCAphIdxQTwASvg"["replace"](
-            _0x539cb9,
-            "",
-          );
-        _0x5a1058[_0x53b822][_0x5f9712] = _0x47af26;
-      }
-    });
-  _0x429325();
-  const _0x273776 = parseFloat(ratioSlider["value"]);
-  ((ratioVal["textContent"] = _0x273776["toFixed"](
-    -0x1 * -0x16ef + 0x2 * 0xd79 + -0x31e0,
-  )),
-    draw(_0x273776),
-    (angle += 0x215c + -0xe73 + -0x67 * 0x2f + 0.01),
-    requestAnimationFrame(animate));
+  const ratio = parseFloat(ratioSlider.value);
+  ratioVal.textContent = ratio.toFixed(1);
+
+  draw(ratio);
+  angle += 0.01;
+  requestAnimationFrame(animate);
 }
-((ratioSlider["oninput"] = () => {
-  ratioVal["textContent"] = ratioSlider["value"];
-}),
-  animate());
+
+ratioSlider.oninput = () => {
+  ratioVal.textContent = ratioSlider.value;
+};
+
+animate();

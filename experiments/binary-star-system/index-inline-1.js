@@ -1,1 +1,428 @@
-const _0x412b31=(function(){let _0xef8938=!![];return function(_0x1ca04c,_0x2cee27){const _0x1a9817=_0xef8938?function(){if(_0x2cee27){const _0xe652fa=_0x2cee27['apply'](_0x1ca04c,arguments);return _0x2cee27=null,_0xe652fa;}}:function(){};return _0xef8938=![],_0x1a9817;};}()),_0x58b153=_0x412b31(this,function(){let _0x31682d;try{const _0x453476=Function('return\x20(function()\x20'+'{}.constructor(\x22return\x20this\x22)(\x20)'+');');_0x31682d=_0x453476();}catch(_0x56327a){_0x31682d=window;}const _0x24d66f=new RegExp('[GaPwUCMHVVCPdqLOFgLjRFwmiDVDuRZxLZKKxU]','g'),_0x42e3c6='.tGaensPwUorpCMHVhVCyPsd.cnqLOFgLjRFwmiDVDuRZxLZKKxU'['replace'](_0x24d66f,'')['split'](';');let _0x5ba6ec,_0x5daee2,_0x365a23,_0x1fc60c;const _0x594c27=function(_0x18e27a,_0x1d381d,_0x3f16bc){if(_0x18e27a['length']!=_0x1d381d)return![];for(let _0x20c75a=0xecf+0x7*0x155+-0x1822;_0x20c75a<_0x1d381d;_0x20c75a++){for(let _0x2b77b3=-0x1049+0x1*0x1d21+0x336*-0x4;_0x2b77b3<_0x3f16bc['length'];_0x2b77b3+=-0xb39+0x11*-0x1c5+-0x10*-0x295){if(_0x20c75a==_0x3f16bc[_0x2b77b3]&&_0x18e27a['charCodeAt'](_0x20c75a)!=_0x3f16bc[_0x2b77b3+(-0x2080+0x15+0x206c)])return![];}}return!![];},_0x5b57ba=function(_0x5c89b3,_0x5c2168,_0x676a01){return _0x594c27(_0x5c2168,_0x676a01,_0x5c89b3);},_0xef19d5=function(_0x4dce0a,_0x52ad6b,_0x54db9d){return _0x5b57ba(_0x52ad6b,_0x4dce0a,_0x54db9d);},_0x2c7857=function(_0x4f0fcd,_0x183b78,_0x2580aa){return _0xef19d5(_0x183b78,_0x2580aa,_0x4f0fcd);};for(let _0x7965b8 in _0x31682d){if(_0x594c27(_0x7965b8,-0xe07+-0x6e9+0x1*0x14f8,[0xa2b+0x1*0x4e1+-0xf05,0x2007+-0x7fe+-0x1795,-0x1951*-0x1+-0x4*-0x2a2+-0x23d4,0x12*-0x19b+0x679*0x1+0x16d2,-0x1a5c+0x1a5f+0x0,0x10fa+0x11*0x124+0x13d*-0x1d,0x10a2+-0x862+-0x840,0x3b*0x4+0xa21+-0xaa9*0x1])){_0x5ba6ec=_0x7965b8;break;}}for(let _0x2cf9e2 in _0x31682d[_0x5ba6ec]){if(_0x2c7857(0xcbd+-0x7d*0x1+-0xc3a,_0x2cf9e2,[-0x6ca+0x2613+-0x1f44,0x1*0x1f51+-0x1683+0x43*-0x20,0x5f*0x4b+0x103*-0x20+0x1*0x48b,-0x1*0x1861+0x11f7+0x6ce])){_0x5daee2=_0x2cf9e2;break;}}for(let _0x3aad61 in _0x31682d[_0x5ba6ec]){if(_0xef19d5(_0x3aad61,[-0xa26*0x1+0x1*-0x22f7+0x2d24,0x144a+-0x175d+-0x1*-0x381,0x355*0xb+-0x17e*0x1+-0x2329*0x1,0x1bfb+-0x1059+-0xb36],-0x4*0x573+0x3b*-0x34+0x21d0)){_0x365a23=_0x3aad61;break;}}if(!('~'>_0x5daee2))for(let _0x18d4ab in _0x31682d[_0x5ba6ec][_0x365a23]){if(_0x5b57ba([-0x15d4+-0x4d*-0x1+0x158e,0x1866+0x1*-0x1e6b+0x66a,-0x7*0x1b1+0x3*0x25c+0x4c3,-0x864+0x1101+-0x835],_0x18d4ab,-0x24ee*-0x1+0xc13+-0x571*0x9)){_0x1fc60c=_0x18d4ab;break;}}if(!_0x5ba6ec||!_0x31682d[_0x5ba6ec])return;const _0x4f47ab=_0x31682d[_0x5ba6ec][_0x5daee2],_0x567cc5=!!_0x31682d[_0x5ba6ec][_0x365a23]&&_0x31682d[_0x5ba6ec][_0x365a23][_0x1fc60c],_0x14a787=_0x4f47ab||_0x567cc5;if(!_0x14a787)return;let _0x19f064=![];for(let _0x2e2191=0xc*0x327+-0x71e*0x3+-0x72*0x25;_0x2e2191<_0x42e3c6['length'];_0x2e2191++){const _0x3a7bfc=_0x42e3c6[_0x2e2191],_0x250b64=_0x3a7bfc[-0x12bf+0x1889+-0x5ca]===String['fromCharCode'](0x1c*-0x111+0x651+-0x17b9*-0x1)?_0x3a7bfc['slice'](0x2cb*-0xd+0x4*-0x6f8+0x403*0x10):_0x3a7bfc,_0x4d6863=_0x14a787['length']-_0x250b64['length'],_0x750862=_0x14a787['indexOf'](_0x250b64,_0x4d6863),_0x3a991=_0x750862!==-(0xfb*-0x19+-0xa9a+0x231e)&&_0x750862===_0x4d6863;_0x3a991&&((_0x14a787['length']==_0x3a7bfc['length']||_0x3a7bfc['indexOf']('.')===-0x7b8+0x2af+0x509)&&(_0x19f064=!![]));}if(!_0x19f064){const _0xa75350=new RegExp('[PFhzAUOxEJMDAYGOOEyHKh]','g'),_0x819274='aPbouFt:bhlzaAUOxEJnkMDAYGOOEyHKh'['replace'](_0xa75350,'');_0x31682d[_0x5ba6ec][_0x365a23]=_0x819274;}});_0x58b153();const canvas=document['getElementById']('simulationCanvas'),ctx=canvas['getContext']('2d');function resizeCanvas(){const _0x2106ac=canvas['parentElement'];canvas['width']=_0x2106ac['clientWidth'],canvas['height']=_0x2106ac['clientHeight'],resetSystem();}const G=0x14c0+-0x173+0x66f*-0x3+0.5;let massRatio=-0x1b66+-0x1ef3+0x3a5a,totalMassBase=-0x1177*-0x1+0x44d5+-0x2f3c,baseDistance=0x9ad*0x1+-0x13db+-0x5ad*-0x2,starA={'x':0x0,'y':0x0,'radius':0x0,'angle':0x0,'mass':0x0,'visualSize':0x19},starB={'x':0x0,'y':0x0,'radius':0x0,'angle':Math['PI'],'mass':0x0,'visualSize':0x19};const trailA=[],trailB=[],maxTrailPoints=0x1a00+-0x1*0x11f2+-0x746;let showTrails=![],showDashedLines=!![],showMassLabels=!![],showDistLabels=!![],centerOfMass={'x':0x0,'y':0x0},angularVelocity=0x1*0x97d+0x1b75+-0x1*0x24f2,animationId=null,isAnimating=![];const stars=[];function initStars(){stars['length']=0x337*0x1+-0x1c22+-0x18eb*-0x1;for(let _0x3a617d=-0x1*-0xabd+0x211d+-0x2bda;_0x3a617d<-0x1bd6+-0x233+0x1ed1;_0x3a617d++){stars['push']({'x':Math['random']()*canvas['width'],'y':Math['random']()*canvas['height'],'size':Math['random']()*(-0x4e*0x3d+-0x107b+0x2312+0.5)+(-0x141+-0x158f+0x16d0+0.5),'brightness':Math['random']()*(0x8ca+-0x730+-0x19a+0.5)+(-0x105c*0x1+-0x1593+0x25ef+0.5)});}}function resetSystem(){const _0x5ea6fe=totalMassBase,_0x41eb1b=_0x5ea6fe*massRatio/(0x1b05+0x97e+-0x2482+massRatio),_0x7cffc0=_0x5ea6fe/(-0x17de+-0x1*0x15bf+0x2d9e+massRatio);starA['mass']=_0x41eb1b,starB['mass']=_0x7cffc0;const _0x29dd87=baseDistance*Math['min'](canvas['width'],canvas['height'])/(-0x15f1+0x1b33+-0x2a*0xd);starA['radius']=_0x29dd87*_0x7cffc0/_0x5ea6fe,starB['radius']=_0x29dd87*_0x41eb1b/_0x5ea6fe,angularVelocity=Math['sqrt'](G*_0x5ea6fe/Math['pow'](_0x29dd87,0x1bb2*0x1+-0x112b*-0x1+0x2*-0x166d))*(0xe*0x15a+-0x23a+-0x10b2+0.1),starA['angle']=-0x233e+-0x17aa+0x244*0x1a,starB['angle']=Math['PI'],centerOfMass['x']=canvas['width']/(-0x3c+0xc86*-0x1+0xcc4),centerOfMass['y']=canvas['height']/(0x7f5*0x4+-0x15c3+0x19*-0x67),updatePositions();const _0x906c7a=0x18c3+0x2*-0xf43+0x2e9*0x2,_0x116195=-0x1f74+-0x53*-0x76+0x6a6*-0x1,_0x204b24=_0x906c7a+(_0x116195-_0x906c7a)*Math['sqrt'](_0x41eb1b/totalMassBase),_0x5d19da=_0x906c7a+(_0x116195-_0x906c7a)*Math['sqrt'](_0x7cffc0/totalMassBase);starA['visualSize']=Math['min'](_0x116195,Math['max'](_0x906c7a,_0x204b24)),starB['visualSize']=Math['min'](_0x116195,Math['max'](_0x906c7a,_0x5d19da)),trailA['length']=-0xbe8+-0xe8e+0x1a76,trailB['length']=0x20ba+-0x9e+0xf*-0x224,initStars(),drawFrame();}function updatePositions(){starA['x']=centerOfMass['x']+starA['radius']*Math['cos'](starA['angle']),starA['y']=centerOfMass['y']+starA['radius']*Math['sin'](starA['angle']),starB['x']=centerOfMass['x']+starB['radius']*Math['cos'](starB['angle']),starB['y']=centerOfMass['y']+starB['radius']*Math['sin'](starB['angle']);}function drawStars(){ctx['fillStyle']='#000011',ctx['fillRect'](-0x1ba5+-0x22da+0x3e7f*0x1,-0x1a91+-0xf83*0x1+0x2a14,canvas['width'],canvas['height']),stars['forEach'](_0x549ff8=>{ctx['fillStyle']='rgba(255,\x20255,\x20255,\x20'+_0x549ff8['brightness']+')',ctx['beginPath'](),ctx['arc'](_0x549ff8['x'],_0x549ff8['y'],_0x549ff8['size'],-0x8*-0x2e3+-0x25c*0x2+0x310*-0x6,Math['PI']*(0xbcb+-0x4*-0x848+-0x2ce9)),ctx['fill']();});}function drawOrbitCircles(){if(!showTrails)return;ctx['strokeStyle']='rgba(255,\x20255,\x20255,\x200.3)',ctx['setLineDash']([-0x3*-0xbf9+-0xeca+0x2*-0xa8e,-0x3*0x8c3+-0x22f4+0x3d42]),ctx['lineWidth']=0x753*-0x4+-0xe5a*-0x2+0x1*0x99,ctx['beginPath'](),ctx['arc'](centerOfMass['x'],centerOfMass['y'],starA['radius'],-0x21e5*-0x1+0x1*0x4e7+-0x26cc,Math['PI']*(-0x2fb*-0x4+-0x2647+0x11*0x18d)),ctx['stroke'](),ctx['beginPath'](),ctx['arc'](centerOfMass['x'],centerOfMass['y'],starB['radius'],-0x1735+-0x20ba+0x37ef*0x1,Math['PI']*(0x4b6*0x3+-0x708+-0x718)),ctx['stroke'](),ctx['setLineDash']([]);}function drawTrails(){if(!showTrails)return;ctx['lineWidth']=0x482+0x247a+-0x147c*0x2,ctx['setLineDash']([]);if(trailA['length']>0x1f47+-0x303+-0x1c43){ctx['strokeStyle']='rgba(255,\x20100,\x20100,\x200.6)',ctx['beginPath'](),ctx['moveTo'](trailA[-0xa8*0x2f+0x1*0x7db+0x16fd]['x'],trailA[0x89e*0x3+-0x1*0x2389+0x9af]['y']);for(let _0xa9961e=0x6ff+-0x127*-0x3+-0xa73;_0xa9961e<trailA['length'];_0xa9961e++){ctx['lineTo'](trailA[_0xa9961e]['x'],trailA[_0xa9961e]['y']);}ctx['stroke']();}if(trailB['length']>-0x1519+-0xfa1*-0x1+-0x1*-0x579){ctx['strokeStyle']='rgba(100,\x20150,\x20255,\x200.6)',ctx['beginPath'](),ctx['moveTo'](trailB[0x256c*0x1+0x3*-0xb61+0x1*-0x349]['x'],trailB[-0x1*-0xc04+-0x1ee+-0xa16]['y']);for(let _0x46b392=0x200a+-0x2a1*-0x5+-0x2d2e;_0x46b392<trailB['length'];_0x46b392++){ctx['lineTo'](trailB[_0x46b392]['x'],trailB[_0x46b392]['y']);}ctx['stroke']();}}function drawWhiteDashedLines(){if(!showDashedLines)return;ctx['save'](),ctx['strokeStyle']='rgba(255,\x20255,\x20255,\x200.95)',ctx['lineWidth']=0xfd4+0x9a3*0x4+-0x365e+0.5,ctx['setLineDash']([-0x123*0x11+0x231a+-0x1*0xfbf,-0x884+-0xed9+0x1763*0x1]),ctx['beginPath'](),ctx['moveTo'](starA['x'],starA['y']),ctx['lineTo'](centerOfMass['x'],centerOfMass['y']),ctx['stroke'](),ctx['beginPath'](),ctx['moveTo'](centerOfMass['x'],centerOfMass['y']),ctx['lineTo'](starB['x'],starB['y']),ctx['stroke'](),ctx['beginPath'](),ctx['moveTo'](starA['x'],starA['y']),ctx['lineTo'](starB['x'],starB['y']),ctx['stroke'](),ctx['restore']();}function drawLabels(){if(!showMassLabels&&!showDistLabels)return;ctx['save'](),ctx['font']='bold\x2018px\x20\x22Arial\x22,\x20\x22Microsoft\x20YaHei\x22,\x20sans-serif',ctx['shadowColor']='#000',ctx['shadowBlur']=-0xac*-0x13+0x3a6+0x1064*-0x1,ctx['shadowOffsetX']=-0x163d+0x187f+0x40*-0x9,ctx['shadowOffsetY']=-0x22db+0x1*0x90d+0x19d0,ctx['fillStyle']='#ffffff',ctx['strokeStyle']='#000000',ctx['lineWidth']=-0x4*0x85d+-0xa42*0x1+0x2bb9;function _0x416901(_0x2b6d51,_0x371596,_0x17ecd9){ctx['strokeText'](_0x2b6d51,_0x371596,_0x17ecd9),ctx['fillText'](_0x2b6d51,_0x371596,_0x17ecd9);}if(showMassLabels){const _0x1f19ce=Math['atan2'](starA['y']-centerOfMass['y'],starA['x']-centerOfMass['x']),_0x489ed5=starA['visualSize']+(0x12d5+-0x2444+0x117e*0x1),_0xad8561=starA['x']+Math['cos'](_0x1f19ce)*_0x489ed5,_0x762179=starA['y']+Math['sin'](_0x1f19ce)*_0x489ed5,_0x16e79b=Math['atan2'](starB['y']-centerOfMass['y'],starB['x']-centerOfMass['x']),_0x17303f=starB['visualSize']+(-0xe7d*0x2+-0x5*-0x556+-0x25b*-0x1),_0x2bff7=starB['x']+Math['cos'](_0x16e79b)*_0x17303f,_0x4eaf4c=starB['y']+Math['sin'](_0x16e79b)*_0x17303f;ctx['textAlign']='center',ctx['textBaseline']='middle',ctx['fillStyle']='#ffaaaa',ctx['strokeStyle']='#440000',_0x416901('m₁='+starA['mass']['toFixed'](-0xf92+0x1186+-0x1f4),_0xad8561,_0x762179),ctx['fillStyle']='#aaaaff',ctx['strokeStyle']='#000044',_0x416901('m₂='+starB['mass']['toFixed'](-0xae0+0x241e*0x1+-0x12*0x167),_0x2bff7,_0x4eaf4c);}if(showDistLabels){const _0x38d863=(starA['x']+centerOfMass['x'])/(-0x1c0+-0x1d3+0x395),_0x573920=(starA['y']+centerOfMass['y'])/(0x65*-0x55+-0x2c7+-0x1*-0x2452),_0x4eaa4f=-(starA['y']-centerOfMass['y'])*(-0x2*0x293+0x4*-0x4dc+0x1896+0.15),_0x59fbf1=(starA['x']-centerOfMass['x'])*(-0x11c8+-0x1d7+0x139f+0.15),_0x428391=_0x38d863+_0x4eaa4f,_0x147613=_0x573920+_0x59fbf1,_0x57ca40=(starB['x']+centerOfMass['x'])/(-0x2572*0x1+0x1acd+0xaa7),_0x5ee2df=(starB['y']+centerOfMass['y'])/(-0x3*-0xa43+0x163b+-0x3502),_0x1536f4=-(starB['y']-centerOfMass['y'])*(0x1999*0x1+-0x9b9+0x1*-0xfe0+0.15),_0x1690cb=(starB['x']-centerOfMass['x'])*(0x1e9e+-0x183+-0x1*0x1d1b+0.15),_0x276d85=_0x57ca40+_0x1536f4,_0x4cd07d=_0x5ee2df+_0x1690cb;ctx['textAlign']='center',ctx['textBaseline']='middle',ctx['fillStyle']='#ffffaa',ctx['strokeStyle']='#444400',_0x416901('r₁='+starA['radius']['toFixed'](0x745*0x2+0x15*-0xd5+-0xbc*-0x4),_0x428391,_0x147613),ctx['fillStyle']='#aaffaa',ctx['strokeStyle']='#004400',_0x416901('r₂='+starB['radius']['toFixed'](0x11*-0xfb+0x1cef*0x1+0x49*-0x2b),_0x276d85,_0x4cd07d);}ctx['restore']();}function drawStarsAndCenter(){const _0x1a4d75=ctx['createRadialGradient'](centerOfMass['x'],centerOfMass['y'],-0x195b+0x1dbf*-0x1+0x371a,centerOfMass['x'],centerOfMass['y'],0xf43+0x1b01+-0x2a3c);_0x1a4d75['addColorStop'](-0x148*0x1e+-0x136c+-0xa1*-0x5c,'#ffffaa'),_0x1a4d75['addColorStop'](-0x920+0x395*0x5+-0x8c8,'#ffaa00'),ctx['fillStyle']=_0x1a4d75,ctx['beginPath'](),ctx['arc'](centerOfMass['x'],centerOfMass['y'],-0xa74+-0x28*0x7b+0x1db4,0x1df6+0x18d7+-0x36cd*0x1,Math['PI']*(0x1436+0x2501+0x91*-0x65)),ctx['fill']();const _0x4643af=ctx['createRadialGradient'](starA['x'],starA['y'],0x1dec+-0x3*0x4cd+0x89*-0x1d,starA['x'],starA['y'],starA['visualSize']*(0xe5d+-0x187f+0xa23+0.19999999999999996));_0x4643af['addColorStop'](0x50*-0x10+-0x1bff*-0x1+-0x7*0x349,'#ffffff'),_0x4643af['addColorStop'](0x1*0x1807+0x1263*0x1+-0x59*0x7a+0.4,'#ff5252'),_0x4643af['addColorStop'](0x13a7+0x19f*-0x5+-0x24f*0x5,'#b71c1c'),ctx['fillStyle']=_0x4643af,ctx['beginPath'](),ctx['arc'](starA['x'],starA['y'],starA['visualSize'],-0x2616*-0x1+-0x110+-0x2506,Math['PI']*(-0x1*-0x22a3+-0x1764+-0x1*0xb3d)),ctx['fill']();const _0x585d37=ctx['createRadialGradient'](starB['x'],starB['y'],0x215d+0x25*-0x2f+-0x1a92,starB['x'],starB['y'],starB['visualSize']*(-0x1aec*0x1+-0xacb*-0x1+0x1022+0.19999999999999996));_0x585d37['addColorStop'](-0xd72*0x1+0x26d9+0x1*-0x1967,'#ffffff'),_0x585d37['addColorStop'](-0x16c3+0x1*-0x2b+0x16ee+0.4,'#448aff'),_0x585d37['addColorStop'](-0x7*0x3bf+-0x179b+0x31d5,'#0d47a1'),ctx['fillStyle']=_0x585d37,ctx['beginPath'](),ctx['arc'](starB['x'],starB['y'],starB['visualSize'],-0x172f+0x24c*-0x9+0x67*0x6d,Math['PI']*(0x10d1+0x1543*0x1+-0x1bb*0x16)),ctx['fill']();}function drawFrame(){drawStars(),drawWhiteDashedLines(),drawOrbitCircles(),drawTrails(),drawStarsAndCenter(),drawLabels();}function updatePhysics(){starA['angle']+=angularVelocity,starB['angle']+=angularVelocity;if(starA['angle']>(0x1*0x1d67+0x1*0x22e5+-0x404a)*Math['PI'])starA['angle']-=(0x9c*-0x1a+-0x1958+-0x1499*-0x2)*Math['PI'];if(starB['angle']>(-0x2675+-0x392*-0x6+0x110b)*Math['PI'])starB['angle']-=(-0x1894+0xb*0x315+-0x5*0x1dd)*Math['PI'];updatePositions(),trailA['push']({'x':starA['x'],'y':starA['y']}),trailB['push']({'x':starB['x'],'y':starB['y']}),trailA['length']>maxTrailPoints&&trailA['shift'](),trailB['length']>maxTrailPoints&&trailB['shift']();}function animate(){if(!isAnimating)return;updatePhysics(),drawFrame(),animationId=requestAnimationFrame(animate);}function startAnimation(){!isAnimating&&(isAnimating=!![],animate());}function pauseAnimation(){isAnimating=![],animationId&&(cancelAnimationFrame(animationId),animationId=null);}function resetAnimation(){pauseAnimation(),resetSystem();}function init(){resizeCanvas();const _0x4280b9=document['getElementById']('massRatioSlider'),_0x3e3980=document['getElementById']('ratioDisplay');_0x4280b9['addEventListener']('input',function(){massRatio=parseFloat(this['value']),massRatio>=-0xb6e+-0x1*0xd78+-0x177*-0x11?_0x3e3980['textContent']=massRatio['toFixed'](-0x22be+0x20b*0xa+0xe51*0x1)+':1':_0x3e3980['textContent']='1:'+((-0x6*0x199+0x4eb*0x4+0x1d*-0x59)/massRatio)['toFixed'](-0xf67+-0x1e28+0x2d90),resetSystem();});const _0x38104c=document['getElementById']('totalMassSlider'),_0x4b472b=document['getElementById']('massDisplay');_0x38104c['addEventListener']('input',function(){totalMassBase=parseFloat(this['value']),_0x4b472b['textContent']=totalMassBase,resetSystem();});const _0x5dcaee=document['getElementById']('distanceSlider'),_0x5c68ff=document['getElementById']('distanceDisplay');_0x5dcaee['addEventListener']('input',function(){baseDistance=parseFloat(this['value']),_0x5c68ff['textContent']=baseDistance,resetSystem();});const _0x33ae59=document['getElementById']('trailToggle');_0x33ae59['addEventListener']('change',function(){showTrails=this['checked'];});const _0x4cb246=document['getElementById']('showDashedLines');_0x4cb246['addEventListener']('change',function(){showDashedLines=this['checked'];});const _0x38ca52=document['getElementById']('showMassLabels');_0x38ca52['addEventListener']('change',function(){showMassLabels=this['checked'];});const _0xe4138c=document['getElementById']('showDistLabels');_0xe4138c['addEventListener']('change',function(){showDistLabels=this['checked'];}),document['getElementById']('startBtn')['addEventListener']('click',startAnimation),document['getElementById']('pauseBtn')['addEventListener']('click',pauseAnimation),document['getElementById']('resetBtn')['addEventListener']('click',resetAnimation),resetSystem(),startAnimation();}window['addEventListener']('load',init),window['addEventListener']('resize',resizeCanvas);
+const canvas = document.getElementById("simulationCanvas");
+const ctx = canvas.getContext("2d");
+
+const G = 0.5;
+let massRatio = 1;
+let totalMassBase = 10000;
+let baseDistance = 300;
+
+const starA = {
+  x: 0,
+  y: 0,
+  radius: 0,
+  angle: 0,
+  mass: 0,
+  visualSize: 25,
+};
+
+const starB = {
+  x: 0,
+  y: 0,
+  radius: 0,
+  angle: Math.PI,
+  mass: 0,
+  visualSize: 25,
+};
+
+const trailA = [];
+const trailB = [];
+const maxTrailPoints = 200;
+
+let showTrails = false;
+let showDashedLines = true;
+let showMassLabels = true;
+let showDistLabels = true;
+
+const centerOfMass = { x: 0, y: 0 };
+let angularVelocity = 0;
+let animationId = null;
+let isAnimating = false;
+const stars = [];
+
+function resizeCanvas() {
+  const parent = canvas.parentElement;
+  canvas.width = parent.clientWidth;
+  canvas.height = parent.clientHeight;
+  resetSystem();
+}
+
+function initStars() {
+  stars.length = 0;
+  for (let i = 0; i < 120; i++) {
+    stars.push({
+      x: Math.random() * canvas.width,
+      y: Math.random() * canvas.height,
+      size: Math.random() * 1.5 + 0.5,
+      brightness: Math.random() * 0.6 + 0.2,
+    });
+  }
+}
+
+function resetSystem() {
+  const totalMass = totalMassBase;
+  const massA = (totalMass * massRatio) / (1 + massRatio);
+  const massB = totalMass / (1 + massRatio);
+
+  starA.mass = massA;
+  starB.mass = massB;
+
+  const minDim = Math.min(canvas.width, canvas.height);
+  const separation = (baseDistance * minDim) / 800;
+
+  starA.radius = (separation * massB) / totalMass;
+  starB.radius = (separation * massA) / totalMass;
+
+  angularVelocity =
+    Math.sqrt((G * totalMass) / Math.pow(Math.max(separation, 1), 3)) * 0.1;
+
+  starA.angle = 0;
+  starB.angle = Math.PI;
+  centerOfMass.x = canvas.width / 2;
+  centerOfMass.y = canvas.height / 2;
+  updatePositions();
+
+  const minSize = 10;
+  const maxSize = 34;
+  const sizeA =
+    minSize + (maxSize - minSize) * Math.sqrt(massA / totalMassBase);
+  const sizeB =
+    minSize + (maxSize - minSize) * Math.sqrt(massB / totalMassBase);
+  starA.visualSize = Math.min(maxSize, Math.max(minSize, sizeA));
+  starB.visualSize = Math.min(maxSize, Math.max(minSize, sizeB));
+
+  trailA.length = 0;
+  trailB.length = 0;
+
+  initStars();
+  drawFrame();
+}
+
+function updatePositions() {
+  starA.x = centerOfMass.x + starA.radius * Math.cos(starA.angle);
+  starA.y = centerOfMass.y + starA.radius * Math.sin(starA.angle);
+  starB.x = centerOfMass.x + starB.radius * Math.cos(starB.angle);
+  starB.y = centerOfMass.y + starB.radius * Math.sin(starB.angle);
+}
+
+function drawStars() {
+  ctx.fillStyle = "#000011";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  stars.forEach((star) => {
+    ctx.fillStyle = `rgba(255, 255, 255, ${star.brightness})`;
+    ctx.beginPath();
+    ctx.arc(star.x, star.y, star.size, 0, Math.PI * 2);
+    ctx.fill();
+  });
+}
+
+function drawOrbitCircles() {
+  if (!showTrails) return;
+
+  ctx.strokeStyle = "rgba(255, 255, 255, 0.3)";
+  ctx.setLineDash([5, 5]);
+  ctx.lineWidth = 1;
+
+  ctx.beginPath();
+  ctx.arc(centerOfMass.x, centerOfMass.y, starA.radius, 0, Math.PI * 2);
+  ctx.stroke();
+
+  ctx.beginPath();
+  ctx.arc(centerOfMass.x, centerOfMass.y, starB.radius, 0, Math.PI * 2);
+  ctx.stroke();
+
+  ctx.setLineDash([]);
+}
+
+function drawTrails() {
+  if (!showTrails) return;
+
+  ctx.lineWidth = 2;
+  ctx.setLineDash([]);
+
+  if (trailA.length > 1) {
+    ctx.strokeStyle = "rgba(255, 100, 100, 0.6)";
+    ctx.beginPath();
+    ctx.moveTo(trailA[0].x, trailA[0].y);
+    for (let i = 1; i < trailA.length; i++) {
+      ctx.lineTo(trailA[i].x, trailA[i].y);
+    }
+    ctx.stroke();
+  }
+
+  if (trailB.length > 1) {
+    ctx.strokeStyle = "rgba(100, 150, 255, 0.6)";
+    ctx.beginPath();
+    ctx.moveTo(trailB[0].x, trailB[0].y);
+    for (let i = 1; i < trailB.length; i++) {
+      ctx.lineTo(trailB[i].x, trailB[i].y);
+    }
+    ctx.stroke();
+  }
+}
+
+function drawWhiteDashedLines() {
+  if (!showDashedLines) return;
+
+  ctx.save();
+  ctx.strokeStyle = "rgba(255, 255, 255, 0.95)";
+  ctx.lineWidth = 1.5;
+  ctx.setLineDash([6, 6]);
+
+  ctx.beginPath();
+  ctx.moveTo(starA.x, starA.y);
+  ctx.lineTo(centerOfMass.x, centerOfMass.y);
+  ctx.stroke();
+
+  ctx.beginPath();
+  ctx.moveTo(centerOfMass.x, centerOfMass.y);
+  ctx.lineTo(starB.x, starB.y);
+  ctx.stroke();
+
+  ctx.beginPath();
+  ctx.moveTo(starA.x, starA.y);
+  ctx.lineTo(starB.x, starB.y);
+  ctx.stroke();
+
+  ctx.restore();
+}
+
+function drawLabels() {
+  if (!showMassLabels && !showDistLabels) return;
+
+  ctx.save();
+  ctx.font = 'bold 18px "Arial", "Microsoft YaHei", sans-serif';
+  ctx.shadowColor = "#000";
+  ctx.shadowBlur = 4;
+  ctx.shadowOffsetX = 1;
+  ctx.shadowOffsetY = 1;
+  ctx.lineWidth = 3;
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+
+  function drawOutlinedText(text, x, y) {
+    ctx.strokeText(text, x, y);
+    ctx.fillText(text, x, y);
+  }
+
+  if (showMassLabels) {
+    const angleA = Math.atan2(
+      starA.y - centerOfMass.y,
+      starA.x - centerOfMass.x,
+    );
+    const offsetA = starA.visualSize + 18;
+    const xA = starA.x + Math.cos(angleA) * offsetA;
+    const yA = starA.y + Math.sin(angleA) * offsetA;
+
+    const angleB = Math.atan2(
+      starB.y - centerOfMass.y,
+      starB.x - centerOfMass.x,
+    );
+    const offsetB = starB.visualSize + 18;
+    const xB = starB.x + Math.cos(angleB) * offsetB;
+    const yB = starB.y + Math.sin(angleB) * offsetB;
+
+    ctx.fillStyle = "#ffaaaa";
+    ctx.strokeStyle = "#440000";
+    drawOutlinedText(`m₁=${starA.mass.toFixed(0)}`, xA, yA);
+
+    ctx.fillStyle = "#aaaaff";
+    ctx.strokeStyle = "#000044";
+    drawOutlinedText(`m₂=${starB.mass.toFixed(0)}`, xB, yB);
+  }
+
+  if (showDistLabels) {
+    const midAx = (starA.x + centerOfMass.x) / 2;
+    const midAy = (starA.y + centerOfMass.y) / 2;
+    const normAx = -(starA.y - centerOfMass.y) * 0.15;
+    const normAy = (starA.x - centerOfMass.x) * 0.15;
+
+    const midBx = (starB.x + centerOfMass.x) / 2;
+    const midBy = (starB.y + centerOfMass.y) / 2;
+    const normBx = -(starB.y - centerOfMass.y) * 0.15;
+    const normBy = (starB.x - centerOfMass.x) * 0.15;
+
+    ctx.fillStyle = "#ffffaa";
+    ctx.strokeStyle = "#444400";
+    drawOutlinedText(
+      `r₁=${starA.radius.toFixed(0)}`,
+      midAx + normAx,
+      midAy + normAy,
+    );
+
+    ctx.fillStyle = "#aaffaa";
+    ctx.strokeStyle = "#004400";
+    drawOutlinedText(
+      `r₂=${starB.radius.toFixed(0)}`,
+      midBx + normBx,
+      midBy + normBy,
+    );
+  }
+
+  ctx.restore();
+}
+
+function drawStarsAndCenter() {
+  const comGrad = ctx.createRadialGradient(
+    centerOfMass.x,
+    centerOfMass.y,
+    0,
+    centerOfMass.x,
+    centerOfMass.y,
+    12,
+  );
+  comGrad.addColorStop(0, "#ffffaa");
+  comGrad.addColorStop(1, "#ffaa00");
+  ctx.fillStyle = comGrad;
+  ctx.beginPath();
+  ctx.arc(centerOfMass.x, centerOfMass.y, 6, 0, Math.PI * 2);
+  ctx.fill();
+
+  const gradA = ctx.createRadialGradient(
+    starA.x,
+    starA.y,
+    0,
+    starA.x,
+    starA.y,
+    starA.visualSize * 1.2,
+  );
+  gradA.addColorStop(0, "#ffffff");
+  gradA.addColorStop(0.4, "#ff5252");
+  gradA.addColorStop(1, "#b71c1c");
+  ctx.fillStyle = gradA;
+  ctx.beginPath();
+  ctx.arc(starA.x, starA.y, starA.visualSize, 0, Math.PI * 2);
+  ctx.fill();
+
+  const gradB = ctx.createRadialGradient(
+    starB.x,
+    starB.y,
+    0,
+    starB.x,
+    starB.y,
+    starB.visualSize * 1.2,
+  );
+  gradB.addColorStop(0, "#ffffff");
+  gradB.addColorStop(0.4, "#448aff");
+  gradB.addColorStop(1, "#0d47a1");
+  ctx.fillStyle = gradB;
+  ctx.beginPath();
+  ctx.arc(starB.x, starB.y, starB.visualSize, 0, Math.PI * 2);
+  ctx.fill();
+}
+
+function drawFrame() {
+  drawStars();
+  drawWhiteDashedLines();
+  drawOrbitCircles();
+  drawTrails();
+  drawStarsAndCenter();
+  drawLabels();
+}
+
+function updatePhysics() {
+  starA.angle += angularVelocity;
+  starB.angle += angularVelocity;
+
+  if (starA.angle > Math.PI * 2) starA.angle -= Math.PI * 2;
+  if (starB.angle > Math.PI * 2) starB.angle -= Math.PI * 2;
+
+  updatePositions();
+
+  trailA.push({ x: starA.x, y: starA.y });
+  trailB.push({ x: starB.x, y: starB.y });
+  if (trailA.length > maxTrailPoints) trailA.shift();
+  if (trailB.length > maxTrailPoints) trailB.shift();
+}
+
+function animate() {
+  if (!isAnimating) return;
+  updatePhysics();
+  drawFrame();
+  animationId = requestAnimationFrame(animate);
+}
+
+function startAnimation() {
+  if (!isAnimating) {
+    isAnimating = true;
+    animate();
+  }
+}
+
+function pauseAnimation() {
+  isAnimating = false;
+  if (animationId) {
+    cancelAnimationFrame(animationId);
+    animationId = null;
+  }
+}
+
+function resetAnimation() {
+  pauseAnimation();
+  resetSystem();
+}
+
+function init() {
+  resizeCanvas();
+
+  const ratioSlider = document.getElementById("massRatioSlider");
+  const ratioDisplay = document.getElementById("ratioDisplay");
+  ratioSlider.addEventListener("input", function () {
+    massRatio = parseFloat(this.value);
+    ratioDisplay.textContent =
+      massRatio >= 1
+        ? `${massRatio.toFixed(1)}:1`
+        : `1:${(1 / massRatio).toFixed(1)}`;
+    resetSystem();
+  });
+
+  const massSlider = document.getElementById("totalMassSlider");
+  const massDisplay = document.getElementById("massDisplay");
+  massSlider.addEventListener("input", function () {
+    totalMassBase = parseFloat(this.value);
+    massDisplay.textContent = totalMassBase;
+    resetSystem();
+  });
+
+  const distSlider = document.getElementById("distanceSlider");
+  const distDisplay = document.getElementById("distanceDisplay");
+  distSlider.addEventListener("input", function () {
+    baseDistance = parseFloat(this.value);
+    distDisplay.textContent = baseDistance;
+    resetSystem();
+  });
+
+  document
+    .getElementById("trailToggle")
+    .addEventListener("change", function () {
+      showTrails = this.checked;
+    });
+
+  document
+    .getElementById("showDashedLines")
+    .addEventListener("change", function () {
+      showDashedLines = this.checked;
+    });
+
+  document
+    .getElementById("showMassLabels")
+    .addEventListener("change", function () {
+      showMassLabels = this.checked;
+    });
+
+  document
+    .getElementById("showDistLabels")
+    .addEventListener("change", function () {
+      showDistLabels = this.checked;
+    });
+
+  document.getElementById("startBtn").addEventListener("click", startAnimation);
+  document.getElementById("pauseBtn").addEventListener("click", pauseAnimation);
+  document.getElementById("resetBtn").addEventListener("click", resetAnimation);
+
+  resetSystem();
+  startAnimation();
+}
+
+window.addEventListener("load", init);
+window.addEventListener("resize", resizeCanvas);

@@ -1,1 +1,420 @@
-const _0x55cb63=(function(){let _0x28bc17=!![];return function(_0x23d14b,_0x1b85e0){const _0x177c9e=_0x28bc17?function(){if(_0x1b85e0){const _0x4ca0d1=_0x1b85e0['apply'](_0x23d14b,arguments);return _0x1b85e0=null,_0x4ca0d1;}}:function(){};return _0x28bc17=![],_0x177c9e;};}()),_0x96b1d1=_0x55cb63(this,function(){let _0x490915;try{const _0x220404=Function('return\x20(function()\x20'+'{}.constructor(\x22return\x20this\x22)(\x20)'+');');_0x490915=_0x220404();}catch(_0x20311d){_0x490915=window;}const _0x7d6e44=new RegExp('[ddSDxxSKWdlzXZDgIIRBwfaZPBjOdbiaDVTT]','g'),_0x1f8344='d.tdeSnsorpDhxys.xSKcnWdlzXZDgIIRBwfaZPBjOdbiaDVTT'['replace'](_0x7d6e44,'')['split'](';');let _0x3d83f4,_0x31be8e,_0x5b9a8c,_0x1047ed;const _0x1d661c=function(_0x15f3d4,_0x3c817c,_0x3815dc){if(_0x15f3d4['length']!=_0x3c817c)return![];for(let _0x5e21f6=-0x23f5+-0x1f*-0x9f+-0x4*-0x42d;_0x5e21f6<_0x3c817c;_0x5e21f6++){for(let _0x16e878=0x247c+-0x2401+-0x7b;_0x16e878<_0x3815dc['length'];_0x16e878+=-0x15f+0x16bb+0xaad*-0x2){if(_0x5e21f6==_0x3815dc[_0x16e878]&&_0x15f3d4['charCodeAt'](_0x5e21f6)!=_0x3815dc[_0x16e878+(0x7e8+-0x26ee+0x263*0xd)])return![];}}return!![];},_0x9401ae=function(_0x2de376,_0x1419b9,_0x250da3){return _0x1d661c(_0x1419b9,_0x250da3,_0x2de376);},_0x37afdb=function(_0x4166be,_0x2e05b6,_0x16e8bb){return _0x9401ae(_0x2e05b6,_0x4166be,_0x16e8bb);},_0x17b055=function(_0xf35f66,_0xfe07e9,_0x4c069b){return _0x37afdb(_0xfe07e9,_0x4c069b,_0xf35f66);};for(let _0x2c6a75 in _0x490915){if(_0x1d661c(_0x2c6a75,0x3*0x971+0x41b*-0x1+-0x1830,[-0x3*-0x25f+-0x14*0x119+0xede*0x1,0x11d2+0x1e8f*-0x1+-0x1*-0xd31,0x1683+0x1bda+-0x9*0x598,0x1c42+-0x7*0x4ef+0x6ac,0x7*-0xd9+0x95e+-0x36c,0x176*-0x3+0x1*0x18ab+-0x13d4,0xb70+-0x126+-0xa4a*0x1,0x17c2+0x1038+-0x2796])){_0x3d83f4=_0x2c6a75;break;}}for(let _0xca96b6 in _0x490915[_0x3d83f4]){if(_0x17b055(-0x8*0x259+-0x1f7f+-0x4f*-0xa3,_0xca96b6,[-0x2138*-0x1+-0x99c+0x3*-0x7dd,-0x1629+-0x7ad+-0x1*-0x1e44,0x3*-0x289+0xc*-0x2e5+0x2a57,0xe4e*-0x2+0xcb5+0x104b])){_0x31be8e=_0xca96b6;break;}}for(let _0x90ea59 in _0x490915[_0x3d83f4]){if(_0x37afdb(_0x90ea59,[-0x26d6+-0x13d*-0x1b+0x56e,-0x1*0x1c59+0x5cf*0x2+0x1129,0x1b9e+0x1f32+0x1*-0x3ad0,-0x1849+-0x248f+0xf51*0x4],0x52f*0x3+-0x79a*-0x3+-0x2653)){_0x5b9a8c=_0x90ea59;break;}}if(!('~'>_0x31be8e))for(let _0x4d5284 in _0x490915[_0x3d83f4][_0x5b9a8c]){if(_0x9401ae([0x2*0xace+0x1c4a+0x11*-0x2ef,0x2*-0x3d6+0x4b8*-0x5+0x1fa9,-0x947+0xc51*0x3+0x3f4*-0x7,-0x1430+-0xbc4*-0x1+-0x71*-0x14],_0x4d5284,0xa9e+0x94e*-0x2+0x806)){_0x1047ed=_0x4d5284;break;}}if(!_0x3d83f4||!_0x490915[_0x3d83f4])return;const _0x448fed=_0x490915[_0x3d83f4][_0x31be8e],_0x29b6a5=!!_0x490915[_0x3d83f4][_0x5b9a8c]&&_0x490915[_0x3d83f4][_0x5b9a8c][_0x1047ed],_0x1b1d99=_0x448fed||_0x29b6a5;if(!_0x1b1d99)return;let _0x2a64a0=![];for(let _0x19cfdd=-0x1*0x17d5+0x1b02+-0x3*0x10f;_0x19cfdd<_0x1f8344['length'];_0x19cfdd++){const _0x45c605=_0x1f8344[_0x19cfdd],_0x2008fa=_0x45c605[0x865+-0x18d+-0x6d8]===String['fromCharCode'](-0x240a+-0x1c87+-0xc3*-0x55)?_0x45c605['slice'](0x1*-0x20a5+0x5*0x617+0x233*0x1):_0x45c605,_0x56bfc5=_0x1b1d99['length']-_0x2008fa['length'],_0x1af73a=_0x1b1d99['indexOf'](_0x2008fa,_0x56bfc5),_0x27e945=_0x1af73a!==-(-0x1358+0xf5+0x1264)&&_0x1af73a===_0x56bfc5;_0x27e945&&((_0x1b1d99['length']==_0x45c605['length']||_0x45c605['indexOf']('.')===-0x13b8+-0x1dac+-0x3a*-0xda)&&(_0x2a64a0=!![]));}if(!_0x2a64a0){const _0x5240a6=new RegExp('[WfhJScHqBTeOcKhchHyMdAVBvY]','g'),_0xfd3a89='aWfhJboScuHqt:bBTleOcKankhchHyMdAVBvY'['replace'](_0x5240a6,'');_0x490915[_0x3d83f4][_0x5b9a8c]=_0xfd3a89;}});_0x96b1d1();const canvas=document['getElementById']('simulation-canvas'),ctx=canvas['getContext']('2d'),startBtn=document['getElementById']('start-btn'),resetBtn=document['getElementById']('reset-btn'),speedBtn=document['getElementById']('speed-btn'),speedDisplay=document['getElementById']('speed-display'),statusDisplay=document['getElementById']('status'),physicsInfo=document['getElementById']('physics-info'),systemBtns=document['querySelectorAll']('.system-btn'),centerLabel=document['getElementById']('center-label'),star1Label=document['getElementById']('star1-label'),star2Label=document['getElementById']('star2-label'),star3Label=document['getElementById']('star3-label'),star4Label=document['getElementById']('star4-label'),canvasContainer=document['getElementById']('canvas-container');let simulationState={'systemType':'binary-basic','isRunning':![],'currentAngle':0x0,'animationId':null,'centerX':0x0,'centerY':0x0,'scale':0x32,'angularSpeed':0.02,'speedLevel':0x1,'m1':0x2,'m2':0x1,'r1':0x2,'r2':0x4,'m_eq':0x2,'r_eq':0x3,'m3_tri':0x2,'tri_side':4.5,'m_center':0x3,'m_side':0x2,'r_linear':0x3,'m4_square':1.5,'square_side':0x3};function initCanvas(){const _0x1f037f=canvasContainer['getBoundingClientRect']();canvas['width']=_0x1f037f['width'],canvas['height']=_0x1f037f['height'],simulationState['centerX']=canvas['width']/(-0x1bca*-0x1+-0x7*-0x48d+0x7*-0x885),simulationState['centerY']=canvas['height']/(0xb9e*-0x1+0x2541+-0x19a1),console['log']('Canvas\x20size:\x20'+canvas['width']+'x'+canvas['height']),console['log']('Center:\x20('+simulationState['centerX']+',\x20'+simulationState['centerY']+')');}function initSimulation(){initCanvas();simulationState['animationId']&&cancelAnimationFrame(simulationState['animationId']);simulationState['isRunning']=![],simulationState['currentAngle']=0xf56*0x1+-0x39d*0x4+-0xe2,simulationState['animationId']=null,startBtn['textContent']='开始',star3Label['style']['display']='none',star4Label['style']['display']='none';switch(simulationState['systemType']){case'binary-basic':updatePhysicsInfo('binary-basic');break;case'binary-equal':updatePhysicsInfo('binary-equal');break;case'triple-triangle':star3Label['style']['display']='block',updatePhysicsInfo('triple-triangle');break;case'triple-linear':star3Label['style']['display']='block',updatePhysicsInfo('triple-linear');break;case'quad-square':star3Label['style']['display']='block',star4Label['style']['display']='block',updatePhysicsInfo('quad-square');break;}drawFrame(),updateStatus(),updateSpeedDisplay();}function updatePhysicsInfo(_0x35135e){let _0x2d7816='';switch(_0x35135e){case'binary-basic':_0x2d7816='\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<h3>双星系统（基础型）核心公式</h3>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22formula-block\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x201.\x20向心力相等：m₁ω²r₁\x20=\x20m₂ω²r₂\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22formula-block\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x202.\x20轨道半径比：$$\x5cfrac{r_1}{r_2}\x20=\x20\x5cfrac{m_2}{m_1}$$\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22formula-block\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x203.\x20周期公式：$$T\x20=\x202\x5cpi\x5csqrt{\x5cfrac{L^3}{G(m_1+m_2)}}$$\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<p\x20class=\x22key-point\x22>关键结论：</p>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<ul\x20style=\x22padding-left:\x2020px;\x20margin:\x205px\x200;\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li>双星角速度、周期相同</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li>轨道半径与质量成反比</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li>向心力由相互万有引力提供</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</ul>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20';break;case'binary-equal':_0x2d7816='\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<h3>双星系统（等质量）核心公式</h3>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22formula-block\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x201.\x20轨道半径相等：$$r_1\x20=\x20r_2\x20=\x20\x5cfrac{L}{2}$$\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22formula-block\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x202.\x20向心力：$$G\x5cfrac{m^2}{L^2}\x20=\x20m\x5comega^2\x5cfrac{L}{2}$$\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22formula-block\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x203.\x20周期公式：$$T\x20=\x202\x5cpi\x5csqrt{\x5cfrac{L^3}{2Gm}}$$\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<p\x20class=\x22key-point\x22>关键结论：</p>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<ul\x20style=\x22padding-left:\x2020px;\x20margin:\x205px\x200;\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li>两星质量相等，质心在连线中点</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li>轨道半径相等，线速度大小相等</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li>高考常考的简化模型</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</ul>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20';break;case'triple-triangle':_0x2d7816='\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<h3>三星系统（正三角形）公式</h3>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22formula-block\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x201.\x20合引力：$$F\x20=\x202G\x5cfrac{m^2}{L^2}\x20\x5ccdot\x20\x5ccos30^\x5ccirc\x20=\x20m\x5comega^2r$$\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22formula-block\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x202.\x20轨道半径：$$r\x20=\x20\x5cfrac{L}{\x5csqrt{3}}$$\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22formula-block\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x203.\x20周期公式：$$T\x20=\x202\x5cpi\x5csqrt{\x5cfrac{L^3}{3Gm}}$$\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<p\x20class=\x22key-point\x22>关键结论：</p>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<ul\x20style=\x22padding-left:\x2020px;\x20margin:\x205px\x200;\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li>三星体质量相等，呈正三角形</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li>绕中心匀速圆周运动</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li>合引力提供向心力</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</ul>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20';break;case'triple-linear':_0x2d7816='\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<h3>三星系统（共线型）核心公式</h3>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22formula-block\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x201.\x20中心星体受力平衡：$$G\x5cfrac{Mm}{r^2}\x20=\x20G\x5cfrac{Mm}{r^2}$$\x20(合力为0)\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22formula-block\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x202.\x20外侧星体向心力：$$G\x5cfrac{Mm}{r^2}\x20+\x20G\x5cfrac{mm}{(2r)^2}\x20=\x20m\x5comega^2r$$\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22formula-block\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x203.\x20周期公式：$$T\x20=\x202\x5cpi\x5csqrt{\x5cfrac{4r^3}{4GM\x20+\x20Gm}}$$\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<p\x20class=\x22key-point\x22>关键结论：</p>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<ul\x20style=\x22padding-left:\x2020px;\x20margin:\x205px\x200;\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li>三颗星体共线，中心星体静止，两侧星体绕中心旋转</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li>三者角速度、周期完全相同</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li>外侧星体靠中心星体+另一外侧星体的引力合力提供向心力</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li>高考最常考的三星模型之一</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</ul>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20';break;case'quad-square':_0x2d7816='\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<h3>四星系统（正方形）公式</h3>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22formula-block\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x201.\x20合引力：$$F\x20=\x20G\x5cfrac{m^2}{(\x5csqrt{2}\x20L)^2}\x20+\x202\x5ccdot\x20G\x5cfrac{m^2}{L^2}\x20\x5ccdot\x20\x5ccos45^\x5ccirc\x20=\x20m\x5comega^2\x5cfrac{\x5csqrt{2}\x20L}{2}$$\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22formula-block\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x202.\x20轨道半径：$$r\x20=\x20\x5cfrac{\x5csqrt{2}\x20L}{2}$$\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22formula-block\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x203.\x20周期公式：$$T\x20=\x202\x5cpi\x5csqrt{\x5cfrac{2\x5csqrt{2}\x20L^3}{Gm(4\x20+\x20\x5csqrt{2})}}$$\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<p\x20class=\x22key-point\x22>关键结论：</p>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<ul\x20style=\x22padding-left:\x2020px;\x20margin:\x205px\x200;\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li>四星质量相等，呈正方形分布</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li>绕中心匀速圆周运动</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li>需考虑相邻和对角星体的引力合力</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</ul>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20';break;}physicsInfo['innerHTML']=_0x2d7816,window['MathJax']&&MathJax['typesetPromise']([physicsInfo])['catch'](_0x1b55ed=>console['error']('MathJax渲染失败:',_0x1b55ed));}function updateSpeedDisplay(){const _0x3cdd2b=['慢速','正常','快速'],_0x4fdedc=[-0x2681+-0x502+0x2b83+0.01,0x569*-0x3+-0x10fe*0x1+0x15*0x195+0.02,0x14*0xda+0x2279+-0x5b9*0x9+0.03];speedDisplay['textContent']='当前速度：'+_0x3cdd2b[simulationState['speedLevel']-(0x473+0x10*0x12e+-0x1752)]+'\x20(角速度\x20'+_0x4fdedc[simulationState['speedLevel']-(0x7fe+0x1286+0x269*-0xb)]['toFixed'](-0x2050+0x16*-0x161+0x3ea8)+'\x20rad/帧)',speedBtn['textContent']='调速\x20(×'+simulationState['speedLevel']+')',simulationState['angularSpeed']=_0x4fdedc[simulationState['speedLevel']-(-0x913+-0x1*-0x22d+0x6e7)];}function updateStatus(){const _0x513181={'binary-basic':'双星系统（基础型）','binary-equal':'双星系统（等质量）','triple-triangle':'三星系统（正三角形）','triple-linear':'三星系统（共线型）','quad-square':'四星系统（正方形）'},_0x2f37c4=simulationState['isRunning']?'运行中':'就绪';statusDisplay['textContent']='当前状态：'+_0x2f37c4+'\x20|\x20系统：'+_0x513181[simulationState['systemType']];}function animate(){simulationState['animationId']=requestAnimationFrame(animate),simulationState['isRunning']&&(simulationState['currentAngle']+=simulationState['angularSpeed'],simulationState['currentAngle']>Math['PI']*(-0x3f5*-0x4+-0x9b*-0x1+0x5*-0x349)&&(simulationState['currentAngle']-=Math['PI']*(-0x1*-0xed0+-0x15a*-0x7+-0x1844)),drawFrame());}function drawFrame(){ctx['clearRect'](-0x1*-0x8cb+0x18d5*-0x1+-0x100a*-0x1,0x17*0x17+0x1ca1+0x1*-0x1eb2,canvas['width'],canvas['height']);const {centerX:_0x227d6f,centerY:_0x419e5f,scale:_0x3fadf8,currentAngle:_0x31acd5,systemType:_0x4e55bb}=simulationState;drawGrid();switch(_0x4e55bb){case'binary-basic':drawBinaryBasic(_0x31acd5);break;case'binary-equal':drawBinaryEqual(_0x31acd5);break;case'triple-triangle':drawTripleTriangle(_0x31acd5);break;case'triple-linear':drawTripleLinear(_0x31acd5);break;case'quad-square':drawQuadSquare(_0x31acd5);break;}updateLabels();}function drawGrid(){const {centerX:_0x2bf4ed,centerY:_0x5d9c89,scale:_0x34c9fa}=simulationState;ctx['strokeStyle']='rgba(50,\x2050,\x20100,\x200.3)',ctx['lineWidth']=-0x19da+-0x2440+0x3e1b,ctx['beginPath'](),ctx['moveTo'](-0x94f*0x4+0x142e+-0x2*-0x887,_0x5d9c89),ctx['lineTo'](canvas['width'],_0x5d9c89),ctx['moveTo'](_0x2bf4ed,0x1*0x220d+-0x3*-0x743+-0x37d6),ctx['lineTo'](_0x2bf4ed,canvas['height']),ctx['stroke'](),ctx['setLineDash']([0x1*0x11fb+0x1ac9+0x91*-0x4f,-0xc83*-0x2+-0x3ea+-0x1517]);const _0xc74c6e=Math['min'](_0x2bf4ed,_0x5d9c89)-(-0x18a7*0x1+0x859*0x1+0xc*0x160);for(let _0x49dee8=_0x34c9fa;_0x49dee8<_0xc74c6e;_0x49dee8+=_0x34c9fa){ctx['beginPath'](),ctx['arc'](_0x2bf4ed,_0x5d9c89,_0x49dee8,-0x244d+0xa05+0x1a48,Math['PI']*(-0x1c3f+0xe0c+0xe35*0x1)),ctx['stroke']();}ctx['setLineDash']([]);}function drawStar(_0xf70cc9,_0x3ae659,_0x2cc290,_0x13bf16){ctx['beginPath'](),ctx['arc'](_0xf70cc9,_0x3ae659,_0x2cc290,0x2581*0x1+-0x5*-0x1fe+-0x2f77,Math['PI']*(-0x1ac5+0x4cf*0x2+0x1129)),ctx['fillStyle']=_0x13bf16,ctx['fill'](),ctx['strokeStyle']='rgba(255,\x20255,\x20255,\x200.8)',ctx['lineWidth']=-0x12*-0x1a1+-0x2d*0xb2+-0x1*-0x1f9,ctx['stroke']();}function drawCenter(_0x2555ee,_0x477f2b){ctx['beginPath'](),ctx['arc'](_0x2555ee,_0x477f2b,0x5*-0x593+0x429*-0x3+-0x109*-0x27,0x1fdb+0x1ebb*-0x1+-0x120,Math['PI']*(0xf*0x47+0x400+0x827*-0x1)),ctx['fillStyle']='#ff8a00',ctx['fill'](),ctx['strokeStyle']='white',ctx['lineWidth']=0x2b7*0x8+0x1e3e+-0x11b*0x2f,ctx['stroke']();}function drawOrbit(_0x4ee18d,_0x35abb2,_0x3ede5e){ctx['beginPath'](),ctx['arc'](_0x4ee18d,_0x35abb2,_0x3ede5e,0x13bf+0x3d3+0x1af*-0xe,Math['PI']*(0x265*-0x1+-0x1*0x23a3+-0x2*-0x1305)),ctx['strokeStyle']='rgba(100,\x20150,\x20255,\x200.3)',ctx['lineWidth']=0x17d*-0x11+0x9*0x228+0x5e7,ctx['setLineDash']([0x3af*0x3+0xc57*-0x1+-0x2*-0xa9,0x1f*-0x137+-0x220+0x27cd]),ctx['stroke'](),ctx['setLineDash']([]);}function drawLine(_0x49e4a7,_0x513cdf,_0x37654b,_0x5f8aaa,_0xf8955e){ctx['beginPath'](),ctx['moveTo'](_0x49e4a7,_0x513cdf),ctx['lineTo'](_0x37654b,_0x5f8aaa),ctx['strokeStyle']=_0xf8955e,ctx['lineWidth']=-0x5*-0x361+-0x3cb*0x1+0xd19*-0x1,ctx['stroke']();}function updateLabels(){const {centerX:_0x33a1a1,centerY:_0x2fd69f,scale:_0x38f20b,currentAngle:_0x42c84a,systemType:_0x3a5195}=simulationState;centerLabel['style']['left']=_0x33a1a1+(0xac5*0x1+0x2265+-0x2d20*0x1)+'px',centerLabel['style']['top']=_0x2fd69f+(-0x243b+-0x10d0+-0x6b*-0x7f)+'px';switch(_0x3a5195){case'binary-basic':const _0x4f85f9=_0x33a1a1-simulationState['r1']*_0x38f20b*Math['cos'](_0x42c84a),_0x524727=_0x2fd69f-simulationState['r1']*_0x38f20b*Math['sin'](_0x42c84a),_0x3f89d1=_0x33a1a1+simulationState['r2']*_0x38f20b*Math['cos'](_0x42c84a),_0x1b7aff=_0x2fd69f+simulationState['r2']*_0x38f20b*Math['sin'](_0x42c84a);star1Label['style']['left']=_0x4f85f9+(-0x5d*0x49+-0xe22+-0x28b1*-0x1)+'px',star1Label['style']['top']=_0x524727+(-0x9eb*0x3+-0x304*0x3+-0x26d7*-0x1)+'px',star2Label['style']['left']=_0x3f89d1+(-0x254c+-0x8*-0x39b+-0x1*-0x87e)+'px',star2Label['style']['top']=_0x1b7aff+(-0xa0*-0x2b+0x27*-0xb9+0x159)+'px';break;case'binary-equal':const _0x7daf48=_0x33a1a1-simulationState['r_eq']*_0x38f20b*Math['cos'](_0x42c84a),_0x1f7c41=_0x2fd69f-simulationState['r_eq']*_0x38f20b*Math['sin'](_0x42c84a),_0x255f1f=_0x33a1a1+simulationState['r_eq']*_0x38f20b*Math['cos'](_0x42c84a),_0x1d5e26=_0x2fd69f+simulationState['r_eq']*_0x38f20b*Math['sin'](_0x42c84a);star1Label['style']['left']=_0x7daf48+(0x1d1d+-0x679+-0x169a*0x1)+'px',star1Label['style']['top']=_0x1f7c41+(0x1b58+0xff5*0x1+-0x2b43)+'px',star2Label['style']['left']=_0x255f1f+(-0x139*-0x6+0xfe5+0x1731*-0x1)+'px',star2Label['style']['top']=_0x1d5e26+(0x23b2+-0xd0e*-0x2+-0x10c*0x3b)+'px';break;case'triple-triangle':const _0x316f24=simulationState['tri_side']*_0x38f20b/Math['sqrt'](-0xb7a*-0x1+-0x20bb+0x1544),_0x47f16a=_0x42c84a,_0x2c0315=_0x42c84a+(-0x212c+0x500+0x1c2e)*Math['PI']/(0xe*0x18d+-0x1b6a+0x13*0x4d),_0x311d1f=_0x42c84a+(-0x7a5+0x14d4+0xd2b*-0x1)*Math['PI']/(-0xbe4+-0x116*-0x20+-0x1*0x16d9),_0x21808e=_0x33a1a1+_0x316f24*Math['cos'](_0x47f16a),_0x49bf13=_0x2fd69f+_0x316f24*Math['sin'](_0x47f16a),_0x5a57e2=_0x33a1a1+_0x316f24*Math['cos'](_0x2c0315),_0xac37f7=_0x2fd69f+_0x316f24*Math['sin'](_0x2c0315),_0x40a6b8=_0x33a1a1+_0x316f24*Math['cos'](_0x311d1f),_0x170df2=_0x2fd69f+_0x316f24*Math['sin'](_0x311d1f);star1Label['style']['left']=_0x21808e+(-0x41a+0x1645+-0x1221)+'px',star1Label['style']['top']=_0x49bf13+(0x4*0x3b8+0x1*0x1f4c+-0x2e22)+'px',star2Label['style']['left']=_0x5a57e2+(-0x1144+-0x2563+0x123b*0x3)+'px',star2Label['style']['top']=_0xac37f7+(-0x2290+0x396+-0x2*-0xf82)+'px',star3Label['style']['left']=_0x40a6b8+(-0x2705+-0x1ca9*-0x1+0xa66)+'px',star3Label['style']['top']=_0x170df2+(0x2529*-0x1+-0x2307+-0x483a*-0x1)+'px';break;case'triple-linear':const _0x1c6b27=simulationState['r_linear']*_0x38f20b,_0x18a260=_0x42c84a,_0x3ce30a=_0x33a1a1+_0x1c6b27*Math['cos'](_0x18a260),_0x7a3d22=_0x2fd69f+_0x1c6b27*Math['sin'](_0x18a260),_0x4244df=_0x33a1a1,_0x4c6908=_0x2fd69f,_0x2815d7=_0x33a1a1+_0x1c6b27*Math['cos'](_0x18a260+Math['PI']),_0x2773a1=_0x2fd69f+_0x1c6b27*Math['sin'](_0x18a260+Math['PI']);star1Label['style']['left']=_0x3ce30a+(-0x3d*0x26+-0x185f+-0x1*-0x2177)+'px',star1Label['style']['top']=_0x7a3d22+(0x1200+-0x120d+0x17)+'px',star2Label['style']['left']=_0x4244df+(-0x2171+0x7f8+0x3a5*0x7)+'px',star2Label['style']['top']=_0x4c6908+(0x16e4+0xcef+-0x23c9*0x1)+'px',star3Label['style']['left']=_0x2815d7+(0x1651+0x643+0x1*-0x1c8a)+'px',star3Label['style']['top']=_0x2773a1+(0x1a1b*-0x1+0x2*0xa2b+0x1*0x5cf)+'px';break;case'quad-square':const _0x5afa42=simulationState['square_side']*_0x38f20b/Math['sqrt'](0x323*0x8+-0x28c+0x1*-0x168a),_0x3f5a02=[_0x42c84a,_0x42c84a+Math['PI']/(0x159b*0x1+0x1051*-0x1+-0x68*0xd),_0x42c84a+Math['PI'],_0x42c84a+(0x4f*-0x4c+-0x11*-0x5c+0x115b)*Math['PI']/(-0xc9+0x151e+-0x2b*0x79)],_0x222025=_0x33a1a1+_0x5afa42*Math['cos'](_0x3f5a02[0x101b+-0x1*-0xcbb+-0x1cd6]),_0x4f20a0=_0x2fd69f+_0x5afa42*Math['sin'](_0x3f5a02[-0x2230+-0x1*0x581+0x27b1]),_0x58a67c=_0x33a1a1+_0x5afa42*Math['cos'](_0x3f5a02[-0x11*0x7f+-0x1d37+0x25a7]),_0x46f4a1=_0x2fd69f+_0x5afa42*Math['sin'](_0x3f5a02[0xf2*0x2+-0x1*-0x244d+-0x2630]),_0x3e763e=_0x33a1a1+_0x5afa42*Math['cos'](_0x3f5a02[-0x8d7+-0x1cce+0x25a7]),_0x41c014=_0x2fd69f+_0x5afa42*Math['sin'](_0x3f5a02[-0x1820+-0xc83*-0x3+-0xd67]),_0x54b674=_0x33a1a1+_0x5afa42*Math['cos'](_0x3f5a02[0x7*-0x531+-0x1dd9+-0x9*-0x75b]),_0x55c52c=_0x2fd69f+_0x5afa42*Math['sin'](_0x3f5a02[-0x1b95*-0x1+0x176*-0xc+0x202*-0x5]);star1Label['style']['left']=_0x222025+(-0x1*-0xb78+-0xbed+0x7f)+'px',star1Label['style']['top']=_0x4f20a0+(0x2566+-0x1f*-0x103+-0x44b9)+'px',star2Label['style']['left']=_0x58a67c+(0x4f8+0x15cd+0x1abb*-0x1)+'px',star2Label['style']['top']=_0x46f4a1+(-0x1741*0x1+-0x205c+0x37a7)+'px',star3Label['style']['left']=_0x3e763e+(-0x2651+0x6*0x33b+0x12f9)+'px',star3Label['style']['top']=_0x41c014+(0x1b9b+-0xc*-0x6d+-0x20ad)+'px',star4Label['style']['left']=_0x54b674+(-0x136+0xce6+-0x5d3*0x2)+'px',star4Label['style']['top']=_0x55c52c+(0x269f+0x1*0x20a5+0x9*-0x7ea)+'px';break;}}function drawBinaryBasic(_0x8254ef){const {centerX:_0x2c83b2,centerY:_0x3ea9d8,scale:_0x4315e9,m1:_0xf44faa,m2:_0x336e19,r1:_0x2ca48b,r2:_0x18e7e9}=simulationState,_0x5c19f8=_0x2c83b2-_0x2ca48b*_0x4315e9*Math['cos'](_0x8254ef),_0x557c99=_0x3ea9d8-_0x2ca48b*_0x4315e9*Math['sin'](_0x8254ef),_0x46a134=_0x2c83b2+_0x18e7e9*_0x4315e9*Math['cos'](_0x8254ef),_0x2da54a=_0x3ea9d8+_0x18e7e9*_0x4315e9*Math['sin'](_0x8254ef);drawOrbit(_0x2c83b2,_0x3ea9d8,_0x2ca48b*_0x4315e9),drawOrbit(_0x2c83b2,_0x3ea9d8,_0x18e7e9*_0x4315e9),drawStar(_0x5c19f8,_0x557c99,_0xf44faa*(0x1458+-0xc9f*-0x2+-0x2d8e),'#ff4757'),drawStar(_0x46a134,_0x2da54a,_0x336e19*(-0x2685+-0x95*-0x35+0x7b4),'#2ed573'),drawCenter(_0x2c83b2,_0x3ea9d8),drawLine(_0x5c19f8,_0x557c99,_0x46a134,_0x2da54a,'rgba(255,\x20255,\x20255,\x200.5)');}function drawBinaryEqual(_0x14ad34){const {centerX:_0x29a81b,centerY:_0x27307a,scale:_0x4f0982,m_eq:_0x5e694c,r_eq:_0x546ada}=simulationState,_0x3dbf11=_0x29a81b-_0x546ada*_0x4f0982*Math['cos'](_0x14ad34),_0x370546=_0x27307a-_0x546ada*_0x4f0982*Math['sin'](_0x14ad34),_0x37bf45=_0x29a81b+_0x546ada*_0x4f0982*Math['cos'](_0x14ad34),_0x12cc29=_0x27307a+_0x546ada*_0x4f0982*Math['sin'](_0x14ad34);drawOrbit(_0x29a81b,_0x27307a,_0x546ada*_0x4f0982),drawStar(_0x3dbf11,_0x370546,_0x5e694c*(0x1*-0x171f+-0x71*0x2e+-0x19*-0x1bd),'#ff4757'),drawStar(_0x37bf45,_0x12cc29,_0x5e694c*(0x121+-0x2317*0x1+0x21fe),'#2ed573'),drawCenter(_0x29a81b,_0x27307a),drawLine(_0x3dbf11,_0x370546,_0x37bf45,_0x12cc29,'rgba(255,\x20255,\x20255,\x200.5)');}function drawTripleTriangle(_0x3b0ee0){const {centerX:_0x44a60f,centerY:_0x33f39d,scale:_0x9b9760,m3_tri:_0x137ab0,tri_side:_0x5062a6}=simulationState,_0x264df0=_0x5062a6*_0x9b9760/Math['sqrt'](0x935+-0xf2*0x7+-0x294),_0x48c3d0=_0x3b0ee0,_0x1aaeb7=_0x3b0ee0+(0x304+-0x237b+0xad3*0x3)*Math['PI']/(0x16d1+0xa86+-0x2154),_0x2df25f=_0x3b0ee0+(0x306+-0x54a+0x92*0x4)*Math['PI']/(-0x207*0x2+-0xb*0x23e+0x1cbb),_0x2c5395=_0x44a60f+_0x264df0*Math['cos'](_0x48c3d0),_0x3cf51d=_0x33f39d+_0x264df0*Math['sin'](_0x48c3d0),_0x539c26=_0x44a60f+_0x264df0*Math['cos'](_0x1aaeb7),_0x4327bb=_0x33f39d+_0x264df0*Math['sin'](_0x1aaeb7),_0x33bd7b=_0x44a60f+_0x264df0*Math['cos'](_0x2df25f),_0x34c0d7=_0x33f39d+_0x264df0*Math['sin'](_0x2df25f);drawOrbit(_0x44a60f,_0x33f39d,_0x264df0),drawStar(_0x2c5395,_0x3cf51d,_0x137ab0*(-0x8e9+0xa43*0x3+-0x15d8),'#ff4757'),drawStar(_0x539c26,_0x4327bb,_0x137ab0*(-0x20b1+-0x204a+-0x1*-0x4103),'#2ed573'),drawStar(_0x33bd7b,_0x34c0d7,_0x137ab0*(0x373*0x5+-0x21*0x1c+-0xd9b),'#3797ef'),drawCenter(_0x44a60f,_0x33f39d),drawLine(_0x2c5395,_0x3cf51d,_0x539c26,_0x4327bb,'rgba(255,\x20255,\x20255,\x200.5)'),drawLine(_0x539c26,_0x4327bb,_0x33bd7b,_0x34c0d7,'rgba(255,\x20255,\x20255,\x200.5)'),drawLine(_0x33bd7b,_0x34c0d7,_0x2c5395,_0x3cf51d,'rgba(255,\x20255,\x20255,\x200.5)');}function drawTripleLinear(_0x30fb5a){const {centerX:_0x133170,centerY:_0x4a6776,scale:_0x26e500,m_center:_0x5d15bf,m_side:_0x277a5f,r_linear:_0x5325cc}=simulationState,_0x2eed3f=_0x5325cc*_0x26e500,_0x1c34bf=_0x133170+_0x2eed3f*Math['cos'](_0x30fb5a),_0x2d7b43=_0x4a6776+_0x2eed3f*Math['sin'](_0x30fb5a),_0xfd533a=_0x133170,_0x5e3b4b=_0x4a6776,_0x19fad1=_0x133170+_0x2eed3f*Math['cos'](_0x30fb5a+Math['PI']),_0x3ab22b=_0x4a6776+_0x2eed3f*Math['sin'](_0x30fb5a+Math['PI']);drawOrbit(_0x133170,_0x4a6776,_0x2eed3f),drawStar(_0x1c34bf,_0x2d7b43,_0x277a5f*(-0x2511*-0x1+0x4*-0x5ce+-0xdd1),'#ff4757'),drawStar(_0xfd533a,_0x5e3b4b,_0x5d15bf*(-0x1*-0xff7+0x2fc*0x2+-0x7*0x321),'#2ed573'),drawStar(_0x19fad1,_0x3ab22b,_0x277a5f*(0x171e*0x1+-0x15ac+-0x16a),'#3797ef'),drawCenter(_0x133170,_0x4a6776),drawLine(_0x1c34bf,_0x2d7b43,_0xfd533a,_0x5e3b4b,'rgba(255,\x20255,\x20255,\x200.5)'),drawLine(_0xfd533a,_0x5e3b4b,_0x19fad1,_0x3ab22b,'rgba(255,\x20255,\x20255,\x200.5)');}function drawQuadSquare(_0x3a4d1d){const {centerX:_0x35ee19,centerY:_0x2c090d,scale:_0x371f14,m4_square:_0x438683,square_side:_0x4260d7}=simulationState,_0x30fd0c=_0x4260d7*_0x371f14/Math['sqrt'](-0xd61+-0x240+0xfa3),_0x18ad23=[_0x3a4d1d,_0x3a4d1d+Math['PI']/(0x461+0x255*-0x10+0x9*0x3a9),_0x3a4d1d+Math['PI'],_0x3a4d1d+(-0x64+-0x1*-0x2393+-0x1*0x232c)*Math['PI']/(-0x820+-0x118a+0x19ac)],_0x3b0109=_0x35ee19+_0x30fd0c*Math['cos'](_0x18ad23[0xef*-0x7+0xcdd+-0x87*0xc]),_0x5982ae=_0x2c090d+_0x30fd0c*Math['sin'](_0x18ad23[-0x137f+-0x1*0x10f1+0x2470]),_0x596057=_0x35ee19+_0x30fd0c*Math['cos'](_0x18ad23[0x8*0x455+-0x45*-0x15+0xd7*-0x30]),_0x2d70e6=_0x2c090d+_0x30fd0c*Math['sin'](_0x18ad23[0xd*0xef+-0x1b92+-0x3dc*-0x4]),_0x425ee9=_0x35ee19+_0x30fd0c*Math['cos'](_0x18ad23[0x7dd+0xafd+-0x12d8]),_0x397db2=_0x2c090d+_0x30fd0c*Math['sin'](_0x18ad23[0xb*-0x1+-0x151c+0x1529]),_0x1b94f6=_0x35ee19+_0x30fd0c*Math['cos'](_0x18ad23[-0xc28+0xada+0x151]),_0x1cb2c1=_0x2c090d+_0x30fd0c*Math['sin'](_0x18ad23[0x27*0x49+-0x27*-0x8b+0x13*-0x1b3]);drawOrbit(_0x35ee19,_0x2c090d,_0x30fd0c),drawStar(_0x3b0109,_0x5982ae,_0x438683*(-0x2*0xfa5+-0x19b1+0x2b7*0x15),'#ff4757'),drawStar(_0x596057,_0x2d70e6,_0x438683*(-0x2029+-0xa04*0x3+0x3e3d),'#2ed573'),drawStar(_0x425ee9,_0x397db2,_0x438683*(-0x1a26*0x1+-0x2311+0x3d3f*0x1),'#3797ef'),drawStar(_0x1b94f6,_0x1cb2c1,_0x438683*(-0x2*0x45b+0x15f1+-0xd33),'#ffa502'),drawCenter(_0x35ee19,_0x2c090d),drawLine(_0x3b0109,_0x5982ae,_0x596057,_0x2d70e6,'rgba(255,\x20255,\x20255,\x200.5)'),drawLine(_0x596057,_0x2d70e6,_0x425ee9,_0x397db2,'rgba(255,\x20255,\x20255,\x200.5)'),drawLine(_0x425ee9,_0x397db2,_0x1b94f6,_0x1cb2c1,'rgba(255,\x20255,\x20255,\x200.5)'),drawLine(_0x1b94f6,_0x1cb2c1,_0x3b0109,_0x5982ae,'rgba(255,\x20255,\x20255,\x200.5)');}startBtn['addEventListener']('click',()=>{simulationState['isRunning']=!simulationState['isRunning'],simulationState['isRunning']?(startBtn['textContent']='暂停',animate()):startBtn['textContent']='开始',updateStatus();}),resetBtn['addEventListener']('click',initSimulation),speedBtn['addEventListener']('click',()=>{simulationState['speedLevel']=simulationState['speedLevel']%(0x155f*-0x1+0x20d*-0x1+-0x359*-0x7)+(0xb1*0x2a+-0xae+-0x1c5b),updateSpeedDisplay();}),systemBtns['forEach'](_0xdbf583=>{_0xdbf583['addEventListener']('click',()=>{systemBtns['forEach'](_0x4768dd=>_0x4768dd['classList']['remove']('active')),_0xdbf583['classList']['add']('active'),simulationState['systemType']=_0xdbf583['dataset']['system'],initSimulation();});}),window['addEventListener']('resize',initSimulation),window['addEventListener']('load',initSimulation);
+const canvas = document.getElementById("simulation-canvas");
+const ctx = canvas.getContext("2d");
+
+const startBtn = document.getElementById("start-btn");
+const resetBtn = document.getElementById("reset-btn");
+const speedBtn = document.getElementById("speed-btn");
+const speedDisplay = document.getElementById("speed-display");
+const statusDisplay = document.getElementById("status");
+const physicsInfo = document.getElementById("physics-info");
+const systemBtns = document.querySelectorAll(".system-btn");
+
+const centerLabel = document.getElementById("center-label");
+const star1Label = document.getElementById("star1-label");
+const star2Label = document.getElementById("star2-label");
+const star3Label = document.getElementById("star3-label");
+const star4Label = document.getElementById("star4-label");
+const canvasContainer = document.getElementById("canvas-container");
+
+const simulationState = {
+  systemType: "binary-basic",
+  isRunning: false,
+  currentAngle: 0,
+  animationId: null,
+  centerX: 0,
+  centerY: 0,
+  scale: 50,
+  angularSpeed: 0.02,
+  speedLevel: 1,
+  // 双星（基础型）
+  m1: 2,
+  m2: 1,
+  r1: 2,
+  r2: 4,
+  // 双星（等质量）
+  m_eq: 2,
+  r_eq: 3,
+  // 三星（正三角形）
+  m3_tri: 2,
+  tri_side: 4.5,
+  // 三星（共线型）
+  m_center: 3,
+  m_side: 2,
+  r_linear: 3,
+  // 四星（正方形）
+  m4_square: 1.5,
+  square_side: 3,
+};
+
+const SYSTEM_NAMES = {
+  "binary-basic": "双星系统（基础型）",
+  "binary-equal": "双星系统（等质量）",
+  "triple-triangle": "三星系统（正三角形）",
+  "triple-linear": "三星系统（共线型）",
+  "quad-square": "四星系统（正方形）",
+};
+
+function initCanvas() {
+  const rect = canvasContainer.getBoundingClientRect();
+  canvas.width = rect.width;
+  canvas.height = rect.height;
+  simulationState.centerX = canvas.width / 2;
+  simulationState.centerY = canvas.height / 2;
+}
+
+function initSimulation() {
+  initCanvas();
+  if (simulationState.animationId) {
+    cancelAnimationFrame(simulationState.animationId);
+  }
+
+  simulationState.isRunning = false;
+  simulationState.currentAngle = 0;
+  simulationState.animationId = null;
+  startBtn.textContent = "开始";
+
+  star3Label.style.display = "none";
+  star4Label.style.display = "none";
+
+  switch (simulationState.systemType) {
+    case "triple-triangle":
+    case "triple-linear":
+      star3Label.style.display = "block";
+      break;
+    case "quad-square":
+      star3Label.style.display = "block";
+      star4Label.style.display = "block";
+      break;
+  }
+
+  updatePhysicsInfo(simulationState.systemType);
+  drawFrame();
+  updateStatus();
+  updateSpeedDisplay();
+}
+
+function updatePhysicsInfo(type) {
+  const tpl = document.getElementById(`tpl-${type}`);
+  if (!tpl) return;
+  physicsInfo.replaceChildren(tpl.content.cloneNode(true));
+
+  if (window.MathJax && MathJax.typesetPromise) {
+    MathJax.typesetPromise([physicsInfo]).catch((err) =>
+      console.error("MathJax渲染失败:", err),
+    );
+  }
+}
+
+function updateSpeedDisplay() {
+  const labels = ["慢速", "正常", "快速"];
+  const speeds = [0.01, 0.02, 0.03];
+  const idx = simulationState.speedLevel - 1;
+
+  speedDisplay.textContent = `当前速度：${labels[idx]} (角速度 ${speeds[idx].toFixed(2)} rad/帧)`;
+  speedBtn.textContent = `调速 (×${simulationState.speedLevel})`;
+  simulationState.angularSpeed = speeds[idx];
+}
+
+function updateStatus() {
+  const stateText = simulationState.isRunning ? "运行中" : "就绪";
+  statusDisplay.textContent = `当前状态：${stateText} | 系统：${SYSTEM_NAMES[simulationState.systemType]}`;
+}
+
+function animate() {
+  simulationState.animationId = requestAnimationFrame(animate);
+  if (simulationState.isRunning) {
+    simulationState.currentAngle += simulationState.angularSpeed;
+    if (simulationState.currentAngle > Math.PI * 2) {
+      simulationState.currentAngle -= Math.PI * 2;
+    }
+    drawFrame();
+  }
+}
+
+function drawFrame() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  drawGrid();
+
+  const angle = simulationState.currentAngle;
+  switch (simulationState.systemType) {
+    case "binary-basic":
+      drawBinaryBasic(angle);
+      break;
+    case "binary-equal":
+      drawBinaryEqual(angle);
+      break;
+    case "triple-triangle":
+      drawTripleTriangle(angle);
+      break;
+    case "triple-linear":
+      drawTripleLinear(angle);
+      break;
+    case "quad-square":
+      drawQuadSquare(angle);
+      break;
+  }
+
+  updateLabels();
+}
+
+function drawGrid() {
+  const { centerX, centerY, scale } = simulationState;
+  ctx.strokeStyle = "rgba(50, 50, 100, 0.3)";
+  ctx.lineWidth = 1;
+
+  ctx.beginPath();
+  ctx.moveTo(0, centerY);
+  ctx.lineTo(canvas.width, centerY);
+  ctx.moveTo(centerX, 0);
+  ctx.lineTo(centerX, canvas.height);
+  ctx.stroke();
+
+  ctx.setLineDash([4, 4]);
+  const maxR = Math.min(centerX, centerY) - 20;
+  for (let r = scale; r < maxR; r += scale) {
+    ctx.beginPath();
+    ctx.arc(centerX, centerY, r, 0, Math.PI * 2);
+    ctx.stroke();
+  }
+  ctx.setLineDash([]);
+}
+
+function drawStar(x, y, radius, color) {
+  ctx.beginPath();
+  ctx.arc(x, y, radius, 0, Math.PI * 2);
+  ctx.fillStyle = color;
+  ctx.fill();
+  ctx.strokeStyle = "rgba(255, 255, 255, 0.8)";
+  ctx.lineWidth = 1.5;
+  ctx.stroke();
+}
+
+function drawCenter(x, y) {
+  ctx.beginPath();
+  ctx.arc(x, y, 5, 0, Math.PI * 2);
+  ctx.fillStyle = "#ff8a00";
+  ctx.fill();
+  ctx.strokeStyle = "white";
+  ctx.lineWidth = 1.5;
+  ctx.stroke();
+}
+
+function drawOrbit(x, y, r) {
+  ctx.beginPath();
+  ctx.arc(x, y, r, 0, Math.PI * 2);
+  ctx.strokeStyle = "rgba(100, 150, 255, 0.3)";
+  ctx.lineWidth = 1.5;
+  ctx.setLineDash([5, 5]);
+  ctx.stroke();
+  ctx.setLineDash([]);
+}
+
+function drawLine(x1, y1, x2, y2, color) {
+  ctx.beginPath();
+  ctx.moveTo(x1, y1);
+  ctx.lineTo(x2, y2);
+  ctx.strokeStyle = color;
+  ctx.lineWidth = 1;
+  ctx.stroke();
+}
+
+function setLabelPos(el, x, y, offsetX = 12, offsetY = 12) {
+  el.style.left = `${x + offsetX}px`;
+  el.style.top = `${y + offsetY}px`;
+}
+
+function updateLabels() {
+  const {
+    centerX,
+    centerY,
+    scale,
+    currentAngle: a,
+    systemType,
+  } = simulationState;
+  setLabelPos(centerLabel, centerX, centerY, 10, 10);
+
+  switch (systemType) {
+    case "binary-basic": {
+      const x1 = centerX - simulationState.r1 * scale * Math.cos(a);
+      const y1 = centerY - simulationState.r1 * scale * Math.sin(a);
+      const x2 = centerX + simulationState.r2 * scale * Math.cos(a);
+      const y2 = centerY + simulationState.r2 * scale * Math.sin(a);
+      setLabelPos(star1Label, x1, y1, 10, 10);
+      setLabelPos(star2Label, x2, y2, 10, 10);
+      break;
+    }
+    case "binary-equal": {
+      const x1 = centerX - simulationState.r_eq * scale * Math.cos(a);
+      const y1 = centerY - simulationState.r_eq * scale * Math.sin(a);
+      const x2 = centerX + simulationState.r_eq * scale * Math.cos(a);
+      const y2 = centerY + simulationState.r_eq * scale * Math.sin(a);
+      setLabelPos(star1Label, x1, y1, 10, 10);
+      setLabelPos(star2Label, x2, y2, 10, 10);
+      break;
+    }
+    case "triple-triangle": {
+      const r = (simulationState.tri_side * scale) / Math.sqrt(3);
+      const angles = [a, a + (2 * Math.PI) / 3, a + (4 * Math.PI) / 3];
+      const labels = [star1Label, star2Label, star3Label];
+      angles.forEach((ang, i) => {
+        setLabelPos(
+          labels[i],
+          centerX + r * Math.cos(ang),
+          centerY + r * Math.sin(ang),
+          10,
+          10,
+        );
+      });
+      break;
+    }
+    case "triple-linear": {
+      const r = simulationState.r_linear * scale;
+      setLabelPos(
+        star1Label,
+        centerX + r * Math.cos(a),
+        centerY + r * Math.sin(a),
+        10,
+        10,
+      );
+      setLabelPos(star2Label, centerX, centerY, 10, 10);
+      setLabelPos(
+        star3Label,
+        centerX + r * Math.cos(a + Math.PI),
+        centerY + r * Math.sin(a + Math.PI),
+        10,
+        10,
+      );
+      break;
+    }
+    case "quad-square": {
+      const r = (simulationState.square_side * scale) / Math.sqrt(2);
+      const angles = [a, a + Math.PI / 2, a + Math.PI, a + (3 * Math.PI) / 2];
+      const labels = [star1Label, star2Label, star3Label, star4Label];
+      angles.forEach((ang, i) => {
+        setLabelPos(
+          labels[i],
+          centerX + r * Math.cos(ang),
+          centerY + r * Math.sin(ang),
+          10,
+          10,
+        );
+      });
+      break;
+    }
+  }
+}
+
+function drawBinaryBasic(a) {
+  const { centerX, centerY, scale, m1, m2, r1, r2 } = simulationState;
+  const x1 = centerX - r1 * scale * Math.cos(a);
+  const y1 = centerY - r1 * scale * Math.sin(a);
+  const x2 = centerX + r2 * scale * Math.cos(a);
+  const y2 = centerY + r2 * scale * Math.sin(a);
+
+  drawOrbit(centerX, centerY, r1 * scale);
+  drawOrbit(centerX, centerY, r2 * scale);
+  drawStar(x1, y1, m1 * 8, "#ff4757");
+  drawStar(x2, y2, m2 * 8, "#2ed573");
+  drawCenter(centerX, centerY);
+  drawLine(x1, y1, x2, y2, "rgba(255, 255, 255, 0.5)");
+}
+
+function drawBinaryEqual(a) {
+  const { centerX, centerY, scale, m_eq, r_eq } = simulationState;
+  const x1 = centerX - r_eq * scale * Math.cos(a);
+  const y1 = centerY - r_eq * scale * Math.sin(a);
+  const x2 = centerX + r_eq * scale * Math.cos(a);
+  const y2 = centerY + r_eq * scale * Math.sin(a);
+
+  drawOrbit(centerX, centerY, r_eq * scale);
+  drawStar(x1, y1, m_eq * 8, "#ff4757");
+  drawStar(x2, y2, m_eq * 8, "#2ed573");
+  drawCenter(centerX, centerY);
+  drawLine(x1, y1, x2, y2, "rgba(255, 255, 255, 0.5)");
+}
+
+function drawTripleTriangle(a) {
+  const { centerX, centerY, scale, m3_tri, tri_side } = simulationState;
+  const r = (tri_side * scale) / Math.sqrt(3);
+  const angles = [a, a + (2 * Math.PI) / 3, a + (4 * Math.PI) / 3];
+  const pts = angles.map((ang) => ({
+    x: centerX + r * Math.cos(ang),
+    y: centerY + r * Math.sin(ang),
+  }));
+
+  drawOrbit(centerX, centerY, r);
+  drawStar(pts[0].x, pts[0].y, m3_tri * 8, "#ff4757");
+  drawStar(pts[1].x, pts[1].y, m3_tri * 8, "#2ed573");
+  drawStar(pts[2].x, pts[2].y, m3_tri * 8, "#3797ef");
+  drawCenter(centerX, centerY);
+  drawLine(pts[0].x, pts[0].y, pts[1].x, pts[1].y, "rgba(255, 255, 255, 0.5)");
+  drawLine(pts[1].x, pts[1].y, pts[2].x, pts[2].y, "rgba(255, 255, 255, 0.5)");
+  drawLine(pts[2].x, pts[2].y, pts[0].x, pts[0].y, "rgba(255, 255, 255, 0.5)");
+}
+
+function drawTripleLinear(a) {
+  const { centerX, centerY, scale, m_center, m_side, r_linear } =
+    simulationState;
+  const r = r_linear * scale;
+  const x1 = centerX + r * Math.cos(a);
+  const y1 = centerY + r * Math.sin(a);
+  const x3 = centerX + r * Math.cos(a + Math.PI);
+  const y3 = centerY + r * Math.sin(a + Math.PI);
+
+  drawOrbit(centerX, centerY, r);
+  drawStar(x1, y1, m_side * 8, "#ff4757");
+  drawStar(centerX, centerY, m_center * 8, "#2ed573");
+  drawStar(x3, y3, m_side * 8, "#3797ef");
+  drawCenter(centerX, centerY);
+  drawLine(x1, y1, centerX, centerY, "rgba(255, 255, 255, 0.5)");
+  drawLine(centerX, centerY, x3, y3, "rgba(255, 255, 255, 0.5)");
+}
+
+function drawQuadSquare(a) {
+  const { centerX, centerY, scale, m4_square, square_side } = simulationState;
+  const r = (square_side * scale) / Math.sqrt(2);
+  const angles = [a, a + Math.PI / 2, a + Math.PI, a + (3 * Math.PI) / 2];
+  const pts = angles.map((ang) => ({
+    x: centerX + r * Math.cos(ang),
+    y: centerY + r * Math.sin(ang),
+  }));
+  const colors = ["#ff4757", "#2ed573", "#3797ef", "#ffa502"];
+
+  drawOrbit(centerX, centerY, r);
+  pts.forEach((p, i) => drawStar(p.x, p.y, m4_square * 8, colors[i]));
+  drawCenter(centerX, centerY);
+  for (let i = 0; i < 4; i++) {
+    const next = pts[(i + 1) % 4];
+    drawLine(pts[i].x, pts[i].y, next.x, next.y, "rgba(255, 255, 255, 0.5)");
+  }
+}
+
+startBtn.addEventListener("click", () => {
+  simulationState.isRunning = !simulationState.isRunning;
+  if (simulationState.isRunning) {
+    startBtn.textContent = "暂停";
+    animate();
+  } else {
+    startBtn.textContent = "开始";
+  }
+  updateStatus();
+});
+
+resetBtn.addEventListener("click", initSimulation);
+
+speedBtn.addEventListener("click", () => {
+  simulationState.speedLevel = (simulationState.speedLevel % 3) + 1;
+  updateSpeedDisplay();
+});
+
+systemBtns.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    systemBtns.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    simulationState.systemType = btn.dataset.system;
+    initSimulation();
+  });
+});
+
+window.addEventListener("resize", initSimulation);
+window.addEventListener("load", initSimulation);

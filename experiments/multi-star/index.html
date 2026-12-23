@@ -1,9 +1,225 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="content-type" />
+    <!--tp:⁡‍⁤‍⁡⁣⁠​-->
+    <script src="../../assets/js/experiment-ui.js"></script>
+    <meta charset="utf-8" />
+    <meta content="noindex,follow" name="robots" />
+    <title>高中物理 - 多星问题动画演示（全类型）</title>
+    <script src="../../assets/vendor/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <meta
+      content="QQABLYY4hwiwgJYACIwrAUUYCgqYkJCxJAgExVAVOARCCQNIFAA="
+      name="signature"
+    />
+    <link rel="stylesheet" href="index-attributes.css" />
+  </head>
+  <body>
+    <header>
+      <h1>高中物理 - 多星问题动画演示（全类型）</h1>
+      <p class="subtitle">天体运动 | 万有引力定律 | 高中物理核心考点</p>
+      <img
+        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAmCAIAAABVkBxPAAAAnElEQVR42u2U2w6AMAhD+/8fDcZk8QIt7MEXE4hZ3KanDKrwM+wx0mm4v6Yx4H1kVoauFbz36GhiJXMXzoUmzdTS8Xl2WZCmU1UQTMS1holnblxbF/U+cQJ0s+rCcT10/dpZ9NDZutgmnEwubJzOO9a9hZSFs+9ps6bLKCagbX+iJPYMXPwmSGercnSOizb+MgY3uMENbnCD+zfuAHe8iCvldrHuAAAAAElFTkSuQmCC"
+        class="physim-inline-1"
+      />
+    </header>
+    <main>
+      <div class="left-panel">
+        <div class="simulation-info-bar">
+          <div class="status-display simulation-status" id="status">
+            当前状态：就绪 | 系统：双星系统（基础型）
+          </div>
+          <div class="speed-display simulation-speed" id="speed-display">
+            当前速度：正常 (角速度 0.02 rad/帧)
+          </div>
+        </div>
+        <div id="canvas-container">
+          <canvas id="simulation-canvas"></canvas>
+          <div class="center-label" id="center-label">质心 O</div>
+          <div class="star-label" id="star1-label">m₁</div>
+          <div class="star-label" id="star2-label">m₂</div>
+          <div class="star-label" id="star3-label">m₃</div>
+          <div class="star-label" id="star4-label">m₄</div>
+        </div>
+        <div class="legend">
+          <div class="legend-item">
+            <div class="legend-dot dot1"></div>
+            <span>星体1 (m₁)</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot dot2"></div>
+            <span>星体2 (m₂)</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot dot3"></div>
+            <span>星体3 (m₃)</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot dot4"></div>
+            <span>星体4 (m₄)</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot dot-center"></div>
+            <span>质心/圆心 (O)</span>
+          </div>
+        </div>
+      </div>
+      <div class="middle-panel">
+        <h3 class="panel-title">核心公式与考点解析</h3>
+        <div class="physics-info" id="physics-info">
+          <h3>双星系统（基础型）核心公式</h3>
+          <div class="formula-block">1. 向心力相等：m₁ω²r₁ = m₂ω²r₂</div>
+          <div class="formula-block">
+            2. 轨道半径比：$$\frac{r_1}{r_2} = \frac{m_2}{m_1}$$
+          </div>
+          <div class="formula-block">
+            3. 周期公式：$$T = 2\pi\sqrt{\frac{L^3}{G(m_1+m_2)}}$$
+          </div>
+          <p class="key-point">关键结论：</p>
+          <ul class="physim-inline-2">
+            <li>双星角速度、周期相同</li>
+            <li>轨道半径与质量成反比</li>
+            <li>向心力由相互万有引力提供</li>
+          </ul>
+        </div>
+      </div>
+      <div class="right-panel">
+        <h3 class="panel-title">选择多星系统类型</h3>
+        <div class="system-selector">
+          <button class="system-btn active" data-system="binary-basic">
+            1. 双星系统（基础型）
+          </button>
+          <button class="system-btn" data-system="binary-equal">
+            2. 双星系统（等质量）
+          </button>
+          <button class="system-btn" data-system="triple-triangle">
+            3. 三星系统（正三角形）
+          </button>
+          <button class="system-btn" data-system="triple-linear">
+            4. 三星系统（共线型）
+          </button>
+          <button class="system-btn" data-system="quad-square">
+            5. 四星系统（正方形）
+          </button>
+        </div>
+        <div class="control-group">
+          <h3 class="panel-title">控制操作</h3>
+          <div class="btn-group">
+            <button class="control-btn" id="start-btn">开始/暂停</button>
+            <button class="control-btn" id="reset-btn">重置</button>
+            <button class="control-btn" id="speed-btn">调速 (×1)</button>
+          </div>
+        </div>
+      </div>
+    </main>
 
-<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
-<head><!--tp:⁡‍⁤‍⁡⁣⁠​--><script src="../../assets/js/experiment-ui.js"></script>
-<meta charset="utf-8"/><meta content="noindex,follow" name="robots"/><title>高中物理 - 多星问题动画演示（全类型）</title><script src="../../assets/vendor/js/vendor/cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script><link rel="stylesheet" href="style.css"><meta content="QQABLYY4hwiwgJYACIwrAUUYCgqYkJCxJAgExVAVOARCCQNIFAA=" name="signature"/><link rel="stylesheet" href="index-attributes.css">
-</head><body><header><h1>高中物理 - 多星问题动画演示（全类型）</h1><p class="subtitle">天体运动 | 万有引力定律 | 高中物理核心考点</p><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAmCAIAAABVkBxPAAAAnElEQVR42u2U2w6AMAhD+/8fDcZk8QIt7MEXE4hZ3KanDKrwM+wx0mm4v6Yx4H1kVoauFbz36GhiJXMXzoUmzdTS8Xl2WZCmU1UQTMS1holnblxbF/U+cQJ0s+rCcT10/dpZ9NDZutgmnEwubJzOO9a9hZSFs+9ps6bLKCagbX+iJPYMXPwmSGercnSOizb+MgY3uMENbnCD+zfuAHe8iCvldrHuAAAAAElFTkSuQmCC" class="physim-inline-1"/></header><main><div class="left-panel"><div class="simulation-info-bar"><div class="status-display simulation-status" id="status">当前状态：就绪 | 系统：双星系统（基础型）</div><div class="speed-display simulation-speed" id="speed-display">当前速度：正常 (角速度 0.02 rad/帧)</div></div><div id="canvas-container"><canvas id="simulation-canvas"></canvas><div class="center-label" id="center-label">质心 O</div><div class="star-label" id="star1-label">m₁</div><div class="star-label" id="star2-label">m₂</div><div class="star-label" id="star3-label">m₃</div><div class="star-label" id="star4-label">m₄</div></div><div class="legend"><div class="legend-item"><div class="legend-dot dot1"></div><span>星体1 (m₁)</span></div><div class="legend-item"><div class="legend-dot dot2"></div><span>星体2 (m₂)</span></div><div class="legend-item"><div class="legend-dot dot3"></div><span>星体3 (m₃)</span></div><div class="legend-item"><div class="legend-dot dot4"></div><span>星体4 (m₄)</span></div><div class="legend-item"><div class="legend-dot dot-center"></div><span>质心/圆心 (O)</span></div></div></div><div class="middle-panel"><h3 class="panel-title">核心公式与考点解析</h3><div class="physics-info" id="physics-info"><h3>双星系统（基础型）核心公式</h3><div class="formula-block">1. 向心力相等：m₁ω²r₁ = m₂ω²r₂</div><div class="formula-block">2. 轨道半径比：$$\frac{r_1}{r_2} = \frac{m_2}{m_1}$$</div><div class="formula-block">3. 周期公式：$$T = 2\pi\sqrt{\frac{L^3}{G(m_1+m_2)}}$$</div><p class="key-point">关键结论：</p><ul class="physim-inline-2"><li>双星角速度、周期相同</li><li>轨道半径与质量成反比</li><li>向心力由相互万有引力提供</li></ul></div></div><div class="right-panel"><h3 class="panel-title">选择多星系统类型</h3><div class="system-selector"><button class="system-btn active" data-system="binary-basic">1. 双星系统（基础型）</button> <button class="system-btn" data-system="binary-equal">2. 双星系统（等质量）</button> <button class="system-btn" data-system="triple-triangle">3. 三星系统（正三角形）</button> <button class="system-btn" data-system="triple-linear">4. 三星系统（共线型）</button> <button class="system-btn" data-system="quad-square">5. 四星系统（正方形）</button></div><div class="control-group"><h3 class="panel-title">控制操作</h3><div class="btn-group"><button class="control-btn" id="start-btn">开始/暂停</button> <button class="control-btn" id="reset-btn">重置</button> <button class="control-btn" id="speed-btn">调速 (×1)</button></div></div></div></main><script src="index-inline-1.js"></script><button id="tp-fs-btn" title="\u5168\u5c4f"><svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"></path></svg></button></body>
+    <!-- 公式与考点解析模板（与 JS 分离） -->
+    <template id="tpl-binary-basic">
+      <h3>双星系统（基础型）核心公式</h3>
+      <div class="formula-block">1. 向心力相等：m₁ω²r₁ = m₂ω²r₂</div>
+      <div class="formula-block">
+        2. 轨道半径比：$$\frac{r_1}{r_2} = \frac{m_2}{m_1}$$
+      </div>
+      <div class="formula-block">
+        3. 周期公式：$$T = 2\pi\sqrt{\frac{L^3}{G(m_1+m_2)}}$$
+      </div>
+      <p class="key-point">关键结论：</p>
+      <ul class="physim-inline-2">
+        <li>双星角速度、周期相同</li>
+        <li>轨道半径与质量成反比</li>
+        <li>向心力由相互万有引力提供</li>
+      </ul>
+    </template>
 
+    <template id="tpl-binary-equal">
+      <h3>双星系统（等质量）核心公式</h3>
+      <div class="formula-block">
+        1. 轨道半径相等：$$r_1 = r_2 = \frac{L}{2}$$
+      </div>
+      <div class="formula-block">
+        2. 向心力：$$G\frac{m^2}{L^2} = m\omega^2\frac{L}{2}$$
+      </div>
+      <div class="formula-block">
+        3. 周期公式：$$T = 2\pi\sqrt{\frac{L^3}{2Gm}}$$
+      </div>
+      <p class="key-point">关键结论：</p>
+      <ul class="physim-inline-2">
+        <li>两星质量相等，质心在连线中点</li>
+        <li>轨道半径相等，线速度大小相等</li>
+        <li>高考常考的简化模型</li>
+      </ul>
+    </template>
+
+    <template id="tpl-triple-triangle">
+      <h3>三星系统（正三角形）公式</h3>
+      <div class="formula-block">
+        1. 合引力：$$F = 2G\frac{m^2}{L^2} \cdot \cos30^\circ = m\omega^2r$$
+      </div>
+      <div class="formula-block">2. 轨道半径：$$r = \frac{L}{\sqrt{3}}$$</div>
+      <div class="formula-block">
+        3. 周期公式：$$T = 2\pi\sqrt{\frac{L^3}{3Gm}}$$
+      </div>
+      <p class="key-point">关键结论：</p>
+      <ul class="physim-inline-2">
+        <li>三星体质量相等，呈正三角形</li>
+        <li>绕中心匀速圆周运动</li>
+        <li>合引力提供向心力</li>
+      </ul>
+    </template>
+
+    <template id="tpl-triple-linear">
+      <h3>三星系统（共线型）核心公式</h3>
+      <div class="formula-block">
+        1. 中心星体受力平衡：$$G\frac{Mm}{r^2} = G\frac{Mm}{r^2}$$ (合力为0)
+      </div>
+      <div class="formula-block">
+        2. 外侧星体向心力：$$G\frac{Mm}{r^2} + G\frac{mm}{(2r)^2} = m\omega^2r$$
+      </div>
+      <div class="formula-block">
+        3. 周期公式：$$T = 2\pi\sqrt{\frac{4r^3}{4GM + Gm}}$$
+      </div>
+      <p class="key-point">关键结论：</p>
+      <ul class="physim-inline-2">
+        <li>三颗星体共线，中心星体静止，两侧星体绕中心旋转</li>
+        <li>三者角速度、周期完全相同</li>
+        <li>外侧星体靠中心星体+另一外侧星体的引力合力提供向心力</li>
+        <li>高考最常考的三星模型之一</li>
+      </ul>
+    </template>
+
+    <template id="tpl-quad-square">
+      <h3>四星系统（正方形）公式</h3>
+      <div class="formula-block">
+        1. 合引力：$$F = G\frac{m^2}{(\sqrt{2} L)^2} + 2 \cdot G\frac{m^2}{L^2}
+        \cdot \cos45^\circ = m\omega^2\frac{\sqrt{2} L}{2}$$
+      </div>
+      <div class="formula-block">2. 轨道半径：$$r = \frac{\sqrt{2} L}{2}$$</div>
+      <div class="formula-block">
+        3. 周期公式：$$T = 2\pi\sqrt{\frac{2\sqrt{2} L^3}{Gm(4 + \sqrt{2})}}$$
+      </div>
+      <p class="key-point">关键结论：</p>
+      <ul class="physim-inline-2">
+        <li>四星质量相等，呈正方形分布</li>
+        <li>绕中心匀速圆周运动</li>
+        <li>需考虑相邻和对角星体的引力合力</li>
+      </ul>
+    </template>
+
+    <script src="index-inline-1.js"></script>
+    <button id="tp-fs-btn" title="\u5168\u5c4f">
+      <svg
+        fill="none"
+        height="18"
+        stroke="currentColor"
+        stroke-width="2"
+        viewbox="0 0 24 24"
+        width="18"
+      >
+        <path
+          d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"
+        ></path>
+      </svg>
+    </button>
+  </body>
 </html>

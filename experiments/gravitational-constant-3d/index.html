@@ -1,13 +1,308 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-
-<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
-<head><!--tp:⁡‍⁤‍⁡⁣⁠​--><script src="../../assets/js/experiment-ui.js"></script>
-<meta charset="utf-8"/><meta content="noindex,follow" name="robots"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>引力常量测量 3D 虚拟仿真</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="index-attributes.css">
-</head><body>
-<script src="../../assets/vendor/js/vendor/physim-filemode/three-r160.global.js"></script>
-<script src="../../assets/vendor/js/vendor/physim-filemode/OrbitControls.global.js"></script>
-<script src="../../assets/vendor/js/vendor/physim-filemode/CSS2DRenderer.global.js"></script>
-<main class="lab"><header class="hero"><div><p class="eyebrow">Cavendish Balance 3D</p><h1>引力常量测量 3D 实验</h1><p class="intro">用卡文迪许扭秤理解万有引力常量的测量。大铅球吸引横杆两端的小球产生微弱力矩，细丝被扭转后产生回复力矩；当扭秤达到平衡，就可以由偏转角反推引力常量 G。</p></div><aside aria-label="渲染引擎说明" class="engine-card"><span>3D Physics Rendering Engine</span> <strong>Three.js + 扭摆数值模型</strong> <span>拖动旋转 · 滚轮缩放 · 触屏双指缩放</span></aside></header><section aria-label="引力常量测量仿真交互区" class="stage"><div class="stage-head"><div><p class="eyebrow">Torsion Balance</p><h2>扭秤、引力力矩与光点读数</h2></div><div class="status-pill" id="statusText">等待测量</div></div><canvas aria-label="引力常量测量 3D 物理渲染画布" class="scene-canvas" id="sceneCanvas"></canvas><div aria-hidden="true" class="scene-legend"><span>大球吸引小球，产生同向力矩</span> <span>细丝扭转，提供回复力矩</span> <span>光点位移放大微小角度</span></div><section aria-label="实验读数" class="dashboard stage-data-panel"><article class="readout"><p class="eyebrow">Live Data</p><h2>实时读数</h2><div class="readout-grid"><div class="metric"><small>单侧引力 F</small> <strong id="forceValue">1.07×10⁻⁸ N</strong> <em data-tex="F=\frac{GMm}{r^2}"></em></div><div class="metric"><small>引力力矩 τ</small> <strong id="torqueValue">2.57×10⁻⁹ N·m</strong> <em data-tex="\tau_g=2FL"></em></div><div class="metric"><small>平衡角 θ₀</small> <strong id="thetaEqValue">0.736°</strong> <em data-tex="\kappa\theta_0=\tau_g"></em></div><div class="metric"><small>当前偏角 θ</small> <strong id="thetaValue">0.000°</strong> <em>扭秤正在趋向平衡</em></div><div class="metric"><small>光点位移 s</small> <strong id="spotValue">0.0 cm</strong> <em data-tex="s\approx 2D\theta"></em></div><div class="metric"><small>本次反推 G</small> <strong id="measuredValue">--</strong> <em>点击“记录读数”生成</em></div></div></article><article class="chart-card"><h3>扭秤偏角随时间变化</h3><p>曲线显示 θ 随时间趋向平衡角。</p><div class="chart-wrap"><canvas aria-label="偏角随时间变化图像" class="chart-canvas" id="thetaChart"></canvas></div></article><article class="chart-card"><h3>光点位移随时间变化</h3><p>光点位移由平面镜反射放大得到。</p><div class="chart-wrap"><canvas aria-label="光点位移随时间变化图像" class="chart-canvas" id="spotChart"></canvas></div></article></section><aside aria-label="实验控制" class="controls"><div><p class="eyebrow">Controls</p><h2>实验参数</h2></div><label class="control-group"><span class="control-row"><span>大球质量 M</span> <span class="control-value" id="bigMassValue">8.0 kg</span> </span><input aria-label="大球质量" id="bigMassSlider" max="20" min="2" step="0.2" type="range" value="8"/></label> <label class="control-group"><span class="control-row"><span>小球质量 m</span> <span class="control-value" id="smallMassValue">50 g</span> </span><input aria-label="小球质量" id="smallMassSlider" max="200" min="20" step="5" type="range" value="50"/></label> <label class="control-group"><span class="control-row"><span>球心距离 r</span> <span class="control-value" id="distanceValue">5.0 cm</span> </span><input aria-label="球心距离" id="distanceSlider" max="12" min="3.5" step="0.1" type="range" value="5"/></label> <label class="control-group"><span class="control-row"><span>横杆半长 L</span> <span class="control-value" id="armValue">12.0 cm</span> </span><input aria-label="横杆半长" id="armSlider" max="18" min="8" step="0.2" type="range" value="12"/></label> <label class="control-group"><span class="control-row"><span>扭转系数 κ</span> <span class="control-value" id="kappaValue">2.00×10⁻⁷ N·m/rad</span> </span><input aria-label="扭转系数" id="kappaSlider" max="6" min="0.8" step="0.05" type="range" value="2"/></label> <label class="control-group"><span class="control-row"><span>阻尼</span> <span class="control-value" id="dampingValue">0.38</span> </span><input aria-label="阻尼" id="dampingSlider" max="0.9" min="0.06" step="0.02" type="range" value="0.38"/></label> <label class="control-group"><span class="control-row"><span>读数误差</span> <span class="control-value" id="noiseValue">1.0%</span> </span><input aria-label="读数误差" id="noiseSlider" max="5" min="0" step="0.1" type="range" value="1"/></label><div class="button-row"><button class="primary-button" id="runButton" type="button">开始测量</button> <button class="ghost-button" id="swapButton" type="button">换向大球</button></div><div class="button-row"><button class="ghost-button" id="readButton" type="button">记录读数</button> <button class="ghost-button" id="resetButton" type="button">复位</button></div><div class="toggle-row"><label><input checked="checked" id="forceToggle" type="checkbox"/>显示引力</label> <label><input checked="checked" id="laserToggle" type="checkbox"/>显示光点</label></div><div class="hint">画面中角度、光点位移和扭摆过程做了课堂可视化处理；数值区仍按实际扭秤公式计算。</div></aside></section><section aria-label="理论分析与学习任务" class="analysis-grid"><article class="theory"><p class="eyebrow">Physics Model</p><h2>测量原理</h2><p>卡文迪许扭秤把极其微弱的万有引力转化为可测的扭转角。两端小球受到附近大球的吸引，两个力对悬丝产生同向力矩；细丝扭转后产生回复力矩。平衡时两种力矩大小相等。</p><div class="formula-list"><div class="formula"><span data-block="true" data-tex="F=\frac{GMm}{r^2}"></span> <span>大球和小球之间的万有引力，r 是球心距离。</span></div><div class="formula"><span data-block="true" data-tex="\tau_g=2FL,\quad \tau_\kappa=\kappa\theta"></span> <span>两端小球产生总引力力矩，扭丝产生回复力矩。</span></div><div class="formula"><span data-block="true" data-tex="G=\frac{\kappa\theta r^2}{2MmL}"></span> <span>测出平衡偏角后，可以反推万有引力常量 G。</span></div></div></article><article class="task-card"><p class="eyebrow">Study Tasks</p><h2>交互学习任务</h2><ul class="task-list"><li>保持其他参数不变，增大大球质量 M，观察平衡角和光点位移如何变化。</li><li>调大球心距离 r，比较偏角变化是否符合平方反比关系。</li><li>点击“换向大球”，观察扭秤从一个平衡位置过渡到另一个平衡位置。</li><li>调高读数误差并多次记录读数，思考为什么真实实验需要多次测量取平均。</li></ul></article></section></main><script src="index-inline-1.js"></script><button id="tp-fs-btn" title="\u5168\u5c4f"><svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"></path></svg></button></body>
-
+  <meta content="text/html;charset=utf-8" http-equiv="content-type" />
+  <head>
+    <!--tp:⁡‍⁤‍⁡⁣⁠​-->
+    <script src="../../assets/js/experiment-ui.js"></script>
+    <meta charset="utf-8" />
+    <meta content="noindex,follow" name="robots" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>引力常量测量 3D 虚拟仿真</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="index-attributes.css" />
+  </head>
+  <body>
+    <script src="../../assets/vendor/js/vendor/physim-filemode/three-r160.global.js"></script>
+    <script src="../../assets/vendor/js/vendor/physim-filemode/OrbitControls.global.js"></script>
+    <script src="../../assets/vendor/js/vendor/physim-filemode/CSS2DRenderer.global.js"></script>
+    <main class="lab">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Cavendish Balance 3D</p>
+          <h1>引力常量测量 3D 实验</h1>
+          <p class="intro">
+            用卡文迪许扭秤理解万有引力常量的测量。大铅球吸引横杆两端的小球产生微弱力矩，细丝被扭转后产生回复力矩；当扭秤达到平衡，就可以由偏转角反推引力常量
+            G。
+          </p>
+        </div>
+        <aside aria-label="渲染引擎说明" class="engine-card">
+          <span>3D Physics Rendering Engine</span>
+          <strong>Three.js + 扭摆数值模型</strong>
+          <span>拖动旋转 · 滚轮缩放 · 触屏双指缩放</span>
+        </aside>
+      </header>
+      <section aria-label="引力常量测量仿真交互区" class="stage">
+        <div class="stage-head">
+          <div>
+            <p class="eyebrow">Torsion Balance</p>
+            <h2>扭秤、引力力矩与光点读数</h2>
+          </div>
+          <div class="status-pill" id="statusText">等待测量</div>
+        </div>
+        <canvas
+          aria-label="引力常量测量 3D 物理渲染画布"
+          class="scene-canvas"
+          id="sceneCanvas"
+        ></canvas>
+        <div aria-hidden="true" class="scene-legend">
+          <span>大球吸引小球，产生同向力矩</span>
+          <span>细丝扭转，提供回复力矩</span> <span>光点位移放大微小角度</span>
+        </div>
+        <section aria-label="实验读数" class="dashboard stage-data-panel">
+          <article class="readout">
+            <p class="eyebrow">Live Data</p>
+            <h2>实时读数</h2>
+            <div class="readout-grid">
+              <div class="metric">
+                <small>单侧引力 F</small>
+                <strong id="forceValue">1.07×10⁻⁸ N</strong>
+                <em data-tex="F=\frac{GMm}{r^2}"></em>
+              </div>
+              <div class="metric">
+                <small>引力力矩 τ</small>
+                <strong id="torqueValue">2.57×10⁻⁹ N·m</strong>
+                <em data-tex="\tau_g=2FL"></em>
+              </div>
+              <div class="metric">
+                <small>平衡角 θ₀</small>
+                <strong id="thetaEqValue">0.736°</strong>
+                <em data-tex="\kappa\theta_0=\tau_g"></em>
+              </div>
+              <div class="metric">
+                <small>当前偏角 θ</small>
+                <strong id="thetaValue">0.000°</strong>
+                <em>扭秤正在趋向平衡</em>
+              </div>
+              <div class="metric">
+                <small>光点位移 s</small> <strong id="spotValue">0.0 cm</strong>
+                <em data-tex="s\approx 2D\theta"></em>
+              </div>
+              <div class="metric">
+                <small>本次反推 G</small> <strong id="measuredValue">--</strong>
+                <em>点击“记录读数”生成</em>
+              </div>
+            </div>
+          </article>
+          <article class="chart-card">
+            <h3>扭秤偏角随时间变化</h3>
+            <p>曲线显示 θ 随时间趋向平衡角。</p>
+            <div class="chart-wrap">
+              <canvas
+                aria-label="偏角随时间变化图像"
+                class="chart-canvas"
+                id="thetaChart"
+              ></canvas>
+            </div>
+          </article>
+          <article class="chart-card">
+            <h3>光点位移随时间变化</h3>
+            <p>光点位移由平面镜反射放大得到。</p>
+            <div class="chart-wrap">
+              <canvas
+                aria-label="光点位移随时间变化图像"
+                class="chart-canvas"
+                id="spotChart"
+              ></canvas>
+            </div>
+          </article>
+        </section>
+        <aside aria-label="实验控制" class="controls">
+          <div>
+            <p class="eyebrow">Controls</p>
+            <h2>实验参数</h2>
+          </div>
+          <label class="control-group"
+            ><span class="control-row"
+              ><span>大球质量 M</span>
+              <span class="control-value" id="bigMassValue">8.0 kg</span> </span
+            ><input
+              aria-label="大球质量"
+              id="bigMassSlider"
+              max="20"
+              min="2"
+              step="0.2"
+              type="range"
+              value="8"
+          /></label>
+          <label class="control-group"
+            ><span class="control-row"
+              ><span>小球质量 m</span>
+              <span class="control-value" id="smallMassValue">50 g</span> </span
+            ><input
+              aria-label="小球质量"
+              id="smallMassSlider"
+              max="200"
+              min="20"
+              step="5"
+              type="range"
+              value="50"
+          /></label>
+          <label class="control-group"
+            ><span class="control-row"
+              ><span>球心距离 r</span>
+              <span class="control-value" id="distanceValue"
+                >5.0 cm</span
+              > </span
+            ><input
+              aria-label="球心距离"
+              id="distanceSlider"
+              max="12"
+              min="3.5"
+              step="0.1"
+              type="range"
+              value="5"
+          /></label>
+          <label class="control-group"
+            ><span class="control-row"
+              ><span>横杆半长 L</span>
+              <span class="control-value" id="armValue">12.0 cm</span> </span
+            ><input
+              aria-label="横杆半长"
+              id="armSlider"
+              max="18"
+              min="8"
+              step="0.2"
+              type="range"
+              value="12"
+          /></label>
+          <label class="control-group"
+            ><span class="control-row"
+              ><span>扭转系数 κ</span>
+              <span class="control-value" id="kappaValue"
+                >2.00×10⁻⁷ N·m/rad</span
+              > </span
+            ><input
+              aria-label="扭转系数"
+              id="kappaSlider"
+              max="6"
+              min="0.8"
+              step="0.05"
+              type="range"
+              value="2"
+          /></label>
+          <label class="control-group"
+            ><span class="control-row"
+              ><span>阻尼</span>
+              <span class="control-value" id="dampingValue">0.38</span> </span
+            ><input
+              aria-label="阻尼"
+              id="dampingSlider"
+              max="0.9"
+              min="0.06"
+              step="0.02"
+              type="range"
+              value="0.38"
+          /></label>
+          <label class="control-group"
+            ><span class="control-row"
+              ><span>读数误差</span>
+              <span class="control-value" id="noiseValue">1.0%</span> </span
+            ><input
+              aria-label="读数误差"
+              id="noiseSlider"
+              max="5"
+              min="0"
+              step="0.1"
+              type="range"
+              value="1"
+          /></label>
+          <div class="button-row">
+            <button class="primary-button" id="runButton" type="button">
+              开始测量
+            </button>
+            <button class="ghost-button" id="swapButton" type="button">
+              换向大球
+            </button>
+          </div>
+          <div class="button-row">
+            <button class="ghost-button" id="readButton" type="button">
+              记录读数
+            </button>
+            <button class="ghost-button" id="resetButton" type="button">
+              复位
+            </button>
+          </div>
+          <div class="toggle-row">
+            <label
+              ><input
+                checked="checked"
+                id="forceToggle"
+                type="checkbox"
+              />显示引力</label
+            >
+            <label
+              ><input
+                checked="checked"
+                id="laserToggle"
+                type="checkbox"
+              />显示光点</label
+            >
+          </div>
+          <div class="hint">
+            画面中角度、光点位移和扭摆过程做了课堂可视化处理；数值区仍按实际扭秤公式计算。
+          </div>
+        </aside>
+      </section>
+      <section aria-label="理论分析与学习任务" class="analysis-grid">
+        <article class="theory">
+          <p class="eyebrow">Physics Model</p>
+          <h2>测量原理</h2>
+          <p>
+            卡文迪许扭秤把极其微弱的万有引力转化为可测的扭转角。两端小球受到附近大球的吸引，两个力对悬丝产生同向力矩；细丝扭转后产生回复力矩。平衡时两种力矩大小相等。
+          </p>
+          <div class="formula-list">
+            <div class="formula">
+              <span data-block="true" data-tex="F=\frac{GMm}{r^2}"></span>
+              <span>大球和小球之间的万有引力，r 是球心距离。</span>
+            </div>
+            <div class="formula">
+              <span
+                data-block="true"
+                data-tex="\tau_g=2FL,\quad \tau_\kappa=\kappa\theta"
+              ></span>
+              <span>两端小球产生总引力力矩，扭丝产生回复力矩。</span>
+            </div>
+            <div class="formula">
+              <span
+                data-block="true"
+                data-tex="G=\frac{\kappa\theta r^2}{2MmL}"
+              ></span>
+              <span>测出平衡偏角后，可以反推万有引力常量 G。</span>
+            </div>
+          </div>
+        </article>
+        <article class="task-card">
+          <p class="eyebrow">Study Tasks</p>
+          <h2>交互学习任务</h2>
+          <ul class="task-list">
+            <li>
+              保持其他参数不变，增大大球质量 M，观察平衡角和光点位移如何变化。
+            </li>
+            <li>调大球心距离 r，比较偏角变化是否符合平方反比关系。</li>
+            <li>
+              点击“换向大球”，观察扭秤从一个平衡位置过渡到另一个平衡位置。
+            </li>
+            <li>
+              调高读数误差并多次记录读数，思考为什么真实实验需要多次测量取平均。
+            </li>
+          </ul>
+        </article>
+      </section>
+    </main>
+    <script src="index-inline-1.js"></script>
+    <button id="tp-fs-btn" title="\u5168\u5c4f">
+      <svg
+        fill="none"
+        height="18"
+        stroke="currentColor"
+        stroke-width="2"
+        viewbox="0 0 24 24"
+        width="18"
+      >
+        <path
+          d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"
+        ></path>
+      </svg>
+    </button>
+  </body>
 </html>

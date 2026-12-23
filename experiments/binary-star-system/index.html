@@ -1,9 +1,160 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-
-<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
-<head><!--tp:⁡‍⁤‍⁡⁣⁠​--><script src="../../assets/js/experiment-ui.js"></script>
-<meta charset="utf-8"/><meta content="noindex,follow" name="robots"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>双星系统引力互绕模拟器（完整控制版）</title><link rel="stylesheet" href="style.css"><meta content="学科网（zxxk.com）版权所有" name="copyright"/><meta content="QQABJQAAogAIQIBAAQgCAQmaCgKYkAGCAAgORAAQIAAAiBNABCA=" name="signature"/><link rel="stylesheet" href="index-attributes.css">
-</head><body><div class="container"><h1>双星系统引力互绕模拟器</h1><p class="subtitle">探索引力作用下双星系统的运动规律</p><div class="simulation-container"><canvas id="simulationCanvas">您的浏览器不支持Canvas，请使用现代浏览器查看此内容。</canvas></div><div class="controls"><div class="slider-container"><div class="slider-label">质量比 (A:B)</div><input class="slider" id="massRatioSlider" max="5" min="0.2" step="0.1" type="range" value="1"/><div class="value-display" id="ratioDisplay">1:1</div></div><div class="slider-container"><div class="slider-label">总质量基数</div><input class="slider" id="totalMassSlider" max="50000" min="500" step="1000" type="range" value="10000"/><div class="value-display" id="massDisplay">10000</div></div><div class="slider-container"><div class="slider-label">双星间距</div><input class="slider" id="distanceSlider" max="500" min="100" step="10" type="range" value="300"/><div class="value-display" id="distanceDisplay">300</div></div><div class="toggle-container"><span class="toggle-label">显示轨迹</span> <label class="switch"><input id="trailToggle" type="checkbox"/> <span class="slider-toggle"></span></label></div><div class="label-switches"><div class="label-switch-item"><span class="physim-inline-1">显示虚线</span> <label class="small-switch"><input checked="checked" id="showDashedLines" type="checkbox"/> <span class="small-slider"></span></label></div><div class="label-switch-item"><span class="physim-inline-2">显示 m₁, m₂</span> <label class="small-switch"><input checked="checked" id="showMassLabels" type="checkbox"/> <span class="small-slider"></span></label> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAAVCAIAAABHbRCDAAAAeklEQVR42u1UWw7AIAjr/Q9tl/0xeUpi9kNDjBK0WEHwxRKjudzm0pMDYr4sk5RBQOSEcunEWThRBzPgWEorjfQenwBkiVfOYkUrT6VTs3ehsSesCKYcvfT1U+9asVDyf96jFI+sY72svQJJ+vxIIvb+klsYjuEYDh8PuNAWUhkVUA8AAAAASUVORK5CYII=" class="physim-inline-3"/></div><div class="label-switch-item"><span class="physim-inline-4">显示 r₁, r₂</span> <label class="small-switch"><input checked="checked" id="showDistLabels" type="checkbox"/> <span class="small-slider"></span></label></div></div><div class="button-container"><button class="control-btn" id="startBtn">开始动画</button> <button class="control-btn pause" id="pauseBtn">暂停动画</button> <button class="control-btn reset" id="resetBtn">重置系统</button></div></div><div class="physics-info"><div class="formula">F = G·m₁·m₂ / r²</div><div class="explanation"><p>万有引力定律：任何两个质点都存在通过其连心线方向上的相互吸引的力。该引力大小与它们质量的乘积成正比，与它们距离的平方成反比。</p><div class="key-points"><div class="point"><h3>双星系统运动规律</h3><p>1. 两颗恒星围绕共同质心做圆周运动</p><p>2. 运动周期相同（角速度相同）</p><p>3. 向心力由万有引力提供</p><p>4. 总质量越大，运动周期越小</p></div><div class="point"><h3>参数调节影响</h3><p>• 质量比：影响轨道半径比例</p><p>• 总质量：影响运动周期</p><p>• 双星间距：影响轨道大小</p></div><div class="point"><h3>模拟说明</h3><p>• 红色：A星（质量m₁）</p><p>• 蓝色：B星（质量m₂）</p><p>• 黄色小球：共同质心</p><p>• 白色虚线：精确连接至球心</p><p>• 白色圆周：理想轨道</p><p>• 虚线、质量、距离可独立开关</p></div></div></div></div></div><div class="footer">物理模拟器 | 双星系统引力作用 | 廊坊市第七中学 徐丹</div><script src="index-inline-1.js"></script><button id="tp-fs-btn" title="\u5168\u5c4f"><svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"></path></svg></button></body>
-
+  <meta content="text/html;charset=utf-8" http-equiv="content-type" />
+  <head>
+    <!--tp:⁡‍⁤‍⁡⁣⁠​-->
+    <script src="../../assets/js/experiment-ui.js"></script>
+    <meta charset="utf-8" />
+    <meta content="noindex,follow" name="robots" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>双星系统引力互绕模拟器（完整控制版）</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta content="学科网（zxxk.com）版权所有" name="copyright" />
+    <meta
+      content="QQABJQAAogAIQIBAAQgCAQmaCgKYkAGCAAgORAAQIAAAiBNABCA="
+      name="signature"
+    />
+    <link rel="stylesheet" href="index-attributes.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>双星系统引力互绕模拟器</h1>
+      <p class="subtitle">探索引力作用下双星系统的运动规律</p>
+      <div class="simulation-container">
+        <canvas id="simulationCanvas"
+          >您的浏览器不支持Canvas，请使用现代浏览器查看此内容。</canvas
+        >
+      </div>
+      <div class="controls">
+        <div class="slider-container">
+          <div class="slider-label">质量比 (A:B)</div>
+          <input
+            class="slider"
+            id="massRatioSlider"
+            max="5"
+            min="0.2"
+            step="0.1"
+            type="range"
+            value="1"
+          />
+          <div class="value-display" id="ratioDisplay">1:1</div>
+        </div>
+        <div class="slider-container">
+          <div class="slider-label">总质量基数</div>
+          <input
+            class="slider"
+            id="totalMassSlider"
+            max="50000"
+            min="500"
+            step="1000"
+            type="range"
+            value="10000"
+          />
+          <div class="value-display" id="massDisplay">10000</div>
+        </div>
+        <div class="slider-container">
+          <div class="slider-label">双星间距</div>
+          <input
+            class="slider"
+            id="distanceSlider"
+            max="500"
+            min="100"
+            step="10"
+            type="range"
+            value="300"
+          />
+          <div class="value-display" id="distanceDisplay">300</div>
+        </div>
+        <div class="toggle-container">
+          <span class="toggle-label">显示轨迹</span>
+          <label class="switch"
+            ><input id="trailToggle" type="checkbox" />
+            <span class="slider-toggle"></span
+          ></label>
+        </div>
+        <div class="label-switches">
+          <div class="label-switch-item">
+            <span class="physim-inline-1">显示虚线</span>
+            <label class="small-switch"
+              ><input checked="checked" id="showDashedLines" type="checkbox" />
+              <span class="small-slider"></span
+            ></label>
+          </div>
+          <div class="label-switch-item">
+            <span class="physim-inline-2">显示 m₁, m₂</span>
+            <label class="small-switch"
+              ><input checked="checked" id="showMassLabels" type="checkbox" />
+              <span class="small-slider"></span
+            ></label>
+            <img
+              src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAAVCAIAAABHbRCDAAAAeklEQVR42u1UWw7AIAjr/Q9tl/0xeUpi9kNDjBK0WEHwxRKjudzm0pMDYr4sk5RBQOSEcunEWThRBzPgWEorjfQenwBkiVfOYkUrT6VTs3ehsSesCKYcvfT1U+9asVDyf96jFI+sY72svQJJ+vxIIvb+klsYjuEYDh8PuNAWUhkVUA8AAAAASUVORK5CYII="
+              class="physim-inline-3"
+            />
+          </div>
+          <div class="label-switch-item">
+            <span class="physim-inline-4">显示 r₁, r₂</span>
+            <label class="small-switch"
+              ><input checked="checked" id="showDistLabels" type="checkbox" />
+              <span class="small-slider"></span
+            ></label>
+          </div>
+        </div>
+        <div class="button-container">
+          <button class="control-btn" id="startBtn">开始动画</button>
+          <button class="control-btn pause" id="pauseBtn">暂停动画</button>
+          <button class="control-btn reset" id="resetBtn">重置系统</button>
+        </div>
+      </div>
+      <div class="physics-info">
+        <div class="formula">F = G·m₁·m₂ / r²</div>
+        <div class="explanation">
+          <p>
+            万有引力定律：任何两个质点都存在通过其连心线方向上的相互吸引的力。该引力大小与它们质量的乘积成正比，与它们距离的平方成反比。
+          </p>
+          <div class="key-points">
+            <div class="point">
+              <h3>双星系统运动规律</h3>
+              <p>1. 两颗恒星围绕共同质心做圆周运动</p>
+              <p>2. 运动周期相同（角速度相同）</p>
+              <p>3. 向心力由万有引力提供</p>
+              <p>4. 总质量越大，运动周期越小</p>
+            </div>
+            <div class="point">
+              <h3>参数调节影响</h3>
+              <p>• 质量比：影响轨道半径比例</p>
+              <p>• 总质量：影响运动周期</p>
+              <p>• 双星间距：影响轨道大小</p>
+            </div>
+            <div class="point">
+              <h3>模拟说明</h3>
+              <p>• 红色：A星（质量m₁）</p>
+              <p>• 蓝色：B星（质量m₂）</p>
+              <p>• 黄色小球：共同质心</p>
+              <p>• 白色虚线：精确连接至球心</p>
+              <p>• 白色圆周：理想轨道</p>
+              <p>• 虚线、质量、距离可独立开关</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      物理模拟器 | 双星系统引力作用 | 廊坊市第七中学 徐丹
+    </div>
+    <script src="index-inline-1.js"></script>
+    <button id="tp-fs-btn" title="\u5168\u5c4f">
+      <svg
+        fill="none"
+        height="18"
+        stroke="currentColor"
+        stroke-width="2"
+        viewbox="0 0 24 24"
+        width="18"
+      >
+        <path
+          d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"
+        ></path>
+      </svg>
+    </button>
+  </body>
 </html>

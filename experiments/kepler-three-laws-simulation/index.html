@@ -1,9 +1,260 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-
-<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
-<head><!--tp:⁡‍⁤‍⁡⁣⁠​--><script src="../../assets/js/experiment-ui.js"></script>
-<meta charset="utf-8"/><meta content="noindex,follow" name="robots"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>开普勒三定律 · 交互演示</title><link href="../../assets/vendor/css/tensorphys/sim/innolab-assets/fonts/google-fonts.css" rel="stylesheet"/><link href="../../assets/vendor/css/tensorphys/sim/innolab-assets/fontawesome/all.min.css" rel="stylesheet"/><script src="../../assets/vendor/js/tensorphys/sim/innolab-assets/tailwind/tailwind.min.js"></script><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="index-attributes.css">
-</head><body><canvas aria-hidden="true" id="starfield"></canvas><nav aria-label="定律导航"><div class="max-w-7xl mx-auto flex items-center justify-between px-4"><div class="flex items-center gap-2 py-2"><i class="fa-solid fa-satellite text-[var(--accent)] text-lg"></i><span class="font-display text-lg font-bold tracking-wide">Kepler</span></div><div class="flex"><button class="tab-btn active" data-tab="0"><i class="fa-regular fa-circle mr-1.5 text-xs"></i>椭圆定律</button> <button class="tab-btn" data-tab="1"><i class="fa-solid fa-chart-pie mr-1.5 text-xs"></i>面积定律</button> <button class="tab-btn" data-tab="2"><i class="fa-solid fa-clock mr-1.5 text-xs"></i>周期定律</button></div></div></nav><main><section aria-label="开普勒第一定律" class="law-section active" id="law1"><div class="flex-1 p-4 lg:p-5 flex flex-col gap-3"><div class="canvas-wrap physim-inline-1"><canvas id="c1"></canvas></div><div class="canvas-wrap physim-inline-2"><canvas id="c1chart"></canvas></div></div><aside class="w-full lg:w-[370px] p-4 lg:p-5 lg:py-7 flex flex-col gap-3"><div class="ctrl relative overflow-hidden"><span class="law-num">I</span><h2 class="font-display text-2xl font-bold mb-1 relative z-10">椭圆定律</h2><p class="text-xs mb-3 relative z-10 physim-inline-3">The Law of Ellipses · 1609</p><p class="text-sm leading-relaxed mb-3 physim-inline-4">每颗行星沿椭圆轨道绕太阳运行，太阳位于椭圆的一个<strong class="physim-inline-5">焦点</strong>上。行星靠近太阳时速度增大，远离时减小。</p><div class="formula mb-3 relative z-10">轨道为椭圆，太阳在焦点</div><div class="mb-3"><span class="text-xs block mb-1.5 physim-inline-6">选择行星</span><div class="flex gap-1.5 flex-wrap" id="p1btns"><button class="p-btn active" data-planet="earth"><span class="w-2.5 h-2.5 rounded-full inline-block physim-inline-7"></span>地球</button> <button class="p-btn" data-planet="mars"><span class="w-2.5 h-2.5 rounded-full inline-block physim-inline-8"></span>火星</button> <button class="p-btn" data-planet="mercury"><span class="w-2.5 h-2.5 rounded-full inline-block physim-inline-9"></span>水星</button> <button class="p-btn" data-planet="jupiter"><span class="w-2.5 h-2.5 rounded-full inline-block physim-inline-10"></span>木星</button></div></div><div class="mb-3"><label class="flex justify-between text-xs mb-1.5 physim-inline-11"><span>离心率</span><span class="data-tag" id="e1Val">0.60</span></label><input id="e1" max="92" min="0" type="range" value="60"/></div><div class="mb-3"><label class="flex justify-between text-xs mb-1.5 physim-inline-12"><span>运动速度</span><span class="data-tag" id="spd1Val">1.0x</span></label><input id="spd1" max="30" min="1" type="range" value="10"/></div><div class="grid grid-cols-3 gap-2 text-center"><div class="p-2 rounded-lg physim-inline-13"><div class="text-[.65rem] mb-.5 physim-inline-14">半长轴 a</div><div class="text-sm font-bold physim-inline-15" id="d1a">—</div></div><div class="p-2 rounded-lg physim-inline-16"><div class="text-[.65rem] mb-.5 physim-inline-17">半短轴 b</div><div class="text-sm font-bold physim-inline-18" id="d1b">—</div></div><div class="p-2 rounded-lg physim-inline-19"><div class="text-[.65rem] mb-.5 physim-inline-20">焦距 c</div><div class="text-sm font-bold physim-inline-21" id="d1c">—</div></div></div></div><div class="ctrl text-xs physim-inline-22"><i class="fa-solid fa-lightbulb mr-1 physim-inline-23"></i>下方图表展示轨道速度随时间的变化：近日点速度最大，远日点速度最小。</div></aside></section><section aria-label="开普勒第二定律" class="law-section" id="law2"><div class="flex-1 p-4 lg:p-5 flex flex-col"><div class="canvas-wrap flex-1 physim-inline-24"><canvas id="c2"></canvas></div></div><aside class="w-full lg:w-[370px] p-4 lg:p-5 lg:py-7 flex flex-col gap-3"><div class="ctrl relative overflow-hidden"><span class="law-num">II</span><h2 class="font-display text-2xl font-bold mb-1 relative z-10">面积定律</h2><p class="text-xs mb-3 relative z-10 physim-inline-25">The Law of Equal Areas · 1609</p><p class="text-sm leading-relaxed mb-3 physim-inline-26">在相等时间间隔内，太阳与行星连线扫过的面积<strong class="physim-inline-27">相等</strong>。近日点处行星速度快、弧线长，远日点处速度慢、弧线短。</p><div class="formula mb-3 relative z-10">ΔA / Δt = 常数</div><div class="mb-3"><label class="flex justify-between text-xs mb-1.5 physim-inline-28"><span>离心率</span><span class="data-tag" id="e2Val">0.65</span></label><input id="e2" max="92" min="0" type="range" value="65"/></div><div class="mb-3"><label class="flex justify-between text-xs mb-1.5 physim-inline-29"><span>扇形数量</span><span class="data-tag" id="segVal">8</span></label><input id="seg" max="16" min="3" type="range" value="8"/></div><div class="text-xs mb-2 font-semibold physim-inline-30">各扇形面积（等时间间隔）</div><div class="max-h-[200px] overflow-y-auto pr-1 physim-inline-31" id="areaList"></div></div><div class="ctrl text-xs physim-inline-32"><i class="fa-solid fa-lightbulb mr-1 physim-inline-33"></i>近日点的扇形"瘦长"，远日点的"宽扁"，但面积完全相等。</div></aside></section><section aria-label="开普勒第三定律" class="law-section" id="law3"><div class="flex-1 p-4 lg:p-5 flex flex-col"><div class="canvas-wrap flex-1 physim-inline-34"><canvas id="c3"></canvas></div></div><aside class="w-full lg:w-[370px] p-4 lg:p-5 lg:py-7 flex flex-col gap-3"><div class="ctrl relative overflow-hidden"><span class="law-num">III</span><h2 class="font-display text-2xl font-bold mb-1 relative z-10">周期定律</h2><p class="text-xs mb-3 relative z-10 physim-inline-35">The Harmonic Law · 1619</p><p class="text-sm leading-relaxed mb-3 physim-inline-36">行星公转周期的平方与轨道半长轴的立方之比为常数。轨道越大，公转越慢，满足精确数学关系。</p><div class="formula mb-3 relative z-10">T² / a³ = k（常数）</div><div class="mb-3"><label class="flex justify-between text-xs mb-1.5 physim-inline-37"><span>时间倍速</span><span class="data-tag" id="spd3Val">1.0x</span></label><input id="spd3" max="40" min="1" type="range" value="10"/></div><div class="text-xs mb-2 font-semibold physim-inline-38">太阳系行星数据验证</div><div class="rounded-lg overflow-hidden physim-inline-39"><table class="data-table"><thead><tr><th>行星</th><th>a(AU)</th><th>T(年)</th><th>T²</th><th>a³</th><th>T²/a³</th></tr></thead><tbody id="t3body"></tbody></table></div></div><div class="ctrl text-xs physim-inline-40"><i class="fa-solid fa-lightbulb mr-1 physim-inline-41"></i>轨道半径经非线性缩放以便同时展示内行星与外行星。注意观察内行星飞速运转、木星缓慢移动的对比。</div></aside></section></main><script src="index-inline-1.js"></script><button id="tp-fs-btn" title="\u5168\u5c4f"><svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"></path></svg></button></body>
-
+  <meta content="text/html;charset=utf-8" http-equiv="content-type" />
+  <head>
+    <!--tp:⁡‍⁤‍⁡⁣⁠​-->
+    <script src="../../assets/js/experiment-ui.js"></script>
+    <meta charset="utf-8" />
+    <meta content="noindex,follow" name="robots" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>开普勒三定律 · 交互演示</title>
+    <link
+      href="../../assets/vendor/css/tensorphys/sim/innolab-assets/fonts/google-fonts.css"
+      rel="stylesheet"
+    />
+    <link
+      href="../../assets/vendor/css/tensorphys/sim/innolab-assets/fontawesome/all.min.css"
+      rel="stylesheet"
+    />
+    <script src="../../assets/vendor/js/tensorphys/sim/innolab-assets/tailwind/tailwind.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="index-attributes.css" />
+  </head>
+  <body>
+    <canvas aria-hidden="true" id="starfield"></canvas>
+    <nav aria-label="定律导航">
+      <div class="max-w-7xl mx-auto flex items-center justify-between px-4">
+        <div class="flex items-center gap-2 py-2">
+          <i class="fa-solid fa-satellite text-[var(--accent)] text-lg"></i
+          ><span class="font-display text-lg font-bold tracking-wide"
+            >Kepler</span
+          >
+        </div>
+        <div class="flex">
+          <button class="tab-btn active" data-tab="0">
+            <i class="fa-regular fa-circle mr-1.5 text-xs"></i>椭圆定律
+          </button>
+          <button class="tab-btn" data-tab="1">
+            <i class="fa-solid fa-chart-pie mr-1.5 text-xs"></i>面积定律
+          </button>
+          <button class="tab-btn" data-tab="2">
+            <i class="fa-solid fa-clock mr-1.5 text-xs"></i>周期定律
+          </button>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <section aria-label="开普勒第一定律" class="law-section active" id="law1">
+        <div class="flex-1 p-4 lg:p-5 flex flex-col gap-3">
+          <div class="canvas-wrap physim-inline-1">
+            <canvas id="c1"></canvas>
+          </div>
+          <div class="canvas-wrap physim-inline-2">
+            <canvas id="c1chart"></canvas>
+          </div>
+        </div>
+        <aside
+          class="w-full lg:w-[370px] p-4 lg:p-5 lg:py-7 flex flex-col gap-3"
+        >
+          <div class="ctrl relative overflow-hidden">
+            <span class="law-num">I</span>
+            <h2 class="font-display text-2xl font-bold mb-1 relative z-10">
+              椭圆定律
+            </h2>
+            <p class="text-xs mb-3 relative z-10 physim-inline-3">
+              The Law of Ellipses · 1609
+            </p>
+            <p class="text-sm leading-relaxed mb-3 physim-inline-4">
+              每颗行星沿椭圆轨道绕太阳运行，太阳位于椭圆的一个<strong
+                class="physim-inline-5"
+                >焦点</strong
+              >上。行星靠近太阳时速度增大，远离时减小。
+            </p>
+            <div class="formula mb-3 relative z-10">轨道为椭圆，太阳在焦点</div>
+            <div class="mb-3">
+              <span class="text-xs block mb-1.5 physim-inline-6">选择行星</span>
+              <div class="flex gap-1.5 flex-wrap" id="p1btns">
+                <button class="p-btn active" data-planet="earth">
+                  <span
+                    class="w-2.5 h-2.5 rounded-full inline-block physim-inline-7"
+                  ></span
+                  >地球
+                </button>
+                <button class="p-btn" data-planet="mars">
+                  <span
+                    class="w-2.5 h-2.5 rounded-full inline-block physim-inline-8"
+                  ></span
+                  >火星
+                </button>
+                <button class="p-btn" data-planet="mercury">
+                  <span
+                    class="w-2.5 h-2.5 rounded-full inline-block physim-inline-9"
+                  ></span
+                  >水星
+                </button>
+                <button class="p-btn" data-planet="jupiter">
+                  <span
+                    class="w-2.5 h-2.5 rounded-full inline-block physim-inline-10"
+                  ></span
+                  >木星
+                </button>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label
+                class="flex justify-between text-xs mb-1.5 physim-inline-11"
+                ><span>离心率</span
+                ><span class="data-tag" id="e1Val">0.60</span></label
+              ><input id="e1" max="92" min="0" type="range" value="60" />
+            </div>
+            <div class="mb-3">
+              <label
+                class="flex justify-between text-xs mb-1.5 physim-inline-12"
+                ><span>运动速度</span
+                ><span class="data-tag" id="spd1Val">1.0x</span></label
+              ><input id="spd1" max="30" min="1" type="range" value="10" />
+            </div>
+            <div class="grid grid-cols-3 gap-2 text-center">
+              <div class="p-2 rounded-lg physim-inline-13">
+                <div class="text-[.65rem] mb-.5 physim-inline-14">半长轴 a</div>
+                <div class="text-sm font-bold physim-inline-15" id="d1a">—</div>
+              </div>
+              <div class="p-2 rounded-lg physim-inline-16">
+                <div class="text-[.65rem] mb-.5 physim-inline-17">半短轴 b</div>
+                <div class="text-sm font-bold physim-inline-18" id="d1b">—</div>
+              </div>
+              <div class="p-2 rounded-lg physim-inline-19">
+                <div class="text-[.65rem] mb-.5 physim-inline-20">焦距 c</div>
+                <div class="text-sm font-bold physim-inline-21" id="d1c">—</div>
+              </div>
+            </div>
+          </div>
+          <div class="ctrl text-xs physim-inline-22">
+            <i class="fa-solid fa-lightbulb mr-1 physim-inline-23"></i
+            >下方图表展示轨道速度随时间的变化：近日点速度最大，远日点速度最小。
+          </div>
+        </aside>
+      </section>
+      <section aria-label="开普勒第二定律" class="law-section" id="law2">
+        <div class="flex-1 p-4 lg:p-5 flex flex-col">
+          <div class="canvas-wrap flex-1 physim-inline-24">
+            <canvas id="c2"></canvas>
+          </div>
+        </div>
+        <aside
+          class="w-full lg:w-[370px] p-4 lg:p-5 lg:py-7 flex flex-col gap-3"
+        >
+          <div class="ctrl relative overflow-hidden">
+            <span class="law-num">II</span>
+            <h2 class="font-display text-2xl font-bold mb-1 relative z-10">
+              面积定律
+            </h2>
+            <p class="text-xs mb-3 relative z-10 physim-inline-25">
+              The Law of Equal Areas · 1609
+            </p>
+            <p class="text-sm leading-relaxed mb-3 physim-inline-26">
+              在相等时间间隔内，太阳与行星连线扫过的面积<strong
+                class="physim-inline-27"
+                >相等</strong
+              >。近日点处行星速度快、弧线长，远日点处速度慢、弧线短。
+            </p>
+            <div class="formula mb-3 relative z-10">ΔA / Δt = 常数</div>
+            <div class="mb-3">
+              <label
+                class="flex justify-between text-xs mb-1.5 physim-inline-28"
+                ><span>离心率</span
+                ><span class="data-tag" id="e2Val">0.65</span></label
+              ><input id="e2" max="92" min="0" type="range" value="65" />
+            </div>
+            <div class="mb-3">
+              <label
+                class="flex justify-between text-xs mb-1.5 physim-inline-29"
+                ><span>扇形数量</span
+                ><span class="data-tag" id="segVal">8</span></label
+              ><input id="seg" max="16" min="3" type="range" value="8" />
+            </div>
+            <div class="text-xs mb-2 font-semibold physim-inline-30">
+              各扇形面积（等时间间隔）
+            </div>
+            <div
+              class="max-h-[200px] overflow-y-auto pr-1 physim-inline-31"
+              id="areaList"
+            ></div>
+          </div>
+          <div class="ctrl text-xs physim-inline-32">
+            <i class="fa-solid fa-lightbulb mr-1 physim-inline-33"></i
+            >近日点的扇形"瘦长"，远日点的"宽扁"，但面积完全相等。
+          </div>
+        </aside>
+      </section>
+      <section aria-label="开普勒第三定律" class="law-section" id="law3">
+        <div class="flex-1 p-4 lg:p-5 flex flex-col">
+          <div class="canvas-wrap flex-1 physim-inline-34">
+            <canvas id="c3"></canvas>
+          </div>
+        </div>
+        <aside
+          class="w-full lg:w-[370px] p-4 lg:p-5 lg:py-7 flex flex-col gap-3"
+        >
+          <div class="ctrl relative overflow-hidden">
+            <span class="law-num">III</span>
+            <h2 class="font-display text-2xl font-bold mb-1 relative z-10">
+              周期定律
+            </h2>
+            <p class="text-xs mb-3 relative z-10 physim-inline-35">
+              The Harmonic Law · 1619
+            </p>
+            <p class="text-sm leading-relaxed mb-3 physim-inline-36">
+              行星公转周期的平方与轨道半长轴的立方之比为常数。轨道越大，公转越慢，满足精确数学关系。
+            </p>
+            <div class="formula mb-3 relative z-10">T² / a³ = k（常数）</div>
+            <div class="mb-3">
+              <label
+                class="flex justify-between text-xs mb-1.5 physim-inline-37"
+                ><span>时间倍速</span
+                ><span class="data-tag" id="spd3Val">1.0x</span></label
+              ><input id="spd3" max="40" min="1" type="range" value="10" />
+            </div>
+            <div class="text-xs mb-2 font-semibold physim-inline-38">
+              太阳系行星数据验证
+            </div>
+            <div class="rounded-lg overflow-hidden physim-inline-39">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>行星</th>
+                    <th>a(AU)</th>
+                    <th>T(年)</th>
+                    <th>T²</th>
+                    <th>a³</th>
+                    <th>T²/a³</th>
+                  </tr>
+                </thead>
+                <tbody id="t3body"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="ctrl text-xs physim-inline-40">
+            <i class="fa-solid fa-lightbulb mr-1 physim-inline-41"></i
+            >轨道半径经非线性缩放以便同时展示内行星与外行星。注意观察内行星飞速运转、木星缓慢移动的对比。
+          </div>
+        </aside>
+      </section>
+    </main>
+    <script src="index-inline-1.js"></script>
+    <button id="tp-fs-btn" title="\u5168\u5c4f">
+      <svg
+        fill="none"
+        height="18"
+        stroke="currentColor"
+        stroke-width="2"
+        viewbox="0 0 24 24"
+        width="18"
+      >
+        <path
+          d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"
+        ></path>
+      </svg>
+    </button>
+  </body>
 </html>
