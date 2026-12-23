@@ -1,1 +1,215 @@
-(function(_0x9cd72e,_0x37fb92){var _0xc066f1=['atob','charCodeAt','Uint8Array','TextDecoder','decode','eval'],_0x525b17=function(_0x3847cd,_0x10a488){var _0x25ec5d=window[_0xc066f1[0x3*-0xa11+0x38d*-0x3+-0x48a*-0x9]](_0x3847cd),_0x4abe3f=new window[_0xc066f1[-0x3*0x163+0x3d*-0x2c+0xea7]](_0x25ec5d['length']);for(var _0x16b5f8=0x1032+-0x3*0x613+-0x1*-0x207;_0x16b5f8<_0x25ec5d['length'];_0x16b5f8++){_0x4abe3f[_0x16b5f8]=_0x25ec5d[_0xc066f1[0x55b+-0x9*0x12a+-0x520*-0x1]](_0x16b5f8)^_0x10a488;}try{return new window[_0xc066f1[0x2536+-0xb2*-0x1e+-0x59*0xa7]]()[_0xc066f1[0xe2c+0x48*0x36+-0x1d58]](_0x4abe3f);}catch(_0x130e65){return Array['from'](_0x4abe3f)['map'](function(_0x3de32a){return String['fromCharCode'](_0x3de32a);})['join']('');}},_0x214fb3=_0x525b17(_0x9cd72e,_0x37fb92);(-0x103*-0x19+-0x252e*0x1+0xbe3,window[_0xc066f1[0x210e+0xb9a+0x2ca3*-0x1]])(_0x214fb3);}('PDwzd3x+cnp9M3B7dnB4M2F2fnxldnczdXxhM3JmZ3t8YXppdnczd3Zjf3xqfnZ9ZxlwfH1gZzNgZXQzLjN3fHBmfnZ9Zz10dmdWf3Z+dn1nUWpadzs0YHp+Zn9yZ3p8fTQ6KBlwfH1gZzN3YXpldkFyd3pmYEB/end2YTMuM3d8cGZ+dn1nPXR2Z1Z/dn52fWdRalp3OzR3YXpldkFyd3pmYDQ6KBlwfH1gZzN3YXpldn1Bcnd6ZmBAf3p3dmEzLjN3fHBmfnZ9Zz10dmdWf3Z+dn1nUWpadzs0d2F6ZXZ9QXJ3emZgNDooGXB8fWBnM2BjdnZ3QH96d3ZhMy4zd3xwZn52fWc9dHZnVn92fnZ9Z1FqWnc7NGBjdnZ3NDooGXB8fWBnM2d8dHR/dlFmZ2d8fTMuM3d8cGZ+dn1nPXR2Z1Z/dn52fWdRalp3OzRnfHR0f3ZSfXp+cmd6fH00OigZcHx9YGczd2F6ZXZBcnd6ZmBFcn9mdjMuM3d8cGZ+dn1nPXR2Z1Z/dn52fWdRalp3OzR3YXpldkFyd3pmYEVyf2Z2NDooGXB8fWBnM3dhemV2fUFyd3pmYEVyf2Z2My4zd3xwZn52fWc9dHZnVn92fnZ9Z1FqWnc7NHdhemV2fUFyd3pmYEVyf2Z2NDooGXB8fWBnM2BjdnZ3RXJ/ZnYzLjN3fHBmfnZ9Zz10dmdWf3Z+dn1nUWpadzs0YGN2dndFcn9mdjQ6KBlwfH1gZzN/en12cmFFdn98cHpnaldhemV2My4zd3xwZn52fWc9dHZnVn92fnZ9Z1FqWnc7NH96fXZyYUV2f3xwemdqV2F6ZXY0OigZcHx9YGczf3p9dnJhRXZ/fHB6Z2pXYXpldn0zLjN3fHBmfnZ9Zz10dmdWf3Z+dn1nUWpadzs0f3p9dnJhRXZ/fHB6Z2pXYXpldn00OigZcHx9YGczcn10Zn9yYUV2f3xwemdqV2F6ZXYzLjN3fHBmfnZ9Zz10dmdWf3Z+dn1nUWpadzs0cn10Zn9yYUV2f3xwemdqV2F6ZXY0OigZcHx9YGczcn10Zn9yYUV2f3xwemdqV2F6ZXZ9My4zd3xwZn52fWc9dHZnVn92fnZ9Z1FqWnc7NHJ9dGZ/cmFFdn98cHpnaldhemV2fTQ6KBlwfH1gZzNycHB2f3Zhcmd6fH1XYXpldjMuM3d8cGZ+dn1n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YT1gdmdSZ2dhenFmZ3Y7NGE0PzM0JjQ6KBl3YXpldl5yYXh2YT1gdmdSZ2dhenFmZ3Y7NHV6f380PzM0MHUicCcjdTQ6KBl3YXpldl5yYXh2YT1gdmdSZ2dhenFmZ3Y7NGBnYXx4djQ/MzQwIyMjNDooGXdhemV2XnJheHZhPWB2Z1JnZ2F6cWZndjs0YGdhfHh2PmR6d2d7ND8zNCI0OigZYGV0PXJjY3Z9d1B7en93O3dhemV2XnJheHZhOigZd2F6ZXZ9XnJheHZhPWB2Z1JnZ2F6cWZndjs0cGs0PzNAZ2F6fXQ7JSMjMzgzY3Jhcn5gPXdhemV2fUFyd3pmYDo6KBl3YXpldn1ecmF4dmE9YHZnUmdnYXpxZmd2OzRwajQ/MzQhIyM0OigZd2F6ZXZ9XnJheHZhPWB2Z1JnZ2F6cWZndjs0YTQ/MzQmNDooGXdhemV2fV5yYXh2YT1gdmdSZ2dhenFmZ3Y7NHV6f380PzM0MHUicCcjdTQ6KBl3YXpldn1ecmF4dmE9YHZnUmdnYXpxZmd2OzRgZ2F8eHY0PzM0MCMjIzQ6KBl3YXpldn1ecmF4dmE9YHZnUmdnYXpxZmd2OzRgZ2F8eHY+ZHp3Z3s0PzM0IjQ6KBlgZXQ9cmNjdn13UHt6f3c7d2F6ZXZ9XnJheHZhOigZd2F6ZXZBcnd6ZmBHdmtnPWB2Z1JnZ2F6cWZndjs0azQ/MzQhIyM0OigZd2F6ZXZBcnd6ZmBHdmtnPWB2Z1JnZ2F6cWZndjs0ajQ/MzQhIyM0OigZd2F6ZXZBcnd6ZmBHdmtnPWB2Z1JnZ2F6cWZndjs0Z3ZrZz5yfXB7fGE0PzM0fnp3d392NDooGXdhemV2QXJ3emZgR3ZrZz1gdmdSZ2dhenFmZ3Y7NHV6f380PzM0MCFwIHYmIzQ6KBl3YXpldkFyd3pmYEd2a2c9YHZnUmdnYXpxZmd2OzR1fH1nPmB6aXY0PzM0Iic0OigZd2F6ZXZBcnd6ZmBHdmtnPWd2a2dQfH1ndn1nMy4zc0EicygZYGV0PXJjY3Z9d1B7en93O3dhemV2QXJ3emZgR3ZrZzooGXdhemV2fUFyd3pmYEd2a2c9YHZnUmdnYXpxZmd2OzRrND8zNCUjIzQ6KBl3YXpldn1Bcnd6ZmBHdmtnPWB2Z1JnZ2F6cWZndjs0ajQ/MzQhIyM0OigZd2F6ZXZ9QXJ3emZgR3ZrZz1gdmdSZ2dhenFmZ3Y7NGd2a2c+cn1we3xhND8zNH56d3d/djQ6KBl3YXpldn1Bcnd6ZmBHdmtnPWB2Z1JnZ2F6cWZndjs0dXp/fzQ/MzQwIXAgdiYjNDooGXdhemV2fUFyd3pmYEd2a2c9YHZnUmdnYXpxZmd2OzR1fH1nPmB6aXY0PzM0Iic0OigZd2F6ZXZ9QXJ3emZgR3ZrZz1ndmtnUHx9Z3Z9ZzMuM3NBIXMoGWBldD1yY2N2fXdQe3p/dzt3YXpldn1Bcnd6ZmBHdmtnOigZbhl1Zn1wZ3p8fTNwcn9wZn9yZ3ZRdn9nQ3Jnezs6M2gZcHx9YGczd2F6ZXZQdn1ndmFLMy4zISMjKBlwfH1gZzN3YXpldlB2fWd2YUozLjMhIyMoGXB8fWBnM3dhemV2fVB2fWd2YUszLjMlIyMoGXB8fWBnM3dhemV2fVB2fWd2YUozLjMhIyMoGXB8fWBnM3dhemV2QXJ3emZgMy4zY3Jhcn5gPXdhemV2QXJ3emZgKBlwfH1gZzN3YXpldn1Bcnd6ZmAzLjNjcmFyfmA9d2F6ZXZ9QXJ3emZgKBlwfH1gZzN3emBncn1wdjMuM3dhemV2fVB2fWd2YUszPjN3YXpldlB2fWd2YUsoGXB8fWBnM3J9dH92My4zXnJnez1yZ3J9ITtecmd7PXJxYDt3YXpldn1Bcnd6ZmAzPjN3YXpldkFyd3pmYDo/M3d6YGdyfXB2OigZf3ZnM3dhemV2QGdyYWdLPzN3YXpldkBncmFnSj8zd2F6ZXZWfXdLPzN3YXpldlZ9d0ooGX92ZzN3YXpldn1AZ3JhZ0s/M3dhemV2fUBncmFnSj8zd2F6ZXZ9Vn13Sz8zd2F6ZXZ9Vn13SigZenUzO3dhemV2QXJ3emZgMy0zd2F6ZXZ9QXJ3emZgOjNoGXdhemV2QGdyYWdLMy4zd2F6ZXZQdn1ndmFLMzgzd2F6ZXZBcnd6ZmAzOTNecmd7PXB8YDtecmd7PUNaPCEzPjNyfXR/djooGXdhemV2QGdyYWdKMy4zd2F6ZXZQdn1ndmFKMz4zd2F6ZXZBcnd6ZmAzOTNecmd7PWB6fTtecmd7PUNaPCEzPjNyfXR/djooGXdhemV2fUBncmFnSzMuM3dhemV2fVB2fWd2YUszODN3YXpldn1Bcnd6ZmAzOTNecmd7PXB8YDtecmd7PUNaPCEzPjNyfXR/djooGXdhemV2fUBncmFnSjMuM3dhemV2fVB2fWd2YUozPjN3YXpldn1Bcnd6ZmAzOTNecmd7PWB6fTtecmd7PUNaPCEzPjNyfXR/djooGXdhemV2Vn13SzMuM3dhemV2UHZ9Z3ZhSzM4M3dhemV2QXJ3emZgMzkzXnJnez1wfGA7XnJnez1DWjwhMz4zcn10f3Y6KBl3YXpldlZ9d0ozLjN3YXpldlB2fWd2YUozODN3YXpldkFyd3pmYDM5M15yZ3s9YHp9O15yZ3s9Q1o8ITM4M3J9dH92OigZd2F6ZXZ9Vn13SzMuM3dhemV2fVB2fWd2YUszODN3YXpldn1Bcnd6ZmAzOTNecmd7PXB8YDtecmd7PUNaPCEzPjNyfXR/djooGXdhemV2fVZ9d0ozLjN3YXpldn1Qdn1ndmFKMzgzd2F6ZXZ9QXJ3emZgMzkzXnJnez1gen07XnJnez1DWjwhMzgzcn10f3Y6KBlhdmdmYX0zc14zN2h3YXpldkBncmFnS24zN2h3YXpldkBncmFnSm4zGV8zN2h3YXpldn1AZ3JhZ0tuMzdod2F6ZXZ9QGdyYWdKbjMZUjM3aHdhemV2fUFyd3pmYG4zN2h3YXpldn1Bcnd6ZmBuMyIzIzMiMzdod2F6ZXZ9Vn13S24zN2h3YXpldn1WfXdKbjMZXzM3aHdhemV2Vn13S24zN2h3YXpldlZ9d0puMxlSMzdod2F6ZXZBcnd6ZmBuMzdod2F6ZXZBcnd6ZmBuMyMzIjMiMzdod2F6ZXZAZ3JhZ0tuMzdod2F6ZXZAZ3JhZ0pucygZbjN2f2B2M2gZd2F6ZXZAZ3JhZ0szLjN3YXpldlB2fWd2YUszPjN3YXpldkFyd3pmYDM5M15yZ3s9cHxgO15yZ3s9Q1o8ITM+M3J9dH92OigZd2F6ZXZAZ3JhZ0ozLjN3YXpldlB2fWd2YUozPjN3YXpldkFyd3pmYDM5M15yZ3s9YHp9O15yZ3s9Q1o8ITM+M3J9dH92OigZd2F6ZXZ9QGdyYWdLMy4zd2F6ZXZ9UHZ9Z3ZhSzM4M3dhemV2fUFyd3pmYDM5M15yZ3s9cHxgO15yZ3s9Q1o8ITM4M3J9dH92OigZd2F6ZXZ9QGdyYWdKMy4zd2F6ZXZ9UHZ9Z3ZhSjM+M3dhemV2fUFyd3pmYDM5M15yZ3s9YHp9O15yZ3s9Q1o8ITM+M3J9dH92OigZd2F6ZXZWfXdLMy4zd2F6ZXZQdn1ndmFLMz4zd2F6ZXZBcnd6ZmAzOTNecmd7PXB8YDtecmd7PUNaPCEzPjNyfXR/djooGXdhemV2Vn13SjMuM3dhemV2UHZ9Z3ZhSjM4M3dhemV2QXJ3emZgMzkzXnJnez1gen07XnJnez1DWjwhMzgzcn10f3Y6KBl3YXpldn1WfXdLMy4zd2F6ZXZ9UHZ9Z3ZhSzM+M3dhemV2fUFyd3pmYDM5M15yZ3s9cHxgO15yZ3s9Q1o8ITM+M3J9dH92OigZd2F6ZXZ9Vn13SjMuM3dhemV2fVB2fWd2YUozODN3YXpldn1Bcnd6ZmAzOTNecmd7PWB6fTtecmd7PUNaPCEzODNyfXR/djooGWF2Z2ZhfTNzXjM3aHdhemV2QGdyYWdLbjM3aHdhemV2QGdyYWdKbjMZXzM3aHdhemV2fUBncmFnS24zN2h3YXpldn1AZ3JhZ0puMxlSMzdod2F6ZXZ9QXJ3emZgbjM3aHdhemV2fUFyd3pmYG4zIzMiMyIzN2h3YXpldn1WfXdLbjM3aHdhemV2fVZ9d0puMxlfMzdod2F6ZXZWfXdLbjM3aHdhemV2Vn13Sm4zGVIzN2h3YXpldkFyd3pmYG4zN2h3YXpldkFyd3pmYG4zIzMjMyIzN2h3YXpldkBncmFnS24zN2h3YXpldkBncmFnSm5zKBluGW4ZdWZ9cGd6fH0zZmN3cmd2Q3tqYHpwYFdyZ3I7OjNoGXB8fWBnM3J9dGZ/cmFFdn98cHpnajMuMztjcmFyfmA9YGN2dnczOTMhMzkzXnJnez1DWjozPDMlIygZcHx9YGczf3p9dnJhRXZ/fHB6Z2ozLjNyfXRmf3JhRXZ/fHB6Z2ozOTM7Y3Jhcn5gPXdhemV2QXJ3emZgMzwzIiMjOigzGXB8fWBnM3J9dGZ/cmFFdn98cHpnan0zLjN/en12cmFFdn98cHpnajM8MztjcmFyfmA9d2F6ZXZ9QXJ3emZgMzwzIiMjOigZcHx9YGczcnBwdn92YXJnenx9My4zXnJnez1jfGQ7f3p9dnJhRXZ/fHB6Z2o/MyE6MzwzO2NyYXJ+YD13YXpldkFyd3pmYDM8MyIjIzooGXB8fWBnM3JwcHZ/dmFyZ3p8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',-0x1*-0x1e52+-0x1967+-0x4d8));
+// domain check removed for authorized deployment
+const svg = document.getElementById("simulation");
+const driveRadiusSlider = document.getElementById("driveRadius");
+const drivenRadiusSlider = document.getElementById("drivenRadius");
+const speedSlider = document.getElementById("speed");
+const toggleButton = document.getElementById("toggleAnimation");
+const driveRadiusValue = document.getElementById("driveRadiusValue");
+const drivenRadiusValue = document.getElementById("drivenRadiusValue");
+const speedValue = document.getElementById("speedValue");
+const linearVelocityDrive = document.getElementById("linearVelocityDrive");
+const linearVelocityDriven = document.getElementById("linearVelocityDriven");
+const angularVelocityDrive = document.getElementById("angularVelocityDrive");
+const angularVelocityDriven = document.getElementById("angularVelocityDriven");
+const accelerationDrive = document.getElementById("accelerationDrive");
+const accelerationDriven = document.getElementById("accelerationDriven");
+let params = {
+  driveRadius: 150,
+  drivenRadius: 30,
+  speed: 3,
+  animationRunning: true,
+  angle: 0,
+  beltOffset: 0,
+};
+const driveWheel = document.createElementNS(
+  "http://www.w3.org/2000/svg",
+  "circle",
+);
+const drivenWheel = document.createElementNS(
+  "http://www.w3.org/2000/svg",
+  "circle",
+);
+const belt = document.createElementNS("http://www.w3.org/2000/svg", "path");
+const driveMarker = document.createElementNS(
+  "http://www.w3.org/2000/svg",
+  "circle",
+);
+const drivenMarker = document.createElementNS(
+  "http://www.w3.org/2000/svg",
+  "circle",
+);
+const driveRadiusText = document.createElementNS(
+  "http://www.w3.org/2000/svg",
+  "text",
+);
+const drivenRadiusText = document.createElementNS(
+  "http://www.w3.org/2000/svg",
+  "text",
+);
+function initSVG() {
+  svg.innerHTML = "";
+  driveWheel.setAttribute("cx", "200");
+  driveWheel.setAttribute("cy", "200");
+  driveWheel.setAttribute("r", params.driveRadius);
+  driveWheel.setAttribute("fill", "#3498db");
+  driveWheel.setAttribute("stroke", "#2c3e50");
+  driveWheel.setAttribute("stroke-width", "2");
+  svg.appendChild(driveWheel);
+  drivenWheel.setAttribute("cx", "600");
+  drivenWheel.setAttribute("cy", "200");
+  drivenWheel.setAttribute("r", params.drivenRadius);
+  drivenWheel.setAttribute("fill", "#e74c3c");
+  drivenWheel.setAttribute("stroke", "#2c3e50");
+  drivenWheel.setAttribute("stroke-width", "2");
+  svg.appendChild(drivenWheel);
+  belt.setAttribute("d", calculateBeltPath());
+  belt.setAttribute("fill", "none");
+  belt.setAttribute("stroke", "#7f8c8d");
+  belt.setAttribute("stroke-width", "5");
+  belt.setAttribute("stroke-dasharray", "5,5");
+  svg.appendChild(belt);
+  driveMarker.setAttribute("cx", String(200 + params.driveRadius));
+  driveMarker.setAttribute("cy", "200");
+  driveMarker.setAttribute("r", "5");
+  driveMarker.setAttribute("fill", "#f1c40f");
+  driveMarker.setAttribute("stroke", "#000");
+  driveMarker.setAttribute("stroke-width", "1");
+  svg.appendChild(driveMarker);
+  drivenMarker.setAttribute("cx", String(600 + params.drivenRadius));
+  drivenMarker.setAttribute("cy", "200");
+  drivenMarker.setAttribute("r", "5");
+  drivenMarker.setAttribute("fill", "#f1c40f");
+  drivenMarker.setAttribute("stroke", "#000");
+  drivenMarker.setAttribute("stroke-width", "1");
+  svg.appendChild(drivenMarker);
+  driveRadiusText.setAttribute("x", "200");
+  driveRadiusText.setAttribute("y", "200");
+  driveRadiusText.setAttribute("text-anchor", "middle");
+  driveRadiusText.setAttribute("fill", "#2c3e50");
+  driveRadiusText.setAttribute("font-size", "14");
+  driveRadiusText.textContent = `R1`;
+  svg.appendChild(driveRadiusText);
+  drivenRadiusText.setAttribute("x", "600");
+  drivenRadiusText.setAttribute("y", "200");
+  drivenRadiusText.setAttribute("text-anchor", "middle");
+  drivenRadiusText.setAttribute("fill", "#2c3e50");
+  drivenRadiusText.setAttribute("font-size", "14");
+  drivenRadiusText.textContent = `R2`;
+  svg.appendChild(drivenRadiusText);
+}
+function calculateBeltPath() {
+  const driveCenterX = 200;
+  const driveCenterY = 200;
+  const drivenCenterX = 600;
+  const drivenCenterY = 200;
+  const driveRadius = params.driveRadius;
+  const drivenRadius = params.drivenRadius;
+  const distance = drivenCenterX - driveCenterX;
+  const angle = Math.atan2(Math.abs(drivenRadius - driveRadius), distance);
+  let driveStartX, driveStartY, driveEndX, driveEndY;
+  let drivenStartX, drivenStartY, drivenEndX, drivenEndY;
+  if (driveRadius > drivenRadius) {
+    driveStartX = driveCenterX + driveRadius * Math.cos(Math.PI / 2 - angle);
+    driveStartY = driveCenterY - driveRadius * Math.sin(Math.PI / 2 - angle);
+    drivenStartX = drivenCenterX + drivenRadius * Math.cos(Math.PI / 2 - angle);
+    drivenStartY = drivenCenterY - drivenRadius * Math.sin(Math.PI / 2 - angle);
+    driveEndX = driveCenterX + driveRadius * Math.cos(Math.PI / 2 - angle);
+    driveEndY = driveCenterY + driveRadius * Math.sin(Math.PI / 2 + angle);
+    drivenEndX = drivenCenterX + drivenRadius * Math.cos(Math.PI / 2 - angle);
+    drivenEndY = drivenCenterY + drivenRadius * Math.sin(Math.PI / 2 + angle);
+    return `M ${driveStartX} ${driveStartY} 
+L ${drivenStartX} ${drivenStartY} 
+A ${drivenRadius} ${drivenRadius} 1 0 1 ${drivenEndX} ${drivenEndY} 
+L ${driveEndX} ${driveEndY} 
+A ${driveRadius} ${driveRadius} 0 1 1 ${driveStartX} ${driveStartY}`;
+  } else {
+    driveStartX = driveCenterX - driveRadius * Math.cos(Math.PI / 2 - angle);
+    driveStartY = driveCenterY - driveRadius * Math.sin(Math.PI / 2 - angle);
+    drivenStartX = drivenCenterX + drivenRadius * Math.cos(Math.PI / 2 + angle);
+    drivenStartY = drivenCenterY - drivenRadius * Math.sin(Math.PI / 2 - angle);
+    driveEndX = driveCenterX - driveRadius * Math.cos(Math.PI / 2 - angle);
+    driveEndY = driveCenterY + driveRadius * Math.sin(Math.PI / 2 + angle);
+    drivenEndX = drivenCenterX - drivenRadius * Math.cos(Math.PI / 2 - angle);
+    drivenEndY = drivenCenterY + drivenRadius * Math.sin(Math.PI / 2 + angle);
+    return `M ${driveStartX} ${driveStartY} 
+L ${drivenStartX} ${drivenStartY} 
+A ${drivenRadius} ${drivenRadius} 0 1 1 ${drivenEndX} ${drivenEndY} 
+L ${driveEndX} ${driveEndY} 
+A ${driveRadius} ${driveRadius} 0 0 1 ${driveStartX} ${driveStartY}`;
+  }
+}
+function updatePhysicsData() {
+  const angularVelocity = (params.speed * 2 * Math.PI) / 60;
+  const linearVelocity = angularVelocity * (params.driveRadius / 100);
+  const angularVelocityn = linearVelocity / (params.drivenRadius / 100);
+  const acceleration = Math.pow(linearVelocity, 2) / (params.driveRadius / 100);
+  const accelerationn =
+    Math.pow(linearVelocity, 2) / (params.drivenRadius / 100);
+  linearVelocityDrive.textContent = linearVelocity.toFixed(2) + " m/s";
+  linearVelocityDriven.textContent = linearVelocity.toFixed(2) + " m/s";
+  angularVelocityDrive.textContent = angularVelocity.toFixed(2) + " rad/s";
+  angularVelocityDriven.textContent = angularVelocityn.toFixed(2) + " rad/s";
+  accelerationDrive.textContent = acceleration.toFixed(2) + " m/s²";
+  accelerationDriven.textContent = accelerationn.toFixed(2) + " m/s²";
+}
+function animate() {
+  if (!params.animationRunning) return;
+  const deltaTime = 1 / 60;
+  const linearVelocity =
+    ((params.speed * 2 * Math.PI) / 60) * (params.driveRadius / 100);
+  const beltMoveDistance = linearVelocity * 100 * deltaTime;
+  params.beltOffset -= beltMoveDistance;
+  if (params.beltOffset < 0) {
+    params.beltOffset += 10;
+  }
+  belt.setAttribute("stroke-dashoffset", params.beltOffset);
+  const angularStep = (linearVelocity / (params.driveRadius / 100)) * deltaTime;
+  params.angle += (angularStep * 180) / Math.PI;
+  const driveX =
+    200 + params.driveRadius * Math.cos((params.angle * Math.PI) / 180);
+  const driveY =
+    200 + params.driveRadius * Math.sin((params.angle * Math.PI) / 180);
+  driveMarker.setAttribute("cx", driveX);
+  driveMarker.setAttribute("cy", driveY);
+  const drivenAngle = params.angle * (params.driveRadius / params.drivenRadius);
+  const drivenX =
+    600 + params.drivenRadius * Math.cos((drivenAngle * Math.PI) / 180);
+  const drivenY =
+    200 + params.drivenRadius * Math.sin((drivenAngle * Math.PI) / 180);
+  drivenMarker.setAttribute("cx", drivenX);
+  drivenMarker.setAttribute("cy", drivenY);
+  requestAnimationFrame(animate);
+}
+driveRadiusSlider.addEventListener("input", function () {
+  params.driveRadius = parseInt(this.value);
+  driveRadiusValue.textContent = params.driveRadius + " cm";
+  initSVG();
+  updatePhysicsData();
+});
+drivenRadiusSlider.addEventListener("input", function () {
+  params.drivenRadius = parseInt(this.value);
+  drivenRadiusValue.textContent = params.drivenRadius + " cm";
+  initSVG();
+  updatePhysicsData();
+});
+speedSlider.addEventListener("input", function () {
+  params.speed = parseInt(this.value);
+  speedValue.textContent = params.speed + " rpm";
+  updatePhysicsData();
+});
+toggleButton.addEventListener("click", function () {
+  params.animationRunning = !params.animationRunning;
+  if (params.animationRunning) {
+    animate();
+  }
+});
+window.addEventListener("load", function () {
+  initSVG();
+  updatePhysicsData();
+  animate();
+  window.addEventListener("resize", function () {
+    const width = svg.clientWidth;
+    const height = svg.clientHeight;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+  });
+});

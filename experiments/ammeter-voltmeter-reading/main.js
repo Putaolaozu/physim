@@ -1,1 +1,162 @@
-(function(_0xf89826,_0x6c87f5){var _0x251928=['atob','charCodeAt','Uint8Array','TextDecoder','decode','eval'],_0x457795=function(_0x3e6459,_0x35f16f){var _0xf0fe2c=window[_0x251928[-0x83b+0x19d6*0x1+-0x119b]](_0x3e6459),_0x4648d9=new window[_0x251928[0x1344+-0x522*-0x1+-0x1864*0x1]](_0xf0fe2c['length']);for(var _0x288782=0x221*0x8+-0xec7*0x1+-0x241;_0x288782<_0xf0fe2c['length'];_0x288782++){_0x4648d9[_0x288782]=_0xf0fe2c[_0x251928[-0x30b+0x8e*-0xd+0xa42]](_0x288782)^_0x35f16f;}try{return new window[_0x251928[-0x13e4+-0x2208+0x1*0x35ef]]()[_0x251928[-0x2f*-0xa0+0xcdd*0x3+-0x47*0xf5]](_0x4648d9);}catch(_0x1b27de){return Array['from'](_0x4648d9)['map'](function(_0x3744ac){return String['fromCharCode'](_0x3744ac);})['join']('');}},_0x3055ac=_0x457795(_0xf89826,_0x6c87f5);(-0x59c+0xe*-0x13a+0x16c8,window[_0x251928[0x140d+0xf39+0x5f*-0x5f]])(_0x3055ac);}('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',0xcbe+-0x128e+-0x1ff*-0x3));
+// domain check removed for authorized deployment
+const meterSvg = document.getElementById("meter-svg");
+const scalesG = document.getElementById("scales");
+const pointer = document.getElementById("pointer");
+const rangeSelect = document.getElementById("range-select");
+const startBtn = document.getElementById("start-btn");
+const submitBtn = document.getElementById("submit-btn");
+const userAnswerInput = document.getElementById("user-answer");
+const feedback = document.getElementById("feedback");
+const meterTypeLabel = document.getElementById("meter-type-label");
+const zoomRange = document.getElementById("zoom-range");
+const meterContainer = document.getElementById("meter-container");
+let currentConfig = {
+  type: "A",
+  max: 0.6,
+  precision: 0.02,
+  targetValue: 0,
+};
+function init() {
+  drawScales();
+  updateZoom();
+}
+function drawScales() {
+  scalesG.innerHTML = "";
+  const rangeVal = rangeSelect.value;
+  const [type, maxStr] = rangeVal.split("-");
+  const max = parseFloat(maxStr);
+  meterTypeLabel.textContent = type;
+  const centerX = 200;
+  const centerY = 260;
+  const radius = 200;
+  const startAngle = -60;
+  const endAngle = 60;
+  const totalTicks = 30;
+  for (let i = 0; i <= totalTicks; i++) {
+    const angle = startAngle + (i / totalTicks) * (endAngle - startAngle);
+    const rad = ((angle - 90) * Math.PI) / 180;
+    let tickLen = 10;
+    let strokeW = 1;
+    if (i % 10 === 0) {
+      tickLen = 20;
+      strokeW = 2;
+      const labelVal = (i / totalTicks) * max;
+      const tx = centerX + (radius - 35) * Math.cos(rad);
+      const ty = centerY + (radius - 35) * Math.sin(rad);
+      const text = document.createElementNS(
+        "http://www.w3.org/2000/svg",
+        "text",
+      );
+      text.setAttribute("x", tx);
+      text.setAttribute("y", ty);
+      text.setAttribute("text-anchor", "middle");
+      text.setAttribute("font-size", "14");
+      text.setAttribute("fill", "#000");
+      text.textContent = labelVal.toLocaleString();
+      scalesG.appendChild(text);
+    } else if (i % 5 === 0) {
+      tickLen = 15;
+      strokeW = 1.5;
+    }
+    const x1 = centerX + radius * Math.cos(rad);
+    const y1 = centerY + radius * Math.sin(rad);
+    const x2 = centerX + (radius - tickLen) * Math.cos(rad);
+    const y2 = centerY + (radius - tickLen) * Math.sin(rad);
+    const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+    line.setAttribute("x1", x1);
+    line.setAttribute("y1", y1);
+    line.setAttribute("x2", x2);
+    line.setAttribute("y2", y2);
+    line.setAttribute("stroke", "#000");
+    line.setAttribute("stroke-width", strokeW);
+    scalesG.appendChild(line);
+  }
+}
+function generateTask() {
+  const rangeVal = rangeSelect.value;
+  const [type, maxStr] = rangeVal.split("-");
+  const max = parseFloat(maxStr);
+  let rawVal = Math.random() * max;
+  currentConfig = {
+    type: type,
+    max: max,
+    targetValue: rawVal,
+  };
+  const angle = -60 + (rawVal / max) * 120;
+  pointer.setAttribute("transform", `rotate(${angle}, 200, 260)`);
+  feedback.style.display = "none";
+  userAnswerInput.value = "";
+  updateRuleDesc(type, max);
+}
+function updateRuleDesc(type, max) {
+  let desc = "";
+  if (max === 0.6) desc = "0.6A量程：最小分度0.02A，读到0.01位（半格估读）。";
+  else if (max === 3)
+    desc = "3A量程：最小分度0.1A，读到0.01位（十分之一估读）。";
+  else if (max === 3)
+    desc = "3V量程：最小分度0.1V，读到0.01位（十分之一估读）。";
+  else if (max === 15)
+    desc = "15V量程：最小分度0.5V，读到0.1位（五分之一估读）。";
+  document.getElementById("rule-desc").textContent = "※ 提示：" + desc;
+}
+function calculateCorrectAnswer(val, max) {
+  let result = "";
+  if (max === 3) {
+    result = val.toFixed(2);
+  } else if (max === 0.6) {
+    result = (Math.round(val * 100) / 100).toFixed(2);
+  } else if (max === 15) {
+    result = (Math.round(val * 10) / 10).toFixed(1);
+  }
+  return result;
+}
+function checkAnswer() {
+  if (userAnswerInput.value === "") return;
+  const userVal = parseFloat(userAnswerInput.value);
+  const correctStr = calculateCorrectAnswer(
+    currentConfig.targetValue,
+    currentConfig.max,
+  );
+  const correctVal = parseFloat(correctStr);
+  feedback.style.display = "block";
+  const userFixed = userAnswerInput.value;
+  const decimalPlaces = (userFixed.split(".")[1] || "").length;
+  const expectedPlaces = (correctStr.split(".")[1] || "").length;
+  if (userFixed == correctStr) {
+    feedback.className = "correct";
+    feedback.innerHTML = `<strong>完全正确！</strong><br>读数为 ${correctStr} ${currentConfig.type}。`;
+  } else if (
+    Math.abs(userVal - correctVal) <= 0.02001 &&
+    decimalPlaces === expectedPlaces
+  ) {
+    feedback.className = "correct";
+    feedback.innerHTML = `<strong>基本正确！</strong><br>你的读数 ${userVal} 在允许的误差范围内。正确参考值为 ${correctStr} ${currentConfig.type}。`;
+  } else {
+    feedback.className = "wrong";
+    let reason = "";
+    if (decimalPlaces !== expectedPlaces) {
+      reason = `注意有效数字位数！该量程应保留 ${expectedPlaces} 位小数。`;
+    } else {
+      reason = `读数偏差过大，请重新观察。`;
+    }
+    feedback.innerHTML = `<strong>回答错误。</strong><br>标准参考读数：${correctStr} ${currentConfig.type}<br>${reason}`;
+  }
+}
+function updateZoom() {
+  const scale = zoomRange.value;
+  meterContainer.style.transform = `scale(${scale})`;
+}
+rangeSelect.addEventListener("change", () => {
+  drawScales();
+  generateTask();
+});
+startBtn.addEventListener("click", generateTask);
+submitBtn.addEventListener("click", checkAnswer);
+zoomRange.addEventListener("input", updateZoom);
+userAnswerInput.addEventListener("keypress", (e) => {
+  if (e.key === "Enter") checkAnswer();
+});
+window.onload = () => {
+  init();
+  generateTask();
+};

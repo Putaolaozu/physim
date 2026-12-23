@@ -1,10 +1,142 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-
-<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
-<head><!--tp:⁡‍⁤‍⁡⁣⁠​--><script src="../../assets/js/experiment-ui.js"></script>
-<meta charset="utf-8"/><meta content="noindex,follow" name="robots"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>安培力演示 (Ampère's Force Demo)</title><link rel="stylesheet" href="style.css"><script src="../../assets/vendor/js/vendor/cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="../../assets/vendor/js/vendor/cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script><link rel="stylesheet" href="index-attributes.css">
-</head><body><div id="error-overlay"><div id="error-box"><h3 class="physim-inline-1">Error</h3><p id="error-text">Unknown Error</p><button class="physim-inline-2" data-physim-events="e1">关闭提示</button></div></div><header id="main-header"><h1>演示安培力的大小与方向</h1></header><div id="canvas-container"></div><div id="ui-panel"><h2>参数控制台</h2><h3 class="section-title physim-inline-3">环境磁场 (B)</h3><div class="control-group"><label>磁感应强度 By (绿色)</label><div class="input-row"><input id="range-b" max="5" min="-5" step="0.1" type="range" value="2.0"/> <input id="num-b" type="number" value="2.0"/></div></div><h3 class="section-title">电流向量 (I)</h3><div class="control-group"><label>电流 Ix (X轴分量)</label><div class="input-row"><input id="range-ix" max="5" min="-5" step="0.1" type="range" value="3.0"/> <input id="num-ix" type="number" value="3.0"/></div></div><div class="control-group"><label>电流 Iy (Y轴分量)</label><div class="input-row"><input id="range-iy" max="5" min="-5" step="0.1" type="range" value="0.0"/> <input id="num-iy" type="number" value="0.0"/></div></div><div class="control-group"><label>电流 Iz (Z轴分量)</label><div class="input-row"><input id="range-iz" max="5" min="-5" step="0.1" type="range" value="2.0"/> <input id="num-iz" type="number" value="2.0"/></div></div><div id="force-output"><span class="result-label">安培力大小 |F| :</span> <span class="result-text" id="force-magnitude">0.00</span></div><h3 class="section-title">颜色图例</h3><div class="legend-container"><div class="legend-item"><div class="color-box physim-inline-4"></div>电流 (I)</div><div class="legend-item"><div class="color-box physim-inline-5"></div>磁场 (B)</div><div class="legend-item"><div class="color-box physim-inline-6"></div><strong>安培力 (F)</strong></div><div class="legend-item"><div class="color-box physim-inline-7"></div>导线</div></div><div id="conclusion-box"><div class="conclusion-title">物理原理与结论：</div><div class="formula-display"><strong>F</strong> = <strong>I</strong> × <strong>B</strong> · L</div><div class="theory-text"><p><strong>大小：</strong> F = BIL sinθ (θ为B与I夹角)</p><p><strong>方向/左手定则：</strong> 磁感线穿掌心，四指指电流，拇指指安培力。</p></div></div></div><script src="index-inline-1.js"></script><button id="tp-fs-btn" title="\u5168\u5c4f"><svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"></path></svg></button><script src="index-events.js"></script>
-</body>
-
+  <meta content="text/html;charset=utf-8" http-equiv="content-type" />
+  <head>
+    <!--tp:⁡‍⁤‍⁡⁣⁠​-->
+    <script src="../../assets/js/experiment-ui.js"></script>
+    <meta charset="utf-8" />
+    <meta content="noindex,follow" name="robots" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>安培力演示 (Ampère's Force Demo)</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="../../assets/vendor/js/vendor/cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="../../assets/vendor/js/vendor/cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <link rel="stylesheet" href="index-attributes.css" />
+  </head>
+  <body>
+    <div id="error-overlay">
+      <div id="error-box">
+        <h3 class="physim-inline-1">Error</h3>
+        <p id="error-text">Unknown Error</p>
+        <button class="physim-inline-2" data-physim-events="e1">
+          关闭提示
+        </button>
+      </div>
+    </div>
+    <header id="main-header"><h1>演示安培力的大小与方向</h1></header>
+    <div id="canvas-container"></div>
+    <div id="ui-panel">
+      <h2>参数控制台</h2>
+      <h3 class="section-title physim-inline-3">环境磁场 (B)</h3>
+      <div class="control-group">
+        <label>磁感应强度 By (绿色)</label>
+        <div class="input-row">
+          <input
+            id="range-b"
+            max="5"
+            min="-5"
+            step="0.1"
+            type="range"
+            value="2.0"
+          />
+          <input id="num-b" type="number" value="2.0" />
+        </div>
+      </div>
+      <h3 class="section-title">电流向量 (I)</h3>
+      <div class="control-group">
+        <label>电流 Ix (X轴分量)</label>
+        <div class="input-row">
+          <input
+            id="range-ix"
+            max="5"
+            min="-5"
+            step="0.1"
+            type="range"
+            value="3.0"
+          />
+          <input id="num-ix" type="number" value="3.0" />
+        </div>
+      </div>
+      <div class="control-group">
+        <label>电流 Iy (Y轴分量)</label>
+        <div class="input-row">
+          <input
+            id="range-iy"
+            max="5"
+            min="-5"
+            step="0.1"
+            type="range"
+            value="0.0"
+          />
+          <input id="num-iy" type="number" value="0.0" />
+        </div>
+      </div>
+      <div class="control-group">
+        <label>电流 Iz (Z轴分量)</label>
+        <div class="input-row">
+          <input
+            id="range-iz"
+            max="5"
+            min="-5"
+            step="0.1"
+            type="range"
+            value="2.0"
+          />
+          <input id="num-iz" type="number" value="2.0" />
+        </div>
+      </div>
+      <div id="force-output">
+        <span class="result-label">安培力大小 |F| :</span>
+        <span class="result-text" id="force-magnitude">0.00</span>
+      </div>
+      <h3 class="section-title">颜色图例</h3>
+      <div class="legend-container">
+        <div class="legend-item">
+          <div class="color-box physim-inline-4"></div>
+          电流 (I)
+        </div>
+        <div class="legend-item">
+          <div class="color-box physim-inline-5"></div>
+          磁场 (B)
+        </div>
+        <div class="legend-item">
+          <div class="color-box physim-inline-6"></div>
+          <strong>安培力 (F)</strong>
+        </div>
+        <div class="legend-item">
+          <div class="color-box physim-inline-7"></div>
+          导线
+        </div>
+      </div>
+      <div id="conclusion-box">
+        <div class="conclusion-title">物理原理与结论：</div>
+        <div class="formula-display">
+          <strong>F</strong> = <strong>I</strong> × <strong>B</strong> · L
+        </div>
+        <div class="theory-text">
+          <p><strong>大小：</strong> F = BIL sinθ (θ为B与I夹角)</p>
+          <p>
+            <strong>方向/左手定则：</strong>
+            磁感线穿掌心，四指指电流，拇指指安培力。
+          </p>
+        </div>
+      </div>
+    </div>
+    <script src="index-inline-1.js"></script>
+    <button id="tp-fs-btn" title="\u5168\u5c4f">
+      <svg
+        fill="none"
+        height="18"
+        stroke="currentColor"
+        stroke-width="2"
+        viewbox="0 0 24 24"
+        width="18"
+      >
+        <path
+          d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"
+        ></path>
+      </svg>
+    </button>
+    <script src="index-events.js"></script>
+  </body>
 </html>

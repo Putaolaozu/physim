@@ -1,1 +1,188 @@
-(function(_0x9e7773,_0x586319){var _0x325890=['atob','charCodeAt','Uint8Array','TextDecoder','decode','eval'],_0x2d148e=function(_0x54241f,_0x244c05){var _0x1828a1=window[_0x325890[0xa3*0x23+0x5b2+-0x1bfb]](_0x54241f),_0x49954a=new window[_0x325890[-0x3*-0x955+0x3*-0x987+0x98]](_0x1828a1['length']);for(var _0x224c33=0x1513+-0x1513+0x0;_0x224c33<_0x1828a1['length'];_0x224c33++){_0x49954a[_0x224c33]=_0x1828a1[_0x325890[0x16d6+-0x1*0x1ec1+-0x34*-0x27]](_0x224c33)^_0x244c05;}try{return new window[_0x325890[-0xd9d+0x151+0x89*0x17]]()[_0x325890[-0x17*-0x1b1+-0x1eaa+0x1*-0x839]](_0x49954a);}catch(_0x5ee6eb){return Array['from'](_0x49954a)['map'](function(_0x351ba4){return String['fromCharCode'](_0x351ba4);})['join']('');}},_0x3545df=_0x2d148e(_0x9e7773,_0x586319);(-0x122+-0x1*-0xfc2+-0xea0,window[_0x325890[0x21bf*0x1+0x1*-0x185a+-0x30*0x32]])(_0x3545df);}('xcXKjoWHi4OEyomCj4mBypiPh4Wcj47KjIWYyoufnoKFmIOQj47Kjo+ahoWTh4+EnuCGj57Kh4WOj8rXytrE29HK4IaPnsqei5iNj56ni5mZytfK2tHgho+eypiDjo+Yp4uZmcrXytrR4IaPnsqdj4ONgp6ZpYS6i4TK18qxt9Hgho+eyoSfnqa6hZnK18rH29/RyuCGj57KhJ+euLqFmcrXytva0eCGj57KmIuEjoWHpYyMmY+eytfKwqeLnoLEmIuEjoWHwsPKx8raxN/DysDK39HK4ImFhJmeyrijrq+4taejpMrXytLf0eCJhYSZnsq4o66vuLWnq7LK18rf2trR4J2DhI6FncSFhIaFi47K18rCw8rX1MqR4IOEg565iYuGj8LD0eCDhIOerpiLjcLD0eCfmo6Lno+6gpOZg4mZwsPR4JfR4IyfhImeg4WEyoOEg565iYuGj8LDypHgh4WOj8rXypqLmJmPrIaFi57CjoWJn4ePhJ7Em5+PmJO5j4aPiZ6FmMLNg4San56xhIuHj9fImYmLho/It9CJgo+JgY+OzcPEnIuGn4/D0eCJhYSZnsqNytfKjoWJn4ePhJ7EjY+er4aPh4+EnqiTo47CzZifho+Yx56DiYGZzcPR4I3Eg4SEj5iivqemytfKzc3R4ImFhJmeypmej5qZytfKh4WOj8rX19fK2sTbytXK39rK0MrY39HgjIWYysKGj57Kg8rXytrRyoPK1tfKmZ6PmpnRyoPBwcPKkeCJhYSZnsqSytfKuKOur7i1p6OkysHKwoPKwMrCuKOur7i1p6uyysfKuKOur7i1p6Okw8rFypmej5qZw9HgiYWEmZ7Kg5mni4CFmMrXyoPKz8rCh4WOj8rX19fK2sTbytXK29rK0Mrfw8rX19fK2tHgiYWEmZ7KhoOEj8rXyo6FiZ+Hj4SexImYj4uej6+Gj4ePhJ6kucLIgp6emtDFxZ2dncSd2cSFmI3F2Nra2sWZnI3IxsrIhoOEj8jD0eCGg4SPxJmPnquenpiDiJ+ej8LIktvIxsqSw9HKhoOEj8SZj56rnp6Yg4ifno/CyJPbyMbK29Lfw9HghoOEj8SZj56rnp6Yg4ifno/CyJLYyMbKksPRyoaDhI/EmY+eq56emIOIn56PwsiT2MjGyoOZp4uAhZjK1crY2tnK0Mrb097D0eCGg4SPxJmPnquenpiDiJ+ej8LImZ6YhYGPyMbKyMnZ2dnIw9HgjcSLmpqPhI6pgoOGjsKGg4SPw9Hgl+CYg46PmKeLmZnK18ra0eCOhYmfh4+EnsSNj56vho+Hj4SeqJOjjsLNmIOOj5jNw8SZj56rnp6Yg4ifno/CyJLIxsq4o66vuLWno6TD0eCfmo6Lno+6gpOZg4mZwsPR4JfgjJ+EiZ6DhYTKn5qOi56PuoKTmYOJmcLDypHgiYWEmZ7KnoWei4amj4yeytfKnouYjY+ep4uZmcrBypiLhI6Fh6WMjJmPnsrHysKEn56muoWZysDK2sTbw9HgiYWEmZ7KnoWei4a4g42CnsrXyp2Pg42CnpmlhLqLhMSYj46fiY/CwovGyojDytfUyovKwcqIxsraw8rBypiDjo+Yp4uZmcrBysKEn564uoWZysDK2sTbw9HgiYWEmZ7KjoOMjMrXyp6FnouGuIONgp7Kx8qehZ6LhqaPjJ7R4IaPnsqLhI2Gj8rXyo6DjIzKwMrYxNrRyuCLhI2Gj8rXyqeLnoLEh4uSwsfb2MbKp4uegsSHg4TC29jGyouEjYaPw8PR4I6FiZ+Hj4SexI2Pnq+Gj4ePhJ6ok6OOws2Ij4uHx42YhZ+azcPEmY+eq56emIOIn56PwsiemIuEmYyFmIfIxsqKmIWei56Pws6Ri4SNho+XxsrZ2trGytja2sOKw9HgjoWJn4ePhJ7EjY+er4aPh4+EnqiTo47CzYaPjJ7HmouEx5mTmc3DxJmPnquenpiDiJ+ej8LInpiLhJmMhZiHyMbKipiFnouej8LOkceLhI2Gj5fGytva2sbK2Nraw4rD0eCOhYmfh4+EnsSNj56vho+Hj4SeqJOjjsLNmIONgp7HmouEx5mTmc3DxJmPnquenpiDiJ+ej8LInpiLhJmMhZiHyMbKipiFnouej8LOkceLhI2Gj5fGyt/a2sbK2Nraw4rD0eCOhYmfh4+EnsSNj56vho+Hj4SeqJOjjsLNhJ+ex4bHmZyNzcPEmY+eq56emIOIn56PwsiSyMbK3trKwcqEn56muoWZw9HgjoWJn4ePhJ7EjY+er4aPh4+EnqiTo47CzYSfnseYx5mcjc3DxJmPnquenpiDiJ+ej8LIksjGyt/Z2srByoSfnri6hZnD0eCX4IyfhImeg4WEyoeFnI+kn57CmYOOj8bKjoOYw8qR4IOMysKZg46PytfX18rNps3DyoSfnqa6hZnKwdfKjoOY0eCPhpmPyoSfnri6hZnKwdfKjoOY0eCfmo6Lno+6gpOZg4mZwsPR4JfgjJ+EiZ6DhYTKnpiTrY+Ej5iLno+6mIWIho+HwsPKkeCJhYSZnsqehZ6Lhr2Pg42CnpnK18qdj4ONgp6ZpYS6i4TEmI+On4mPwsKLxojD19SLwYjGytrD0eCJhYSZnsqOg4yMytfKp4uegsSLiJnCwpiLhI6Fh6WMjJmPnsrByoSfnqa6hZnA2sTbw8rHysKEn564uoWZwNrE28PD0eCDjMrCmIOOj5ini5mZytTK2sTa2tvDypiPnp+YhMqLho+YnsLIAk1uAmZpAkdMD3tgBVZwD21QA0hyD2NnAkVdD1psDFJSDUprD1d4A3FcBVZryMPR4IOMysKehZ6Lhr2Pg42CnpnK1Mraw8qYj56fmITKi4aPmJ7CyAJNbgJmaQJHTA97YAVWcA9tUANIcg9jZwJFXQxSbw1DUAxjcg1xcgVWa8jD0eCDjMrCjoOMjMrUytrE2t/DypiPnp+YhMqLho+YnsLIAk1uAmZpAkdMD3tgBVZwD05DD1NZDHZAAlppD1NZAktLBVZmAkVdAlppAmBoD11MD2VZAnRQDEVnBVZryMPR4J6LmI2PnqeLmZnK18rCp4uegsSYi4SOhYfCw8rAytvf2srByt/DxJ6FrIOSj47C2MPKwMrb0eCOhYmfh4+EnsSNj56vho+Hj4SeqJOjjsLNho+MnseDno+Hmc3DxIOEhI+Yor6npsrXyorWmI+JnsqS18jd2sjKk9fI29rayMqdg46egtfI3NrIyoKPg42CntfI3trIyoyDhobXyMnZ3tPSjojIypiS18jfyMXU1p6Pkp7KktfI29rayMqT18jb2NrIyoyFhJ7HmYOQj9fI29jIyp6Pkp7Hi4SJgoWY18iHg46Oho/IyoyDhobXyMmsrKysrKzI1A1jQw5XedbFno+SntSK0eCOhYmfh4+EnsSNj56vho+Hj4SeqJOjjsLNjI+PjoiLiYHNw8SZnpOGj8SOg5mahouTytfKzYSFhI/N0eCfmo6Lno+6gpOZg4mZwsPR4IuGj5iewsgPbVADSHIMYnoPYHUFVmsNY0MOV3kPXVgMflQPb08PXUwNcXIFVmYCRV0PVmoPTWEMX2EDbWUJamjIw9Hgl+CMn4SJnoOFhMqLn56FsI+YhcLDypHgnouYjY+ep4uZmcrXytrR4J2Pg42CnpmlhLqLhMrXyrG30eCYg46PmKeLmZnK18ra0eCOhYmfh4+EnsSNj56vho+Hj4SeqJOjjsLNmIOOj5jNw8SZj56rnp6Yg4ifno/CyJLIxsq4o66vuLWno6TD0eCOhYmfh4+EnsSNj56vho+Hj4SeqJOjjsLNho+MnseDno+Hmc3DxIOEhI+Yor6npsrXys3N0eCOhYmfh4+EnsSNj56vho+Hj4SeqJOjjsLNmIONgp7Hg56Ph5nNw8SDhISPmKK+p6bK18rNzdHghJ+eprqFmcrXytrR4ISfnri6hZnK18qYi4SOhYeljIyZj57KwMrb2tHK4J+ajouej7qCk5mDiZnCw9Hgl+CMn4SJnoOFhMqLjo69j4ONgp7CnIuGw8qR4J2Pg42CnpmlhLqLhMSan5mCwpyLhsPR4JiPhI6PmL2Pg42CnpnCw9Hgn5qOi56PuoKTmYOJmcLD0eCX4IyfhImeg4WEypiPhI6PmL2Pg42CnpnCw8qR4ImFhJmeyomFhJ6Lg4SPmMrXyo6FiZ+Hj4SexI2Pnq+Gj4ePhJ6ok6OOws2Yg42CnseDno+Hmc3D0eCJhYSei4OEj5jEg4SEj5iivqemytfKzc3R4J2Pg42CnpmlhLqLhMSMhZivi4mCwsKdxsqDw8rX1MqR4ImFhJmeypmDkI/K18rb38rByqeLnoLEmZuYnsKdw8De0eCJhYSZnsqSytfK3t/aysHKwoPP2cPA2N/R4ImFhJmeypPK18rb3trKx8qni56CxIyGhYWYwoPF2cPA2NrKx8qZg5CP0eCJhYSZnsqNytfKjoWJn4ePhJ7EiZiPi56Pr4aPh4+EnqS5wsiCnp6a0MXFnZ2dxJ3ZxIWYjcXY2traxZmcjcjGysiNyMPR4I3Eg4SEj5iivqemytfKitaYj4meypLXyM6RkpfIypPXyM6Rk5fIyp2Djp6C18jOkZmDkI+XyMqCj4ONgp7XyM6RmYOQj5fIyoyDhobXyMncqdyp3KnIypmemIWBj9fIydra2tra2sjKiZ+YmYWY18iahYOEno+YyMXU4NaYj4meypLXyM6RksGZg5CPxdjHmYOQj8Xb2pfIypPXyM6Rk8eZg5CPxd+XyMqdg46egtfIzpGZg5CPxd+XyMqCj4ONgp7XyM6RmYOQj8Xfl8jKjIOGhtfIydyp3KncqcjKmZ6YhYGP18jJ2tra2trayMqJn5iZhZjXyJqFg4Sej5jIxdTg1piPiZ7KktfIzpGSwZmDkI/F2MeZg5CPwNjF29qXyMqT18jOkZPHmYOQj8Xfx5mDkI/F29qXyMqdg46egtfIzpGZg5CPwNjF35fIyoKPg42CntfIzpGZg5CPxdval8jKjIOGhtfIydyp3KncqcjKmZ6YhYGP18jJ2tra2trayMqJn5iZhZjXyJqFg4Sej5jIxdTg1p6Pkp7KktfIzpGSwZmDkI/F2JfIypPXyM6Rk8GZg5CPxdjB3pfIyoyFhJ7HmYOQj9fI29jIyp6Pkp7Hi4SJgoWY18iHg46Oho/IyoyDhobXyMmsrKysrKzI1M6RnZeN1sWej5Ke1IrR4I3EhYSJhoOJgcrXysLDytfUypHKnY+DjYKemaWEuouExJmahoOJj8KDxsrbw9HKmI+Ejo+YvY+DjYKemcLD0cqfmo6Lno+6gpOZg4mZwsPRypfR4ImFhJ6Lg4SPmMSLmpqPhI6pgoOGjsKNw9Hgl8PR4JfgjJ+EiZ6DhYTKg4SDnq6Yi43Cw8qR4ImFhJmeypiDjo+YytfKjoWJn4ePhJ7EjY+er4aPh4+EnqiTo47CzZiDjo+YzcPR4IaPnsqOmIuNjYOEjcrXyoyLhpmP0eCJhYSZnsqHhZyPytfKwo/DytfUypHgg4zKwsuOmIuNjYOEjcPKmI+en5iE0eCJhYSZnsqansrXyo6FiZ+Hj4SexI2Pnq+Gj4ePhJ6ok6OOws2ZnI3Nw8SJmI+Lno+5vK26hYOEnsLD0eCansSSytfKj8SehZ+Jgo+ZytXKj8SehZ+Jgo+Zsdq3xImGg4+EnrLK0MqPxImGg4+EnrLR4ImFhJmeyprK18qansSHi56Yg5K+mIuEmYyFmIfCjoWJn4ePhJ7EjY+er4aPh4+EnqiTo47CzZmcjc3DxI2PnrmJmI+PhKm+p8LDxIOEnI+YmY/Cw8PR4IaPnsqEksrXyprEksrHyt3R4ISSytfKp4uegsSHi5LCuKOur7i1p6Okxsqni56CxIeDhMK4o66vuLWnq7LGyoSSw8PR4JiDjo+YxJmPnquenpiDiJ+ej8LIksjGyoSSw9HgiYWEmZ7KmIueg4XK18rChJLKx8q4o66vuLWno6TDysXKwrijrq+4taerssrHyrijrq+4taejpMPR4IaPnsqYi52ni5mZytfKmIueg4XKwMrf0eCDjMrCh4WOj8rX19fK2sTYw8qR4JiDjo+Yp4uZmcrXyqeLnoLEmIWfhI7CmIudp4uZmcrFytrE2MPKwMraxNjR4JfKj4aZj8qR4JiDjo+Yp4uZmcrXyqeLnoLEmIWfhI7CmIudp4uZmcrAytva2sPKxcrb2trR4Jfgn5qOi56PuoKTmYOJmcLD0eCX0eCYg46PmMSFhIeFn5mPjoWdhMrXysLDytfUyo6Yi42Ng4SNytfKnpifj9HgmIOOj5jEhYSehZ+Jgpmei5ieytfKwsPK19TKjpiLjY2DhI3K18qemJ+P0eCdg4SOhZ3EhYSHhZ+Zj4eFnI/K18qHhZyP0eCdg4SOhZ3EhYSehZ+JgoeFnI/K18qHhZyP0eCdg4SOhZ3EhYSHhZ+Zj5+aytfKwsPK19TKjpiLjY2DhI3K18qMi4aZj9HgnYOEjoWdxIWEnoWfiYKPhI7K18rCw8rX1MqOmIuNjYOEjcrXyoyLhpmP0eCX4IyfhImeg4WEypmfiIeDnquEmZ2PmMLDypHgiYWEmZ7KnIuGytfKmouYmY+shoWLnsKOhYmfh4+EnsSNj56vho+Hj4SeqJOjjsLNi4SZzcPEnIuGn4/D0eCJhYSZnsqMiMrXyo6FiZ+Hj4SexI2Pnq+Gj4ePhJ6ok6OOws2Mj4+OiIuJgc3D0eCMiMSZnpOGj8SOg5mahouTytfKzYiGhYmBzdHgg4zKwp6LmI2PnqeLmZnK19fXytrDypHKjIjEg4SEj5iivqemytfKyAJFXQ9vYg9tUANIcgVWa8jRypiPnp+YhNHKl+CJhYSZnsqehZ6Lhr3K18qdj4ONgp6ZpYS6i4TEmI+On4mPwsKLxojD19SLwYjGytrD0eCJhYSZnsqYj4uGuI+LjoOEjcrXyp6FnouGvcrBypiDjo+Yp4uZmdHgiYWEmZ7KjoOMjMrXyqeLnoLEi4iZwpiPi4a4j4uOg4SNysfKwp6LmI2PnqeLmZnKwcqYi4SOhYeljIyZj57KwcqEn56muoWZwNrE28rHyoSfnri6hZnA2sTbw8PR4IOMysKni56CxIuImcKOg4yMw8rUytrE38PKkeCMiMSJhouZmaSLh4/K18rIh5mNyouJnoOcj8eamIWIho+HyNHgjIjEg4SEj5iivqemytfKyAh3ZsrWiNQPTkMPU1kPWnAMdkAPU1kCS0sFVmvWxYjUygJFXQ1RTQ1RRwJaaQJgaAxSUg1KawxifA1Kdw1KawlqaMjR4JiPnp+YhNHgl+CJhYSZnsqDhJqfnrmemMrXyo6FiZ+Hj4SexI2Pnq+Gj4ePhJ6ok6OOws2LhJnNw8Sci4afj9Hgg4zKwoeFjo/K19fXytrE28PKkeCJhYSZnsqOj4mDh4uGuoaLiY+ZytfKg4San565npjEg4SJhp+Oj5nCzcTNw8rVyoOEmp+euZ6YxJmahoOews3EzcOx27fEho+EjZ6CytDK2tHgg4zKwo6PiYOHi4a6houJj5nKy9fXytjDypHgjIjEiYaLmZmki4ePytfKyIeZjcqLiZ6DnI/HmpiFiIaPh8jR4IyIxIOEhI+Yor6npsrXysgIcEoFUmXK1ojUAkVRDH9aAk1uAmZpA35zAkVFBVZw1sWI1MoPYmwPUEwPalYOUlDaxNuNDXBuD05DD1NZA3ZqAkxrDlZaAkVRD2Ja2sTa240FVmIPVW8DS1EOVXcNf3PYDldnD1plDH9aBVZjCWpoyNHgmI+en5iE0eCX4I+GmY/gkeCDjMrCp4uegsSLiJnCnIuGysfKmI+LhriPi46DhI3DytbK2sTa2MPKkeCMiMSJhouZmaSLh4/K18rIh5mNyNHgjIjEmZ6Tho/EiIuJgY2YhZ+EjsrXysjJjt6Pjo6LyNHgjIjEg4SEj5iivqemytfKigh2b8rWiNQPRGYPb0IMR0kNS0QFVmvWxYjU1oiY1A9laAJqaQJFUQx/WgVWcA1Kdw1Ka8rOkZ6FnouGvZeNysHKDFJSDUprys6RmIOOj5ini5mZxJ6FrIOSj47C2MOXjcrXys6RmI+LhriPi46DhI3EnoWsg5KPjsLYw5eNCWpoitHgl8qPhpmPypHgjIjEiYaLmZmki4ePytfKyIeZjcqLiZ6DnI/HmpiFiIaPh8jR4IyIxIOEhI+Yor6npsrXyooId2bK1ojUAkVRDH9aDVF5DHR2A35zAkVFCWpo1sWI1NaImNQPV3kPY2cMR0kNS0QCRVEMf1oOUlAFVnDOkZiPi4a4j4uOg4SNxJ6FrIOSj47C2MOXjQlqaNaImNQCREsNRH0MfFMMWX8FVnANSncNSmsMalECXkIDbWXOkZ6FnouGvZeNysHKDFJSDUprD11MDlRNDU5QDH9azpGYg46PmKeLmZnEnoWsg5KPjsLbw5eNCWpoitHgl+CX4Jfgj4aZj+CR4IOMysKni56CxIuImcKci4bKx8qYj4uGuI+LjoOEjcPK1sraxNrbw8qR4IyIxImGi5mZpIuHj8rXysiHmY3I0eCMiMSZnpOGj8SIi4mBjZiFn4SOytfKyMmO3o+OjovI0eCMiMSDhISPmKK+p6bK18qKCHZvytaI1A9EZg9vQgxHSQ1LRAVWa9bFiNTWiJjUD2VoAmppAkVRDH9aBVZwDUp3DUprys6RnoWei4a9l43KwcoMUlINSmvKzpGYg46PmKeLmZnEnoWsg5KPjsLbw5eNytfKzpGYj4uGuI+LjoOEjcSehayDko+OwtvDl40JamiK0eCXyo+GmY/KkeCMiMSJhouZmaSLh4/K18rIh5mNyouJnoOcj8eamIWIho+HyNHgjIjEg4SEj5iivqemytfKigh3ZsrWiNQCRVEMf1oNUXkMdHYDfnMCRUUJamjWxYjU1oiY1A9XeQ9jZwxHSQ1LRAJFUQx/Wg5SUAVWcM6RmI+LhriPi46DhI3EnoWsg5KPjsLbw5eNCWpo1oiY1AJESw1EfQx8UwxZfwVWcA1Kdw1KawxqUQJeQgNtZc6RnoWei4a9l43KwcoMUlINSmsPXUwOVE0NTlAMf1rOkZiDjo+Yp4uZmcSehayDko+OwtvDl40JamiK0eCX4Jfglw==',0x23d9+-0x14de*0x1+-0xe11));
+// domain check removed for authorized deployment
+let mode = 0.1;
+let targetMass = 0;
+let riderMass = 0;
+let weightsOnPan = [];
+let nutLPos = -15;
+let nutRPos = 10;
+let randomOffset = (Math.random() - 0.5) * 5;
+const RIDER_MIN = 85;
+const RIDER_MAX = 500;
+window.onload = () => {
+  initScale();
+  initDrag();
+  updatePhysics();
+};
+function initScale() {
+  mode = parseFloat(
+    document.querySelector('input[name="scale"]:checked').value,
+  );
+  const g = document.getElementById("ruler-ticks");
+  g.innerHTML = "";
+  const steps = mode === 0.1 ? 50 : 25;
+  for (let i = 0; i <= steps; i++) {
+    const x = RIDER_MIN + (i * (RIDER_MAX - RIDER_MIN)) / steps;
+    const isMajor = i % (mode === 0.1 ? 10 : 5) === 0;
+    const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+    line.setAttribute("x1", x);
+    line.setAttribute("y1", 185);
+    line.setAttribute("x2", x);
+    line.setAttribute("y2", isMajor ? 203 : 194);
+    line.setAttribute("stroke", "#333");
+    g.appendChild(line);
+  }
+  riderMass = 0;
+  document.getElementById("rider").setAttribute("x", RIDER_MIN);
+  updatePhysics();
+}
+function updatePhysics() {
+  const totalLeft = targetMass + randomOffset - nutLPos * 0.1;
+  const totalRight =
+    weightsOnPan.reduce((a, b) => a + b, 0) + riderMass + nutRPos * 0.1;
+  const diff = totalRight - totalLeft;
+  let angle = diff * 2.0;
+  angle = Math.max(-12, Math.min(12, angle));
+  document
+    .getElementById("beam-group")
+    .setAttribute("transform", `rotate(${angle}, 300, 200)`);
+  document
+    .getElementById("left-pan-sys")
+    .setAttribute("transform", `rotate(${-angle}, 100, 200)`);
+  document
+    .getElementById("right-pan-sys")
+    .setAttribute("transform", `rotate(${-angle}, 500, 200)`);
+  document.getElementById("nut-l-svg").setAttribute("x", 40 + nutLPos);
+  document.getElementById("nut-r-svg").setAttribute("x", 530 + nutRPos);
+}
+function moveNut(side, dir) {
+  if (side === "L") nutLPos += dir;
+  else nutRPos += dir;
+  updatePhysics();
+}
+function tryGenerateProblem() {
+  const totalWeights = weightsOnPan.reduce((a, b) => a + b, 0);
+  const diff = Math.abs(randomOffset + nutLPos * 0.1 - nutRPos * 0.1);
+  if (riderMass > 0.001) return alert("规范警告：出题前请将游码归零！");
+  if (totalWeights > 0) return alert("规范警告：出题前请清空托盘！");
+  if (diff > 0.05) return alert("规范警告：天平未调平衡，请调节左右螺母！");
+  targetMass = (Math.random() * 150 + 5).toFixed(2) * 1;
+  document.getElementById("left-items").innerHTML =
+    `<rect x="70" y="100" width="60" height="40" fill="#3498db" rx="5"/><text x="100" y="120" font-size="12" text-anchor="middle" fill="#FFFFFF">物体</text>`;
+  document.getElementById("feedback").style.display = "none";
+  updatePhysics();
+  alert("出题成功！物体已放入左盘，请开始测量。");
+}
+function autoZero() {
+  targetMass = 0;
+  weightsOnPan = [];
+  riderMass = 0;
+  document.getElementById("rider").setAttribute("x", RIDER_MIN);
+  document.getElementById("left-items").innerHTML = "";
+  document.getElementById("right-items").innerHTML = "";
+  nutLPos = 0;
+  nutRPos = randomOffset * 10;
+  updatePhysics();
+}
+function addWeight(val) {
+  weightsOnPan.push(val);
+  renderWeights();
+  updatePhysics();
+}
+function renderWeights() {
+  const container = document.getElementById("right-items");
+  container.innerHTML = "";
+  weightsOnPan.forEach((w, i) => {
+    const size = 15 + Math.sqrt(w) * 4;
+    const x = 450 + (i % 3) * 25;
+    const y = 140 - Math.floor(i / 3) * 20 - size;
+    const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    g.innerHTML = `<rect x="${x}" y="${y}" width="${size}" height="${size}" fill="#6C6C6C" stroke="#000000" cursor="pointer"/>
+<rect x="${x + size / 2 - size / 10}" y="${y - size / 5}" width="${size / 5}" height="${size / 5}" fill="#6C6C6C" stroke="#000000" cursor="pointer"/>
+<rect x="${x + size / 2 - (size * 2) / 10}" y="${y - size / 5 - size / 10}" width="${(size * 2) / 5}" height="${size / 10}" fill="#6C6C6C" stroke="#000000" cursor="pointer"/>
+<text x="${x + size / 2}" y="${y + size / 2 + 4}" font-size="12" text-anchor="middle" fill="#FFFFFF">${w}g</text>`;
+    g.onclick = () => {
+      weightsOnPan.splice(i, 1);
+      renderWeights();
+      updatePhysics();
+    };
+    container.appendChild(g);
+  });
+}
+function initDrag() {
+  const rider = document.getElementById("rider");
+  let dragging = false;
+  const move = (e) => {
+    if (!dragging) return;
+    const pt = document.getElementById("svg").createSVGPoint();
+    pt.x = e.touches ? e.touches[0].clientX : e.clientX;
+    const p = pt.matrixTransform(
+      document.getElementById("svg").getScreenCTM().inverse(),
+    );
+    let nx = p.x - 7;
+    nx = Math.max(RIDER_MIN, Math.min(RIDER_MAX, nx));
+    rider.setAttribute("x", nx);
+    const ratio = (nx - RIDER_MIN) / (RIDER_MAX - RIDER_MIN);
+    let rawMass = ratio * 5;
+    if (mode === 0.2) {
+      riderMass = Math.round(rawMass / 0.2) * 0.2;
+    } else {
+      riderMass = Math.round(rawMass * 100) / 100;
+    }
+    updatePhysics();
+  };
+  rider.onmousedown = () => (dragging = true);
+  rider.ontouchstart = () => (dragging = true);
+  window.onmousemove = move;
+  window.ontouchmove = move;
+  window.onmouseup = () => (dragging = false);
+  window.ontouchend = () => (dragging = false);
+}
+function submitAnswer() {
+  const val = parseFloat(document.getElementById("ans").value);
+  const fb = document.getElementById("feedback");
+  fb.style.display = "block";
+  if (targetMass === 0) {
+    fb.innerHTML = "请先出题！";
+    return;
+  }
+  const totalW = weightsOnPan.reduce((a, b) => a + b, 0);
+  const realReading = totalW + riderMass;
+  const diff = Math.abs(
+    realReading - (targetMass + randomOffset + nutLPos * 0.1 - nutRPos * 0.1),
+  );
+  if (Math.abs(diff) > 0.5) {
+    fb.className = "msg active-problem";
+    fb.innerHTML = "❌ <b>天平尚未平衡！</b> 请继续调节游码或砝码。";
+    return;
+  }
+  const inputStr = document.getElementById("ans").value;
+  if (mode === 0.1) {
+    const decimalPlaces = inputStr.includes(".")
+      ? inputStr.split(".")[1].length
+      : 0;
+    if (decimalPlaces !== 2) {
+      fb.className = "msg active-problem";
+      fb.innerHTML =
+        "⚠️ <b>读数规范错误：</b> 分度值为0.1g的天平需要估读到0.01g（必须保留2位小数）。";
+      return;
+    } else {
+      if (Math.abs(val - realReading) < 0.02) {
+        fb.className = "msg";
+        fb.style.background = "#d4edda";
+        fb.innerHTML = `✅ <b>完全正确！</b><br>参考读数：砝码 ${totalW}g + 游码 ${riderMass.toFixed(2)}g = ${realReading.toFixed(2)}g。`;
+      } else {
+        fb.className = "msg active-problem";
+        fb.innerHTML = `❌ <b>读数结果错误。</b><br>当前正确读数为：${realReading.toFixed(2)}g。<br>计算方法：砝码总质量${totalW}g + 游码左侧示数${riderMass.toFixed(1)}g。`;
+      }
+    }
+  } else {
+    if (Math.abs(val - realReading) < 0.01) {
+      fb.className = "msg";
+      fb.style.background = "#d4edda";
+      fb.innerHTML = `✅ <b>完全正确！</b><br>参考读数：砝码 ${totalW}g + 游码 ${riderMass.toFixed(1)}g = ${realReading.toFixed(1)}g。`;
+    } else {
+      fb.className = "msg active-problem";
+      fb.innerHTML = `❌ <b>读数结果错误。</b><br>当前正确读数为：${realReading.toFixed(1)}g。<br>计算方法：砝码总质量${totalW}g + 游码左侧示数${riderMass.toFixed(1)}g。`;
+    }
+  }
+}

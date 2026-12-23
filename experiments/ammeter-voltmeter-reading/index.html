@@ -1,9 +1,154 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-
-<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
-<head><!--tp:⁡‍⁤‍⁡⁣⁠​--><script src="../../assets/js/experiment-ui.js"></script>
-<meta charset="utf-8"/><meta content="width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1" name="viewport"/><meta content="TensorPhys 高中物理实验器材练习「电流表及电压表读数练习」，用于学习仪器的使用或读数。" name="description"/><title>电流表及电压表读数练习 — TensorPhys 物理仿真实验室</title><link rel="stylesheet" href="index-style-1.css"><link rel="stylesheet" href="index-attributes.css">
-</head><body><div class="container"><div class="left-panel"><div id="meter-container"><svg id="meter-svg" viewbox="0 0 400 300" xmlns="http://www.w3.org/2000/svg"><rect fill="#333" height="280" rx="15" width="380" x="10" y="10"></rect><rect fill="#eee" height="200" rx="10" width="350" x="25" y="25"></rect><g id="scales"></g><text fill="#000" font-size="30" font-weight="bold" id="meter-type-label" text-anchor="middle" x="200" y="170">A</text><g id="pointer-group"><line id="pointer" stroke="#e74c3c" stroke-linecap="round" stroke-width="3" x1="200" x2="200" y1="260" y2="50"></line><circle cx="200" cy="260" fill="#222" r="8"></circle></g><rect fill="#333" height="50" rx="15" width="380" x="10" y="225"></rect><circle cx="200" cy="260" fill="#ccc" r="12" stroke="#999" stroke-width="1"></circle><line stroke="#666" stroke-width="2" x1="192" x2="208" y1="260" y2="260"></line></svg></div></div><div class="right-panel"><h2>电表读数练习</h2><div class="control-group"><label>请输入读数：</label> <input id="user-answer" placeholder="在此输入你的结果" step="0.001" type="number"/> <button id="submit-btn">提交答案</button></div><div id="feedback"></div><div class="rules-info" id="rule-desc">※ 提示：请注意估读规则。</div><div class="control-group"><label>选择电表类型及量程：</label> <select id="range-select"><option value="A-0.6">电流表 (0 ~ 0.6A)</option><option value="A-3">电流表 (0 ~ 3A)</option><option value="V-3">电压表 (0 ~ 3V)</option><option value="V-15">电压表 (0 ~ 15V)</option></select></div><button id="start-btn">生成新题目</button><hr/><div class="zoom-controls"><span>缩放显示：</span> <input id="zoom-range" max="2" min="0.5" step="0.1" type="range" value="1"/></div><script src="main.js"></script></div></div><link rel="stylesheet" href="index-style-2.css"><button id="tp-fs-btn" title="\u5168\u5c4f"><svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"></path></svg></button></body>
-
+  <meta content="text/html;charset=utf-8" http-equiv="content-type" />
+  <head>
+    <!--tp:⁡‍⁤‍⁡⁣⁠​-->
+    <script src="../../assets/js/experiment-ui.js"></script>
+    <meta charset="utf-8" />
+    <meta
+      content="width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1"
+      name="viewport"
+    />
+    <meta
+      content="TensorPhys 高中物理实验器材练习「电流表及电压表读数练习」，用于学习仪器的使用或读数。"
+      name="description"
+    />
+    <title>电流表及电压表读数练习 — TensorPhys 物理仿真实验室</title>
+    <link rel="stylesheet" href="index-style-1.css" />
+    <link rel="stylesheet" href="index-attributes.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="left-panel">
+        <div id="meter-container">
+          <svg
+            id="meter-svg"
+            viewbox="0 0 400 300"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <rect
+              fill="#333"
+              height="280"
+              rx="15"
+              width="380"
+              x="10"
+              y="10"
+            ></rect>
+            <rect
+              fill="#eee"
+              height="200"
+              rx="10"
+              width="350"
+              x="25"
+              y="25"
+            ></rect>
+            <g id="scales"></g>
+            <text
+              fill="#000"
+              font-size="30"
+              font-weight="bold"
+              id="meter-type-label"
+              text-anchor="middle"
+              x="200"
+              y="170"
+            >
+              A
+            </text>
+            <g id="pointer-group">
+              <line
+                id="pointer"
+                stroke="#e74c3c"
+                stroke-linecap="round"
+                stroke-width="3"
+                x1="200"
+                x2="200"
+                y1="260"
+                y2="50"
+              ></line>
+              <circle cx="200" cy="260" fill="#222" r="8"></circle>
+            </g>
+            <rect
+              fill="#333"
+              height="50"
+              rx="15"
+              width="380"
+              x="10"
+              y="225"
+            ></rect>
+            <circle
+              cx="200"
+              cy="260"
+              fill="#ccc"
+              r="12"
+              stroke="#999"
+              stroke-width="1"
+            ></circle>
+            <line
+              stroke="#666"
+              stroke-width="2"
+              x1="192"
+              x2="208"
+              y1="260"
+              y2="260"
+            ></line>
+          </svg>
+        </div>
+      </div>
+      <div class="right-panel">
+        <h2>电表读数练习</h2>
+        <div class="control-group">
+          <label>请输入读数：</label>
+          <input
+            id="user-answer"
+            placeholder="在此输入你的结果"
+            step="0.001"
+            type="number"
+          />
+          <button id="submit-btn">提交答案</button>
+        </div>
+        <div id="feedback"></div>
+        <div class="rules-info" id="rule-desc">※ 提示：请注意估读规则。</div>
+        <div class="control-group">
+          <label>选择电表类型及量程：</label>
+          <select id="range-select">
+            <option value="A-0.6">电流表 (0 ~ 0.6A)</option>
+            <option value="A-3">电流表 (0 ~ 3A)</option>
+            <option value="V-3">电压表 (0 ~ 3V)</option>
+            <option value="V-15">电压表 (0 ~ 15V)</option>
+          </select>
+        </div>
+        <button id="start-btn">生成新题目</button>
+        <hr />
+        <div class="zoom-controls">
+          <span>缩放显示：</span>
+          <input
+            id="zoom-range"
+            max="2"
+            min="0.5"
+            step="0.1"
+            type="range"
+            value="1"
+          />
+        </div>
+        <script src="main.js"></script>
+      </div>
+    </div>
+    <link rel="stylesheet" href="index-style-2.css" /><button
+      id="tp-fs-btn"
+      title="\u5168\u5c4f"
+    >
+      <svg
+        fill="none"
+        height="18"
+        stroke="currentColor"
+        stroke-width="2"
+        viewbox="0 0 24 24"
+        width="18"
+      >
+        <path
+          d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"
+        ></path>
+      </svg>
+    </button>
+  </body>
 </html>
