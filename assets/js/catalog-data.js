@@ -4607,30 +4607,6 @@ window.PHYSIM_CATALOG = {
       ],
     },
     {
-      id: "exp-279",
-      title: "气体压强的微观解释",
-      icon: "🔬",
-      href: "experiments/microscopic-gas-pressure/index.html",
-      originCategory: "热学",
-      originSubcategory: "分子动理论",
-      domainId: "thermal",
-      domainSub: "分子动理论",
-      textbookTags: [
-        {
-          bookId: "s3",
-          chapterId: "s3-1",
-        },
-        {
-          bookId: "s3",
-          chapterId: "s3-2",
-        },
-        {
-          bookId: "s3",
-          chapterId: "s3-3",
-        },
-      ],
-    },
-    {
       id: "exp-280",
       title: "晶体结构的微观演示",
       icon: "💎",
