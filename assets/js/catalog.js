@@ -1,661 +1,716 @@
 (function () {
   "use strict";
-  var _0x2fa76f = document["querySelector"](".nav-toggle"),
-    _0x33878d = document["getElementById"]("mobileMenu");
-  if (_0x2fa76f && _0x33878d) {
-    var _0x2aaf65 = function (_0x1e39ab) {
-      var _0x1f5786 =
-        !_0x1e39ab && _0x33878d["contains"](document["activeElement"]);
-      ((_0x33878d["hidden"] = !_0x1e39ab),
-        _0x2fa76f["setAttribute"](
-          "aria-expanded",
-          _0x1e39ab ? "true" : "false",
-        ),
-        _0x2fa76f["setAttribute"](
-          "aria-label",
-          _0x1e39ab ? "关闭菜单" : "打开菜单",
-        ));
-      if (_0x1f5786) _0x2fa76f["focus"]();
-    };
-    (_0x2fa76f["addEventListener"]("click", function () {
-      _0x2aaf65(_0x33878d["hidden"]);
-    }),
-      _0x33878d["addEventListener"]("click", function (_0x54ebf6) {
-        if (_0x54ebf6["target"]["closest"]("a")) _0x2aaf65(![]);
-      }),
-      document["addEventListener"]("keydown", function (_0x5a32c7) {
-        _0x5a32c7["key"] === "Escape" &&
-          !_0x33878d["hidden"] &&
-          (_0x2aaf65(![]), _0x2fa76f["focus"]());
-      }),
-      document["addEventListener"]("click", function (_0x122258) {
-        if (_0x33878d["hidden"]) return;
-        if (
-          !_0x33878d["contains"](_0x122258["target"]) &&
-          !_0x2fa76f["contains"](_0x122258["target"])
-        )
-          _0x2aaf65(![]);
-      }),
-      window["addEventListener"]("resize", function () {
-        if (
-          window["innerWidth"] >= 0x24c6 + 0x193 * 0xb + 0x3217 * -0x1 &&
-          !_0x33878d["hidden"]
-        )
-          _0x2aaf65(![]);
-      }));
+
+  // catalog-data.js 负责数据；本文件负责目录分组、页面渲染和交互。
+  const CATALOG = window.PHYSIM_CATALOG;
+  if (!CATALOG) {
+    console.error(
+      "Physim catalog data was not loaded. Check that catalog-data.js is loaded before catalog.js.",
+    );
+    return;
   }
-  var _0x4f4b3a = document["getElementById"]("cardGrid");
-  if (!_0x4f4b3a) return;
-  var _0x24bb95 = Array["prototype"]["slice"]["call"](
-    _0x4f4b3a["querySelectorAll"](".card"),
-  );
-  if (!_0x24bb95["length"]) return;
-  var _0x14ee1a = document["getElementById"]("filterBar"),
-    _0x3f7ea5 = _0x14ee1a && _0x14ee1a["querySelector"](".filter-row.primary"),
-    _0x1d8d22 =
-      _0x14ee1a && _0x14ee1a["querySelector"](".filter-row.secondary"),
-    _0x449f96 = _0x14ee1a && _0x14ee1a["querySelector"](".sub-select"),
-    _0x54c552 = document["getElementById"]("searchBox"),
-    _0x39ef5a = document["querySelector"](".search-box\x20.clear"),
-    _0x36dde6 = document["getElementById"]("mainTitle"),
-    _0x831ff1 = document["getElementById"]("breadcrumb"),
-    _0x4d520d = document["getElementById"]("statCount"),
-    _0x14771c = document["getElementById"]("emptyState"),
-    _0xa4a48e = (_0x4f4b3a["getAttribute"]("data-page-name") ||
-      document["title"]["split"]("\x20-\x20")[
-        -0x519 + 0x2 * 0x56e + 0x1 * -0x5c3
-      ] ||
-      "目录")["trim"](),
-    _0x198c64 = [],
-    _0x1c0d13 = {},
-    _0x4a7f42 = {},
-    _0x53e19e = {};
-  _0x24bb95["forEach"](function (_0xa50518) {
-    var _0x5837ce = _0xa50518["getAttribute"]("data-cat") || "",
-      _0x53ea13 = _0xa50518["getAttribute"]("data-sub") || "";
-    _0x5837ce &&
-      _0x198c64["indexOf"](_0x5837ce) <
-        -0x3 * -0xb5d + 0x1 * -0x8e1 + -0xc9b * 0x2 &&
-      (_0x198c64["push"](_0x5837ce), (_0x1c0d13[_0x5837ce] = []));
-    _0x4a7f42[_0x5837ce] =
-      (_0x4a7f42[_0x5837ce] || 0x1 * 0x18be + 0x1661 * -0x1 + -0xb * 0x37) +
-      (0x12a + -0x53 * 0x26 + 0xb29);
-    if (_0x5837ce && _0x53ea13) {
-      if (
-        _0x1c0d13[_0x5837ce]["indexOf"](_0x53ea13) <
-        0x1f24 + 0x2265 + -0x13 * 0x373
-      )
-        _0x1c0d13[_0x5837ce]["push"](_0x53ea13);
-      _0x53e19e[_0x5837ce + "|" + _0x53ea13] =
-        (_0x53e19e[_0x5837ce + "|" + _0x53ea13] ||
-          -0x236f * 0x1 + 0x8c5 + 0x1aaa) +
-        (-0x2199 + -0x8 * 0x152 + 0x2c2a);
-    }
+
+  const { DATA, BOOKS, DOMAINS } = CATALOG;
+  const generalId = "general";
+  const bookMap = new Map(BOOKS.map((book) => [book.id, book]));
+  const chapterMap = new Map();
+
+  BOOKS.forEach((book) => {
+    book.chapters.forEach((chapter) => {
+      chapterMap.set(chapter.id, {
+        ...chapter,
+        bookId: book.id,
+        bookLabel: book.label,
+      });
+    });
   });
-  var _0x141176 =
-      Object["keys"](_0x53e19e)["length"] > -0x847 + 0x1a12 * -0x1 + 0x2259,
-    _0x1bf26f = { cat: "", sub: "", q: "" },
-    _0x5f48a3 = document["body"]["getAttribute"]("data-layout") === "grouped",
-    _0x5edead = _0x5f48a3 && _0x141176,
-    _0x1b1238 = {},
-    _0x597f13 = [];
-  function _0x19889d(_0x2566fe, _0x48361e) {
-    return _0x5edead ? _0x2566fe + "|" + (_0x48361e || "") : _0x2566fe;
+
+  const domainMap = new Map(DOMAINS.map((domain) => [domain.id, domain]));
+  const els = {
+    sidebar: document.getElementById("sidebar"),
+    search: document.getElementById("searchInput"),
+    clear: document.getElementById("clearSearch"),
+    tabs: Array.from(document.querySelectorAll(".view-tab")),
+    breadcrumb: document.getElementById("breadcrumb"),
+    title: document.getElementById("resultsTitle"),
+    subtitle: document.getElementById("resultsSubtitle"),
+    count: document.getElementById("resultCount"),
+    catalog: document.getElementById("catalogContent"),
+    empty: document.getElementById("emptyState"),
+    total: document.getElementById("totalPill"),
+  };
+
+  const state = {
+    view: "textbook",
+    query: "",
+  };
+
+  let sectionObserver = null;
+
+  function cloneTemplate(id) {
+    const template = document.getElementById(id);
+    if (!template) throw new Error(`Missing HTML template: #${id}`);
+    return template.content.cloneNode(true);
   }
-  var _0x114aef = document["getElementById"]("recentBar"),
-    _0x5babdd = _0x114aef && _0x114aef["querySelector"](".recent-list"),
-    _0x3e234a =
-      "tp-recent-" +
-      (_0x4f4b3a["getAttribute"]("data-recent-key") || _0xa4a48e),
-    _0x21f543 = 0x1b80 + -0x1931 * 0x1 + 0xc5 * -0x3;
-  function _0x3813d9(_0x32f70e) {
-    return String(_0x32f70e)["replace"](/[^\w\u4e00-\u9fa5]+/g, "-");
+
+  function role(root, name) {
+    const node = root.querySelector(`[data-role="${name}"]`);
+    if (!node) throw new Error(`Missing data-role="${name}" in HTML template`);
+    return node;
   }
-  function _0x5ec09f() {
-    var _0x1ec5ea = document["createDocumentFragment"]();
-    (_0x24bb95["forEach"](function (_0x3c1336) {
-      var _0x32f50b = _0x3c1336["getAttribute"]("data-cat") || "",
-        _0x5543ef = _0x3c1336["getAttribute"]("data-sub") || "",
-        _0xc889e2 = _0x19889d(_0x32f50b, _0x5543ef),
-        _0x2bd5c3 = _0x1b1238[_0xc889e2];
-      (!_0x2bd5c3 &&
-        ((_0x2bd5c3 = document["createElement"]("section")),
-        (_0x2bd5c3["className"] = "cat-section"),
-        (_0x2bd5c3["id"] =
-          "cat-" +
-          _0x3813d9(
-            _0x5edead ? _0x32f50b + "-" + (_0x5543ef || "其他") : _0x32f50b,
-          )),
-        _0x2bd5c3["setAttribute"]("data-cat", _0x32f50b),
-        _0x2bd5c3["setAttribute"]("data-sub", _0x5543ef),
-        (_0x2bd5c3["innerHTML"] =
-          "<h2\x20class=\x22cat-head\x22><span\x20class=\x22cat-prefix\x22></span><span\x20class=\x22cat-name\x22></span><span\x20class=\x22n\x22></span></h2><div\x20class=\x22cat-list\x22></div>"),
-        (_0x2bd5c3["querySelector"](".cat-prefix")["textContent"] = _0x5edead
-          ? _0x32f50b + "\x20·\x20"
-          : ""),
-        (_0x2bd5c3["querySelector"](".cat-name")["textContent"] = _0x5edead
-          ? _0x5543ef || "其他"
-          : _0x32f50b),
-        (_0x1b1238[_0xc889e2] = _0x2bd5c3),
-        _0x597f13["push"](_0x2bd5c3),
-        _0x1ec5ea["appendChild"](_0x2bd5c3)),
-        _0x2bd5c3["querySelector"](".cat-list")["appendChild"](_0x3c1336));
-    }),
-      _0x597f13["forEach"](function (_0x279c9d) {
-        _0x279c9d["querySelector"](".n")["textContent"] =
-          _0x279c9d["querySelectorAll"](".card")["length"] + "\x20项";
-      }));
-    if (_0x14771c && _0x14771c["parentNode"] === _0x4f4b3a)
-      _0x4f4b3a["insertBefore"](_0x1ec5ea, _0x14771c);
-    else _0x4f4b3a["appendChild"](_0x1ec5ea);
-    _0x4f4b3a["setAttribute"]("data-grouped", "true");
+
+  function setText(root, name, value) {
+    role(root, name).textContent = value == null ? "" : String(value);
   }
-  function _0x5e74f9() {
-    try {
-      var _0x3cfbf7 = JSON["parse"](localStorage["getItem"](_0x3e234a) || "[]");
-      return Array["isArray"](_0x3cfbf7)
-        ? _0x3cfbf7["filter"](function (_0x39d682) {
-            return (
-              _0x39d682 &&
-              typeof _0x39d682["href"] === "string" &&
-              typeof _0x39d682["title"] === "string"
-            );
-          })["slice"](
-            -0x1961 + -0x52 * 0x5f + -0x37cf * -0x1,
-            -0xd * 0x2b + -0x1f46 + 0x217b,
+
+  function makeAnchorId(prefix, value) {
+    return `${prefix}-${encodeURIComponent(String(value))}`;
+  }
+
+  function itemAnchorId(item) {
+    const key = item.id ?? item.href ?? DATA.indexOf(item);
+    return makeAnchorId("experiment", key);
+  }
+
+  function textbookTags(item) {
+    return Array.isArray(item.textbookTags) ? item.textbookTags : [];
+  }
+
+  function chapterLabel(chapterId, compact) {
+    const chapter = chapterMap.get(chapterId);
+    if (!chapter) return "";
+    return compact
+      ? `${chapter.number} ${chapter.title}`
+      : `${chapter.bookLabel} · ${chapter.number} ${chapter.title}`;
+  }
+
+  function matchesSearch(item, rawQuery) {
+    const query = rawQuery.trim().toLocaleLowerCase();
+    if (!query) return true;
+
+    const chapters = textbookTags(item)
+      .map((tag) => chapterLabel(tag.chapterId, false))
+      .join(" ");
+    const bookNames = textbookTags(item)
+      .map((tag) => bookMap.get(tag.bookId)?.label || "")
+      .join(" ");
+    const domain = domainMap.get(item.domainId)?.title || "";
+    const haystack = [
+      item.title,
+      item.originCategory,
+      item.originSubcategory,
+      item.domainSub,
+      domain,
+      chapters,
+      bookNames,
+      item.href,
+    ]
+      .join(" ")
+      .toLocaleLowerCase();
+
+    return haystack.includes(query);
+  }
+
+  function matchingItems() {
+    return DATA.filter((item) => matchesSearch(item, state.query));
+  }
+
+  // 一个实验可能关联多个章节。主卡片只放在分类顺序中最靠前的章节，
+  // 其他章节用“关联实验”文字链接回主卡片，既能按章节查找，也不重复实验记录。
+  function primaryTextbookTag(item) {
+    const tags = textbookTags(item);
+    for (const book of BOOKS) {
+      for (const chapter of book.chapters) {
+        if (
+          tags.some(
+            (tag) => tag.bookId === book.id && tag.chapterId === chapter.id,
           )
-        : [];
-    } catch (_0x5f32dc) {
-      return [];
-    }
-  }
-  function _0x13a801(_0x3e9672) {
-    for (
-      var _0x3123db = -0xe95 * 0x1 + -0x462 + -0x12f7 * -0x1;
-      _0x3123db < _0x24bb95["length"];
-      _0x3123db++
-    )
-      if (_0x24bb95[_0x3123db]["getAttribute"]("href") === _0x3e9672)
-        return _0x24bb95[_0x3123db];
-    return null;
-  }
-  function _0x264c5e() {
-    if (!_0x114aef || !_0x5babdd) return;
-    var _0x56f02f = _0x5e74f9()["filter"](function (_0x64988b) {
-      return !!_0x13a801(_0x64988b["href"]);
-    });
-    if (!_0x56f02f["length"] || _0x1bf26f["q"]["trim"]()) {
-      _0x114aef["hidden"] = !![];
-      return;
-    }
-    ((_0x5babdd["innerHTML"] = _0x56f02f["map"](function (_0x35df50) {
-      var _0x121a2c = _0x13a801(_0x35df50["href"]),
-        _0x37911f = _0x121a2c && _0x121a2c["querySelector"](".card-icon");
-      return (
-        "<a\x20class=\x22recent-item\x22\x20href=\x22" +
-        _0x1de5f7(_0x35df50["href"]) +
-        "\x22><span\x20class=\x22recent-icon\x22\x20aria-hidden=\x22true\x22>" +
-        _0x1de5f7(_0x37911f ? _0x37911f["textContent"]["trim"]() : "") +
-        "</span><span\x20class=\x22recent-title\x22>" +
-        _0x1de5f7(_0x35df50["title"]) +
-        "</span></a>"
-      );
-    })["join"]("")),
-      (_0x114aef["hidden"] = ![]));
-  }
-  function _0x4b7684(_0x40af68) {
-    try {
-      var _0x243029 = _0x40af68["getAttribute"]("href"),
-        _0x44f694 = _0x40af68["querySelector"](".card-title"),
-        _0x1db80b =
-          _0x40af68["getAttribute"]("data-title") ||
-          (_0x44f694 ? _0x44f694["textContent"]["trim"]() : _0x243029),
-        _0x37aa17 = _0x5e74f9()["filter"](function (_0x4ff9c0) {
-          return _0x4ff9c0["href"] !== _0x243029;
-        });
-      (_0x37aa17["unshift"]({
-        href: _0x243029,
-        title: _0x1db80b,
-        t: Date["now"](),
-      }),
-        localStorage["setItem"](
-          _0x3e234a,
-          JSON["stringify"](
-            _0x37aa17["slice"](
-              0x23ef + 0x9e3 + 0xff * -0x2e,
-              -0x15e3 * -0x1 + -0x4f * -0x52 + -0x2f2b,
-            ),
-          ),
-        ));
-    } catch (_0x6cf17d) {}
-  }
-  function _0x3a1e9d() {
-    var _0x5652f9 = -0x2 * -0x11f + 0x1d44 * 0x1 + -0x4a * 0x6d,
-      _0x4abf6c = document["querySelector"](".site-header");
-    if (_0x4abf6c) _0x5652f9 += _0x4abf6c["offsetHeight"];
-    if (_0x14ee1a) _0x5652f9 += _0x14ee1a["offsetHeight"];
-    return _0x5652f9 + (-0xbb * -0x17 + -0x4 * -0x8e7 + -0x3461);
-  }
-  function _0x1e6fcf() {
-    return !!(
-      window["matchMedia"] &&
-      window["matchMedia"]("(prefers-reduced-motion:\x20reduce)")["matches"]
-    );
-  }
-  function _0xc7d127(_0x4e1933, _0x12ee98) {
-    var _0x260eac = _0x4e1933
-      ? _0x1b1238[_0x5edead ? _0x19889d(_0x4e1933, _0x12ee98) : _0x4e1933]
-      : _0x4f4b3a;
-    if (_0x4e1933 && _0x5edead && !_0x12ee98) _0x260eac = _0x4f4b3a;
-    if (!_0x260eac) return;
-    var _0x470d19 =
-      _0x260eac["getBoundingClientRect"]()["top"] +
-      window["pageYOffset"] -
-      _0x3a1e9d();
-    _0x21f543 = Date["now"]() + (0x22ff + 0x786 * 0x1 + -0x2701);
-    try {
-      window["scrollTo"]({
-        top: Math["max"](0x2081 + -0x261a + -0x1 * -0x599, _0x470d19),
-        behavior: _0x1e6fcf() ? "auto" : "smooth",
-      });
-    } catch (_0x3a493e) {
-      window["scrollTo"](
-        -0xe42 + -0x161e + -0x8 * -0x48c,
-        Math["max"](-0x1589 + -0x1 * -0x4d2 + 0x10b7, _0x470d19),
-      );
-    }
-  }
-  function _0x2f968f(_0x3261d0) {
-    if (!_0x3f7ea5) return;
-    Array["prototype"]["forEach"]["call"](
-      _0x3f7ea5["querySelectorAll"]("[data-cat]"),
-      function (_0x6bcba0) {
-        _0x6bcba0["setAttribute"](
-          "aria-pressed",
-          _0x6bcba0["getAttribute"]("data-cat") === _0x3261d0
-            ? "true"
-            : "false",
-        );
-      },
-    );
-  }
-  function _0x4012ec(_0x2ebbf2) {
-    if (_0x1d8d22)
-      Array["prototype"]["forEach"]["call"](
-        _0x1d8d22["querySelectorAll"]("[data-sub]"),
-        function (_0x28e566) {
-          _0x28e566["setAttribute"](
-            "aria-pressed",
-            _0x28e566["getAttribute"]("data-sub") === _0x2ebbf2
-              ? "true"
-              : "false",
-          );
-        },
-      );
-    if (_0x449f96 && _0x449f96["value"] !== _0x2ebbf2)
-      _0x449f96["value"] = _0x2ebbf2;
-  }
-  function _0x12ba39() {
-    if (!_0x597f13["length"]) return;
-    var _0x223176 = ![];
-    function _0x590676() {
-      _0x223176 = ![];
-      if (Date["now"]() < _0x21f543 || _0x1bf26f["q"]["trim"]()) return;
-      var _0x121cd6 = _0x3a1e9d(),
-        _0x4421b3 = null,
-        _0x21ef7f = -Infinity;
-      _0x597f13["forEach"](function (_0x2d4ced) {
-        if (_0x2d4ced["hidden"]) return;
-        var _0xf803a9 = _0x2d4ced["getBoundingClientRect"]()["top"];
-        _0xf803a9 <= _0x121cd6 + (0x1d47 + -0x9d * -0x3c + -0x41fb) &&
-          _0xf803a9 > _0x21ef7f &&
-          ((_0x4421b3 = _0x2d4ced), (_0x21ef7f = _0xf803a9));
-      });
-      if (_0x5edead) {
-        if (!_0x1bf26f["cat"]) return;
-        var _0x5b8ecf = _0x4421b3 ? _0x4421b3["getAttribute"]("data-sub") : "";
-        _0x5b8ecf !== _0x1bf26f["sub"] &&
-          ((_0x1bf26f["sub"] = _0x5b8ecf), _0x4012ec(_0x5b8ecf));
-      } else {
-        var _0x453400 = _0x4421b3 ? _0x4421b3["getAttribute"]("data-cat") : "";
-        _0x453400 !== _0x1bf26f["cat"] &&
-          ((_0x1bf26f["cat"] = _0x453400), _0x2f968f(_0x453400));
-      }
-    }
-    (window["addEventListener"](
-      "scroll",
-      function () {
-        !_0x223176 &&
-          ((_0x223176 = !![]), window["requestAnimationFrame"](_0x590676));
-      },
-      { passive: !![] },
-    ),
-      _0x590676());
-  }
-  function _0x1de5f7(_0x5a8b8d) {
-    return String(_0x5a8b8d)["replace"](/[&<>"']/g, function (_0x318bd4) {
-      return {
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        "\x22": "&quot;",
-        "\x27": "&#39;",
-      }[_0x318bd4];
-    });
-  }
-  function _0x448dab(_0x363f02, _0x109aa9, _0x508e2e, _0x548117) {
-    return (
-      "<button\x20type=\x22button\x22\x20class=\x22filter-btn\x22\x20aria-pressed=\x22" +
-      (_0x548117 ? "true" : "false") +
-      "\x22\x20" +
-      _0x508e2e +
-      ">" +
-      _0x1de5f7(_0x363f02) +
-      (_0x109aa9 != null
-        ? "\x20<span\x20class=\x22n\x22>" + _0x109aa9 + "</span>"
-        : "") +
-      "</button>"
-    );
-  }
-  function _0x1be24a() {
-    if (!_0x3f7ea5) return;
-    var _0x852ac2 = _0x448dab(
-      "全部",
-      _0x24bb95["length"],
-      "data-cat=\x22\x22",
-      _0x1bf26f["cat"] === "",
-    );
-    (_0x198c64["forEach"](function (_0x420533) {
-      _0x852ac2 += _0x448dab(
-        _0x420533,
-        _0x4a7f42[_0x420533],
-        "data-cat=\x22" + _0x1de5f7(_0x420533) + "\x22",
-        _0x1bf26f["cat"] === _0x420533,
-      );
-    }),
-      (_0x3f7ea5["innerHTML"] = _0x852ac2));
-  }
-  function _0x2921e9() {
-    if (!_0x1d8d22) return;
-    var _0x4ab769 = _0x1bf26f["cat"] ? _0x1c0d13[_0x1bf26f["cat"]] || [] : [];
-    if (!_0x141176 || !_0x4ab769["length"]) {
-      _0x1d8d22["hidden"] = !![];
-      if (_0x449f96) _0x449f96["hidden"] = !![];
-      return;
-    }
-    var _0xb732cf = _0x448dab(
-      "全部" + _0x1bf26f["cat"],
-      _0x4a7f42[_0x1bf26f["cat"]],
-      "data-sub=\x22\x22",
-      _0x1bf26f["sub"] === "",
-    );
-    (_0x4ab769["forEach"](function (_0x2049c7) {
-      _0xb732cf += _0x448dab(
-        _0x2049c7,
-        _0x53e19e[_0x1bf26f["cat"] + "|" + _0x2049c7],
-        "data-sub=\x22" + _0x1de5f7(_0x2049c7) + "\x22",
-        _0x1bf26f["sub"] === _0x2049c7,
-      );
-    }),
-      (_0x1d8d22["innerHTML"] = _0xb732cf),
-      (_0x1d8d22["hidden"] = ![]),
-      _0x449f96 &&
-        ((_0x449f96["innerHTML"] =
-          "<option\x20value=\x22\x22>全部" +
-          _0x1de5f7(_0x1bf26f["cat"]) +
-          "（" +
-          _0x4a7f42[_0x1bf26f["cat"]] +
-          "）</option>" +
-          _0x4ab769["map"](function (_0x139760) {
-            return (
-              "<option\x20value=\x22" +
-              _0x1de5f7(_0x139760) +
-              "\x22" +
-              (_0x1bf26f["sub"] === _0x139760 ? "\x20selected" : "") +
-              ">" +
-              _0x1de5f7(_0x139760) +
-              "（" +
-              _0x53e19e[_0x1bf26f["cat"] + "|" + _0x139760] +
-              "）</option>"
-            );
-          })["join"]("")),
-        (_0x449f96["hidden"] = ![])));
-  }
-  function _0x54bdc9() {
-    var _0x86df86 = _0x1bf26f["q"]["trim"]()["toLowerCase"](),
-      _0x13fa30 = -0x13 * -0xf1 + 0xf40 + -0x2123;
-    _0x24bb95["forEach"](function (_0x144185) {
-      var _0x208894 = !![];
-      if (
-        (!_0x5f48a3 || _0x5edead) &&
-        _0x1bf26f["cat"] &&
-        _0x144185["getAttribute"]("data-cat") !== _0x1bf26f["cat"]
-      )
-        _0x208894 = ![];
-      if (
-        !_0x5f48a3 &&
-        _0x208894 &&
-        _0x1bf26f["sub"] &&
-        _0x144185["getAttribute"]("data-sub") !== _0x1bf26f["sub"]
-      )
-        _0x208894 = ![];
-      if (_0x208894 && _0x86df86) {
-        var _0x5ac570 = ((_0x144185["getAttribute"]("data-title") || "") +
-          "\x20" +
-          (_0x144185["getAttribute"]("data-sub") || "") +
-          "\x20" +
-          _0x144185["textContent"])["toLowerCase"]();
-        _0x208894 =
-          _0x5ac570["indexOf"](_0x86df86) >= 0x1 * 0x35e + -0x4b3 + 0x155;
-      }
-      _0x144185["hidden"] = !_0x208894;
-      if (_0x208894) _0x13fa30++;
-    });
-    _0x5f48a3 &&
-      (_0x597f13["forEach"](function (_0x2d3e2f) {
-        _0x2d3e2f["hidden"] = !Array["prototype"]["some"]["call"](
-          _0x2d3e2f["querySelectorAll"](".card"),
-          function (_0x23ce14) {
-            return !_0x23ce14["hidden"];
-          },
-        );
-      }),
-      _0x4f4b3a["setAttribute"](
-        "data-filtered",
-        _0x1bf26f["cat"] ? "true" : "false",
-      ),
-      _0x264c5e());
-    if (_0x14771c)
-      _0x14771c["hidden"] =
-        _0x13fa30 > -0x1 * 0x1273 + -0x155a + -0x1bb * -0x17;
-    if (_0x36dde6)
-      _0x36dde6["textContent"] = _0x86df86
-        ? "搜索「" + _0x1bf26f["q"]["trim"]() + "」"
-        : _0x5f48a3
-          ? _0x1bf26f["cat"] || "全部" + _0xa4a48e
-          : _0x1bf26f["sub"] || _0x1bf26f["cat"] || "全部" + _0xa4a48e;
-    if (_0x4d520d)
-      _0x4d520d["textContent"] =
-        _0x13fa30 === _0x24bb95["length"]
-          ? "共\x20" + _0x24bb95["length"] + "\x20项"
-          : "显示\x20" +
-            _0x13fa30 +
-            "\x20/\x20" +
-            _0x24bb95["length"] +
-            "\x20项";
-    if (_0x831ff1 && _0x5f48a3)
-      _0x831ff1["innerHTML"] = _0x86df86 ? "搜索结果" : "";
-    else {
-      if (_0x831ff1) {
-        var _0x467dc6 = [
-          "<button\x20type=\x22button\x22\x20data-crumb=\x22all\x22>全部</button>",
-        ];
-        if (_0x1bf26f["cat"])
-          _0x467dc6["push"](
-            _0x1bf26f["sub"]
-              ? "<button\x20type=\x22button\x22\x20data-crumb=\x22cat\x22>" +
-                  _0x1de5f7(_0x1bf26f["cat"]) +
-                  "</button>"
-              : _0x1de5f7(_0x1bf26f["cat"]),
-          );
-        if (_0x1bf26f["sub"]) _0x467dc6["push"](_0x1de5f7(_0x1bf26f["sub"]));
-        if (_0x86df86) _0x467dc6["push"]("搜索结果");
-        _0x831ff1["innerHTML"] = _0x467dc6["join"]("\x20/\x20");
-      }
-    }
-    if (_0x39ef5a) _0x39ef5a["hidden"] = !_0x1bf26f["q"];
-  }
-  function _0x13c788(_0x269804) {
-    var _0x58c213 =
-      _0x269804 && _0x269804["querySelector"]("[aria-pressed=\x22true\x22]");
-    if (_0x58c213) _0x58c213["focus"]();
-  }
-  function _0x131917(_0x1073b2) {
-    if (_0x5f48a3 && !_0x5edead) {
-      ((_0x1bf26f["cat"] = _0x1073b2), (_0x1bf26f["sub"] = ""));
-      if (_0x1bf26f["q"]["trim"]()) {
-        _0x1bf26f["q"] = "";
-        if (_0x54c552) _0x54c552["value"] = "";
-        _0x54bdc9();
-      }
-      (_0x2f968f(_0x1073b2), _0xc7d127(_0x1073b2));
-      return;
-    }
-    var _0x56b805 =
-        _0x3f7ea5 && _0x3f7ea5["contains"](document["activeElement"]),
-      _0x46fb75 = _0x1d8d22 && _0x1d8d22["contains"](document["activeElement"]);
-    ((_0x1bf26f["cat"] = _0x1073b2),
-      (_0x1bf26f["sub"] = ""),
-      (_0x1bf26f["q"] = ""));
-    if (_0x54c552) _0x54c552["value"] = "";
-    (_0x1be24a(), _0x2921e9(), _0x54bdc9());
-    if (_0x56b805) _0x13c788(_0x3f7ea5);
-    else {
-      if (_0x46fb75) _0x13c788(_0x1d8d22["hidden"] ? _0x3f7ea5 : _0x1d8d22);
-    }
-    if (_0x5f48a3) _0xc7d127("");
-  }
-  function _0x3a5237(_0x2bf083) {
-    if (_0x5f48a3) {
-      _0x1bf26f["sub"] = _0x2bf083;
-      if (_0x1bf26f["q"]["trim"]()) {
-        _0x1bf26f["q"] = "";
-        if (_0x54c552) _0x54c552["value"] = "";
-        _0x54bdc9();
-      }
-      (_0x4012ec(_0x2bf083), _0xc7d127(_0x1bf26f["cat"], _0x2bf083));
-      return;
-    }
-    var _0x218ef5 =
-      _0x1d8d22 && _0x1d8d22["contains"](document["activeElement"]);
-    ((_0x1bf26f["sub"] = _0x2bf083), (_0x1bf26f["q"] = ""));
-    if (_0x54c552) _0x54c552["value"] = "";
-    (_0x2921e9(), _0x54bdc9());
-    if (_0x218ef5) _0x13c788(_0x1d8d22);
-  }
-  if (_0x3f7ea5)
-    _0x3f7ea5["addEventListener"]("click", function (_0x56c73a) {
-      var _0x5725fc = _0x56c73a["target"]["closest"]("[data-cat]");
-      if (_0x5725fc) _0x131917(_0x5725fc["getAttribute"]("data-cat"));
-    });
-  if (_0x1d8d22)
-    _0x1d8d22["addEventListener"]("click", function (_0x36785c) {
-      var _0x300e92 = _0x36785c["target"]["closest"]("[data-sub]");
-      if (_0x300e92) _0x3a5237(_0x300e92["getAttribute"]("data-sub"));
-    });
-  if (_0x449f96)
-    _0x449f96["addEventListener"]("change", function () {
-      _0x3a5237(_0x449f96["value"]);
-    });
-  if (_0x831ff1)
-    _0x831ff1["addEventListener"]("click", function (_0x3b8eb9) {
-      var _0x448b35 = _0x3b8eb9["target"]["closest"]("[data-crumb]");
-      if (!_0x448b35) return;
-      if (_0x448b35["getAttribute"]("data-crumb") === "all") _0x131917("");
-      else _0x3a5237("");
-    });
-  if (_0x54c552) {
-    var _0x53a931 = null;
-    (_0x54c552["addEventListener"]("input", function () {
-      (clearTimeout(_0x53a931),
-        (_0x53a931 = setTimeout(
-          function () {
-            ((_0x1bf26f["q"] = _0x54c552["value"]),
-              _0x1bf26f["q"]["trim"]() &&
-                ((_0x1bf26f["cat"] = ""),
-                (_0x1bf26f["sub"] = ""),
-                _0x1be24a(),
-                _0x2921e9()),
-              _0x54bdc9());
-          },
-          -0x2247 + -0x22b4 + 0x4573,
-        )));
-    }),
-      _0x54c552["addEventListener"]("keydown", function (_0xdaf138) {
-        _0xdaf138["key"] === "Escape" &&
-          ((_0x54c552["value"] = ""), (_0x1bf26f["q"] = ""), _0x54bdc9());
-      }));
-  }
-  if (_0x39ef5a)
-    _0x39ef5a["addEventListener"]("click", function () {
-      (_0x54c552 && ((_0x54c552["value"] = ""), _0x54c552["focus"]()),
-        (_0x1bf26f["q"] = ""),
-        _0x54bdc9());
-    });
-  function _0x3d643b() {
-    try {
-      var _0x334a30 = new URLSearchParams(
-        location["hash"]["replace"](/^#/, ""),
-      );
-      if (
-        _0x334a30["get"]("cat") &&
-        _0x198c64["indexOf"](_0x334a30["get"]("cat")) >=
-          -0x1214 + 0xbc4 * 0x2 + -0x574
-      ) {
-        ((_0x1bf26f["cat"] = _0x334a30["get"]("cat")),
-          (_0x1bf26f["sub"] =
-            _0x334a30["get"]("sub") &&
-            (_0x1c0d13[_0x1bf26f["cat"]] || [])["indexOf"](
-              _0x334a30["get"]("sub"),
-            ) >=
-              0x1f1b + 0x1 * -0x2e9 + 0x2 * -0xe19
-              ? _0x334a30["get"]("sub")
-              : ""),
-          (_0x1bf26f["q"] = ""));
-        if (_0x54c552) _0x54c552["value"] = "";
-      } else {
-        if (_0x334a30["get"]("q")) {
-          ((_0x1bf26f["cat"] = ""),
-            (_0x1bf26f["sub"] = ""),
-            (_0x1bf26f["q"] = _0x334a30["get"]("q")));
-          if (_0x54c552) _0x54c552["value"] = _0x1bf26f["q"];
-        } else {
-          ((_0x1bf26f["cat"] = ""),
-            (_0x1bf26f["sub"] = ""),
-            (_0x1bf26f["q"] = ""));
-          if (_0x54c552) _0x54c552["value"] = "";
+        ) {
+          return { bookId: book.id, chapterId: chapter.id };
         }
       }
-    } catch (_0x3f4d11) {}
-    (_0x1be24a(), _0x2921e9(), _0x54bdc9());
-    if (_0x5f48a3 && _0x1bf26f["cat"]) {
-      var _0x1a9532 = _0x1bf26f["cat"],
-        _0x1fee06 = _0x1bf26f["sub"];
-      setTimeout(
-        function () {
-          _0xc7d127(_0x1a9532, _0x1fee06);
-        },
-        0x2615 + -0x12a2 + -0x1337,
+    }
+    return null;
+  }
+
+  function buildTextbookGroups(items) {
+    const includeEmpty = !state.query.trim();
+    const groups = BOOKS.map((book) => {
+      const bookItems = items.filter((item) =>
+        textbookTags(item).some((tag) => tag.bookId === book.id),
       );
+      const chapters = book.chapters.map((chapter) => {
+        const relatedItems = bookItems.filter((item) =>
+          textbookTags(item).some(
+            (tag) => tag.bookId === book.id && tag.chapterId === chapter.id,
+          ),
+        );
+        const primaryItems = relatedItems.filter((item) => {
+          const primary = primaryTextbookTag(item);
+          return (
+            primary &&
+            primary.bookId === book.id &&
+            primary.chapterId === chapter.id
+          );
+        });
+        const references = relatedItems.filter(
+          (item) => !primaryItems.includes(item),
+        );
+
+        return {
+          id: chapter.id,
+          anchor: makeAnchorId("chapter", chapter.id),
+          number: chapter.number,
+          title: chapter.title,
+          count: relatedItems.length,
+          cards: primaryItems,
+          references,
+          visible: includeEmpty || relatedItems.length > 0,
+        };
+      });
+
+      return {
+        id: book.id,
+        anchor: makeAnchorId("book", book.id),
+        code: book.short.replace("选择性必修 ", "选必 "),
+        title: book.label,
+        subtitle: book.subtitle,
+        count: bookItems.length,
+        chapters: chapters.filter((chapter) => chapter.visible),
+        visible: includeEmpty || bookItems.length > 0,
+      };
+    }).filter((group) => group.visible);
+
+    const generalItems = items.filter(
+      (item) => textbookTags(item).length === 0,
+    );
+    const assignedItems = new Set();
+    items.forEach((item) => {
+      if (primaryTextbookTag(item)) assignedItems.add(item);
+    });
+    generalItems.forEach((item) => assignedItems.add(item));
+    const unassignedItems = items.filter((item) => !assignedItems.has(item));
+
+    if (includeEmpty || generalItems.length) {
+      groups.push({
+        id: generalId,
+        anchor: makeAnchorId("book", generalId),
+        code: "通用",
+        title: "跨册通用资源",
+        subtitle: "通用工具与辅助内容",
+        count: generalItems.length,
+        chapters: [],
+        cards: generalItems,
+        visible: true,
+      });
+    }
+
+    if (unassignedItems.length) {
+      groups.push({
+        id: "unclassified",
+        anchor: makeAnchorId("book", "unclassified"),
+        code: "其他",
+        title: "其他资源",
+        subtitle: "未匹配到现有教材章节的模型",
+        count: unassignedItems.length,
+        chapters: [],
+        cards: unassignedItems,
+        visible: true,
+      });
+    }
+
+    return groups;
+  }
+
+  function buildDomainGroups(items) {
+    const includeEmpty = !state.query.trim();
+    const groups = DOMAINS.map((domain) => {
+      const domainItems = items.filter((item) => item.domainId === domain.id);
+      const subcategories = domain.subOrder.map((name, index) => {
+        const subItems = domainItems.filter((item) => item.domainSub === name);
+        return {
+          id: name,
+          anchor: makeAnchorId("domain-sub", `${domain.id}-${name}`),
+          index: String(index + 1).padStart(2, "0"),
+          title: name,
+          count: subItems.length,
+          cards: subItems,
+          visible: includeEmpty || subItems.length > 0,
+        };
+      });
+      const knownSubcategories = new Set(domain.subOrder);
+      const unclassified = domainItems.filter(
+        (item) => !knownSubcategories.has(item.domainSub),
+      );
+      if (unclassified.length > 0) {
+        subcategories.push({
+          id: "unclassified",
+          anchor: makeAnchorId("domain-sub", `${domain.id}-unclassified`),
+          index: "其他",
+          title: "未细分",
+          count: unclassified.length,
+          cards: unclassified,
+          visible: true,
+        });
+      }
+
+      return {
+        id: domain.id,
+        anchor: makeAnchorId("domain", domain.id),
+        code: domain.title.slice(0, 1),
+        title: domain.title,
+        subtitle: domain.desc,
+        count: domainItems.length,
+        subcategories: subcategories.filter((sub) => sub.visible),
+        visible: includeEmpty || domainItems.length > 0,
+      };
+    }).filter((group) => group.visible);
+
+    const knownDomainIds = new Set(DOMAINS.map((domain) => domain.id));
+    const unclassifiedItems = items.filter(
+      (item) => !knownDomainIds.has(item.domainId),
+    );
+    if (unclassifiedItems.length) {
+      groups.push({
+        id: "unclassified-domain",
+        anchor: makeAnchorId("domain", "unclassified-domain"),
+        code: "其他",
+        title: "其他领域",
+        subtitle: "未匹配到现有物理领域的模型",
+        count: unclassifiedItems.length,
+        subcategories: [
+          {
+            id: "unclassified",
+            anchor: makeAnchorId("domain-sub", "unclassified-domain"),
+            index: "其他",
+            title: "未分类模型",
+            count: unclassifiedItems.length,
+            cards: unclassifiedItems,
+            visible: true,
+          },
+        ],
+        visible: true,
+      });
+    }
+
+    return groups;
+  }
+
+  function makeSideChapter(label, count, anchor, indexLabel) {
+    const fragment = cloneTemplate("tpl-side-chapter");
+    const button = role(fragment, "button");
+    button.dataset.scrollTo = anchor;
+    if (indexLabel) button.dataset.index = indexLabel;
+    role(fragment, "label").textContent = label;
+    role(fragment, "count").textContent = String(count);
+    return fragment;
+  }
+
+  function renderTextbookSidebar(groups) {
+    const fragment = cloneTemplate("tpl-sidebar-textbook");
+    const bookList = role(fragment, "book-list");
+
+    groups.forEach((book) => {
+      const item = cloneTemplate("tpl-side-book");
+      const button = role(item, "book-button");
+      button.dataset.scrollTo = book.anchor;
+      setText(item, "code", book.code);
+      setText(item, "label", book.title);
+      setText(item, "subtitle", book.subtitle);
+      setText(item, "count", book.count);
+
+      const chapters = role(item, "chapters");
+      book.chapters.forEach((chapter) => {
+        chapters.append(
+          makeSideChapter(
+            `${chapter.number} ${chapter.title}`,
+            chapter.count,
+            chapter.anchor,
+          ),
+        );
+      });
+      bookList.append(item);
+    });
+
+    els.sidebar.replaceChildren(fragment);
+  }
+
+  function renderDomainSidebar(groups) {
+    const fragment = cloneTemplate("tpl-sidebar-domain");
+    const domainList = role(fragment, "domain-list");
+
+    groups.forEach((domain) => {
+      const item = cloneTemplate("tpl-side-domain");
+      const button = role(item, "domain-button");
+      button.dataset.scrollTo = domain.anchor;
+      setText(item, "code", domain.code);
+      setText(item, "title", domain.title);
+      setText(item, "description", domain.subtitle);
+      setText(item, "count", domain.count);
+
+      const subcategories = role(item, "subcategories");
+      domain.subcategories.forEach((subcategory) => {
+        subcategories.append(
+          makeSideChapter(
+            subcategory.title,
+            subcategory.count,
+            subcategory.anchor,
+            subcategory.index,
+          ),
+        );
+      });
+      domainList.append(item);
+    });
+
+    els.sidebar.replaceChildren(fragment);
+  }
+
+  function renderSidebar(groups) {
+    if (state.view === "textbook") renderTextbookSidebar(groups);
+    else renderDomainSidebar(groups);
+  }
+
+  function createElement(tagName, className, text) {
+    const element = document.createElement(tagName);
+    if (className) element.className = className;
+    if (text != null) element.textContent = String(text);
+    return element;
+  }
+
+  function makeMajorHeading(group, type, index) {
+    const heading = createElement("header", "major-heading");
+    heading.id = group.anchor;
+    heading.dataset.scrollSection = "";
+
+    const copy = createElement("div", "major-heading-copy");
+    const kicker = createElement(
+      "div",
+      "section-kicker",
+      type === "textbook"
+        ? `TEXTBOOK ${String(index + 1).padStart(2, "0")}`
+        : `PHYSICS FIELD ${String(index + 1).padStart(2, "0")}`,
+    );
+    const title = createElement("h2", "", group.title);
+    const subtitle = createElement("p", "", group.subtitle || "");
+    copy.append(kicker, title);
+    if (group.subtitle) copy.append(subtitle);
+
+    const count = createElement(
+      "span",
+      "section-count major-count",
+      `${group.count} 项实验`,
+    );
+    heading.append(copy, count);
+    return heading;
+  }
+
+  function makeSubHeading(subgroup) {
+    const heading = createElement("header", "subsection-heading");
+    heading.id = subgroup.anchor;
+    heading.dataset.scrollSection = "";
+
+    const index = createElement(
+      "span",
+      "subsection-index",
+      subgroup.number || subgroup.index || "",
+    );
+    const copy = createElement("div", "subsection-heading-copy");
+    copy.append(createElement("h3", "", subgroup.title));
+    const count = createElement(
+      "span",
+      "section-count",
+      `${subgroup.count} 项`,
+    );
+    heading.append(index, copy, count);
+    return heading;
+  }
+
+  function itemTags(item) {
+    let tags = [];
+    if (state.view === "textbook") {
+      tags = textbookTags(item).map((tag) =>
+        chapterLabel(tag.chapterId, false),
+      );
+    } else {
+      if (item.domainSub) tags.push(item.domainSub);
+      const chapters = textbookTags(item).map((tag) =>
+        chapterLabel(tag.chapterId, false),
+      );
+      tags = tags.concat(chapters.slice(0, 2));
+    }
+    return [...new Set(tags)].filter(Boolean).slice(0, 3);
+  }
+
+  function makeExperimentCard(item) {
+    const fragment = cloneTemplate("tpl-experiment-card");
+    const card = fragment.querySelector(".experiment-card");
+    // 保留原实验页面的相对 href，不移动或改写实验文件路径。
+    card.setAttribute("href", item.href || "#");
+    card.id = itemAnchorId(item);
+    card.dataset.itemId = item.id == null ? "" : String(item.id);
+    setText(fragment, "icon", item.icon || "⚛");
+    setText(fragment, "title", item.title || "未命名实验");
+
+    const tags = role(fragment, "tags");
+    itemTags(item).forEach((tag, index) => {
+      const tagFragment = cloneTemplate("tpl-card-tag");
+      const tagNode = tagFragment.querySelector(".card-tag");
+      tagNode.textContent = tag;
+      if (state.view === "textbook" || index > 0)
+        tagNode.classList.add("chapter");
+      tags.append(tagFragment);
+    });
+
+    return fragment;
+  }
+
+  function renderCards(container, items) {
+    if (!items.length) return;
+    const grid = createElement("div", "cards-grid");
+    items.forEach((item) => grid.append(makeExperimentCard(item)));
+    container.append(grid);
+  }
+
+  function renderRelatedLinks(container, items) {
+    if (!items.length) return;
+    const wrapper = createElement("div", "related-block");
+    wrapper.append(
+      createElement(
+        "div",
+        "related-label",
+        "跨章节关联 · 实验已在其他章节收录",
+      ),
+    );
+    const list = createElement("div", "related-list");
+    items.forEach((item) => {
+      const link = createElement(
+        "a",
+        "related-link",
+        item.title || "未命名实验",
+      );
+      link.href = `#${itemAnchorId(item)}`;
+      link.dataset.relatedTarget = itemAnchorId(item);
+      list.append(link);
+    });
+    wrapper.append(list);
+    container.append(wrapper);
+  }
+
+  function renderTextbookContent(groups) {
+    const fragment = document.createDocumentFragment();
+
+    groups.forEach((book, bookIndex) => {
+      const section = createElement("section", "catalog-major");
+      section.append(makeMajorHeading(book, "textbook", bookIndex));
+
+      if (book.chapters && book.chapters.length) {
+        book.chapters.forEach((chapter) => {
+          const subsection = createElement("section", "catalog-subsection");
+          subsection.append(makeSubHeading(chapter));
+          if (chapter.cards.length) renderCards(subsection, chapter.cards);
+          if (chapter.references.length)
+            renderRelatedLinks(subsection, chapter.references);
+          if (!chapter.cards.length && !chapter.references.length) {
+            subsection.append(
+              createElement("p", "group-empty", "本章节暂未收录实验模型。"),
+            );
+          }
+          section.append(subsection);
+        });
+      } else if (book.cards && book.cards.length) {
+        renderCards(section, book.cards);
+      } else if (book.id === generalId) {
+        section.append(createElement("p", "group-empty", "暂无跨册通用资源。"));
+      }
+
+      fragment.append(section);
+    });
+
+    els.catalog.replaceChildren(fragment);
+  }
+
+  function renderDomainContent(groups) {
+    const fragment = document.createDocumentFragment();
+
+    groups.forEach((domain, domainIndex) => {
+      const section = createElement("section", "catalog-major");
+      section.append(makeMajorHeading(domain, "domain", domainIndex));
+
+      domain.subcategories.forEach((subcategory) => {
+        const subsection = createElement("section", "catalog-subsection");
+        subsection.append(makeSubHeading(subcategory));
+        renderCards(subsection, subcategory.cards);
+        if (!subcategory.cards.length) {
+          subsection.append(
+            createElement("p", "group-empty", "本分类暂未收录实验模型。"),
+          );
+        }
+        section.append(subsection);
+      });
+
+      fragment.append(section);
+    });
+
+    els.catalog.replaceChildren(fragment);
+  }
+
+  function renderTabs() {
+    els.tabs.forEach((tab) => {
+      const active = tab.dataset.view === state.view;
+      tab.classList.toggle("is-active", active);
+      tab.setAttribute("aria-selected", active ? "true" : "false");
+    });
+  }
+
+  function updateHeader(itemCount) {
+    const isTextbook = state.view === "textbook";
+    els.breadcrumb.textContent = isTextbook
+      ? "TEXTBOOK INDEX"
+      : "PHYSICS FIELDS";
+    els.title.textContent = isTextbook ? "按教材章节浏览" : "按物理领域浏览";
+    els.subtitle.textContent = isTextbook
+      ? "按教材与章节顺序连续展示实验；跨章节模型只保留一张主卡片。"
+      : "按物理领域与子类顺序连续展示实验；卡片中保留对应教材章节。";
+    els.count.textContent = `${itemCount} 项实验`;
+  }
+
+  function setActiveNavigation(anchorId) {
+    els.sidebar.querySelectorAll("[data-scroll-to]").forEach((button) => {
+      const active = button.dataset.scrollTo === anchorId;
+      button.classList.toggle("is-active", active);
+      if (active) button.setAttribute("aria-current", "location");
+      else button.removeAttribute("aria-current");
+    });
+  }
+
+  function observeSections() {
+    if (sectionObserver) sectionObserver.disconnect();
+    if (!("IntersectionObserver" in window)) return;
+
+    sectionObserver = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible.length) setActiveNavigation(visible[0].target.id);
+      },
+      {
+        root: null,
+        rootMargin: "-100px 0px -70px 0px",
+        threshold: 0,
+      },
+    );
+
+    els.catalog.querySelectorAll("[data-scroll-section]").forEach((section) => {
+      sectionObserver.observe(section);
+    });
+  }
+
+  function scrollToSection(anchorId) {
+    const target = document.getElementById(anchorId);
+    if (!target) return;
+    const reducedMotion = window.matchMedia?.(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    target.scrollIntoView({
+      behavior: reducedMotion ? "auto" : "smooth",
+      block: "start",
+    });
+    setActiveNavigation(anchorId);
+  }
+
+  function render(options = {}) {
+    const previousScrollY = window.scrollY;
+    const items = matchingItems();
+    const groups =
+      state.view === "textbook"
+        ? buildTextbookGroups(items)
+        : buildDomainGroups(items);
+
+    renderTabs();
+    renderSidebar(groups);
+    updateHeader(items.length);
+    els.clear.hidden = !state.query.trim();
+    els.empty.hidden = items.length > 0;
+    els.catalog.hidden = items.length === 0;
+
+    if (state.view === "textbook") renderTextbookContent(groups);
+    else renderDomainContent(groups);
+
+    observeSections();
+
+    if (options.preserveScroll) {
+      window.scrollTo(0, previousScrollY);
+    } else if (options.scrollToTop) {
+      window.scrollTo(0, 0);
     }
   }
-  (_0x5f48a3 &&
-    (_0x5ec09f(),
-    _0x4f4b3a["addEventListener"]("click", function (_0x1c59bc) {
-      var _0x554288 = _0x1c59bc["target"]["closest"]("a.card");
-      if (_0x554288) _0x4b7684(_0x554288);
-    }),
-    _0x12ba39()),
-    window["addEventListener"]("hashchange", _0x3d643b),
-    _0x3d643b());
+
+  function setView(view) {
+    if (view === state.view) return;
+    state.view = view;
+    state.query = "";
+    els.search.value = "";
+    render({ scrollToTop: true });
+  }
+
+  els.tabs.forEach((tab) => {
+    tab.addEventListener("click", () => setView(tab.dataset.view));
+  });
+
+  els.search.addEventListener("input", () => {
+    state.query = els.search.value;
+    render({ preserveScroll: true });
+  });
+
+  els.clear.addEventListener("click", () => {
+    state.query = "";
+    els.search.value = "";
+    render({ preserveScroll: true });
+    els.search.focus();
+  });
+
+  els.sidebar.addEventListener("click", (event) => {
+    const button = event.target.closest("[data-scroll-to]");
+    if (!button) return;
+    scrollToSection(button.dataset.scrollTo);
+  });
+
+  els.catalog.addEventListener("click", (event) => {
+    const link = event.target.closest("[data-related-target]");
+    if (!link) return;
+    event.preventDefault();
+    scrollToSection(link.dataset.relatedTarget);
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (
+      event.key === "/" &&
+      !["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)
+    ) {
+      event.preventDefault();
+      els.search.focus();
+    }
+
+    if (
+      event.key === "Escape" &&
+      document.activeElement === els.search &&
+      state.query
+    ) {
+      state.query = "";
+      els.search.value = "";
+      render({ preserveScroll: true });
+    }
+  });
+
+  // 完整性检查：分类标签必须能对应到已定义的教材和章节。
+  const invalidTag = DATA.flatMap((item) => textbookTags(item)).find(
+    (tag) => !bookMap.has(tag.bookId) || !chapterMap.has(tag.chapterId),
+  );
+  if (invalidTag) console.error("Invalid textbook tag:", invalidTag);
+  if (DATA.length !== 294)
+    console.warn("Unexpected catalog size:", DATA.length);
+
+  els.total.textContent = `${DATA.length} 个模型`;
+  render();
 })();

@@ -1,31 +1,95 @@
 # Physim｜高中物理仿真实验
 
-高中物理课堂交互仿真合集。项目包含 298 个实验目录。
+Physim 是一个面向高中物理课堂的交互仿真实验合集，收录 **294 个实验目录**。项目将实验页面、公共运行资源和实验目录分开组织，便于离线使用，也便于后续维护与扩展。
+
+## 项目特点
+
+- **连续浏览**：实验目录按分类顺序连续展示，可在页面中向下滚动浏览。
+- **快速定位**：侧边分类导航用于跳转到对应教材、章节或物理领域，不需要切换整页内容。
+- **分类浏览与搜索**：支持按教材或物理领域查看实验，并通过搜索快速查找。
+- **实验相对独立**：每个实验放在自己的目录中，页面结构、样式、脚本及专属资源集中管理。
+- **本地运行资源**：项目内包含部分实验所需的第三方运行库及公共资源。
 
 ## 离线使用
 
-将整个项目文件夹复制到电脑或一体机，双击根目录的 `index.html`，从目录中打开实验。
+1. 将整个 `Physim` 项目文件夹复制到电脑或教学一体机。
+2. 保持文件夹内部结构不变，不要单独移动 `index.html`、`assets` 或 `experiments`。
+3. 双击项目根目录下的 `index.html`，打开实验总目录。
+4. 在目录页面中按教材或物理领域浏览，也可以使用搜索和侧边导航定位实验。
 
-离线浏览器测试仍发现 8 个页面存在跳转或运行错误，具体见 [离线问题清单](tools/reports/offline-limitations.json)。清单中的页面需要进一步处理，课堂使用前请先验证。3D 页面也取决于设备的图形支持。
+> **注意：** 实验页面会通过相对路径引用公共脚本、样式和其他资源。移动或单独复制某个 HTML 文件，可能导致资源路径失效。离线使用时应复制完整项目目录。
 
-## 目录
+## 项目目录
 
 ```text
-index.html                  总目录
-experiments/
-  <英文实验名>/
-    index.html              页面结构
-    style.css               页面样式
-    *-inline-*.js           从原页面分离的脚本
-    *-events.js             事件绑定，按需存在
-    images/ audio/ data/     按需保存专属资源
-assets/
-  vendor/                   本地第三方库、字体及配套资源
-  css/ js/ data/            公共站点样式、脚本和数据
-tools/
-  reports/                  分批迁移及离线回归记录
+Physim/
+├─ index.html                         实验总目录入口
+├─ README.md                          项目说明
+│
+├─ experiments/                       实验页面集合（共 294 个实验目录）
+│  ├─ <英文实验名>/                    单个实验目录
+│  │  ├─ index.html                   实验页面结构
+│  │  ├─ style.css                    实验页面样式
+│  │  ├─ main.js                      实验交互与仿真逻辑
+│  │  └─ ...                          图片、音频、模型及其他专属资源
+│  └─ ...
+│
+└─ assets/                            总目录及实验共用资源
+   ├─ css/
+   │  └─ catalog.css                  总目录页面样式
+   ├─ js/
+   │  ├─ catalog.js                   总目录渲染与交互逻辑
+   │  └─ catalog-data.js              教材、章节、领域及实验目录数据
+   └─ vendor/                         本地第三方库、字体及配套资源
+      ├─ glowscript/
+      │  └─ 3.2/                      GlowScript 3.2 本地运行资源
+      └─ js/
+         └─ vendor/
+            └─ physim-filemode/
+               └─ THREE-LICENSE.txt   Three.js 相关许可文件
 ```
 
-## 本地运行库
+`experiments/` 中的实验可能包含额外的图片、音频、SVG、模型数据或其他依赖文件，以上目录树仅列出主要结构，不代表每个实验目录都只有三个文件。
 
-GlowScript 3.2、Three.js r160 和 p5.js 1.4.0 的本地版本用于离线运行。相关许可和来源见 `assets/vendor/glowscript/3.2/`、`assets/vendor/js/vendor/physim-filemode/THREE-LICENSE.txt` 及对应库文件的许可声明。
+## 主要文件说明
+
+| 文件 | 作用 |
+|---|---|
+| `index.html` | 总目录页面入口，加载页面样式、目录数据和交互脚本。 |
+| `assets/js/catalog-data.js` | 保存目录所需的数据，包括分类及实验条目。 |
+| `assets/js/catalog.js` | 根据目录数据生成页面内容，并处理分类导航、滚动定位和搜索等交互。 |
+| `assets/css/catalog.css` | 控制总目录页面的布局、排版和视觉样式。 |
+| `experiments/<英文实验名>/` | 存放单个实验的页面、脚本、样式和专属资源。 |
+| `assets/vendor/` | 存放离线运行所需的第三方库及配套文件。 |
+
+## 目录维护
+
+### 修改实验分类或目录信息
+
+优先维护 `assets/js/catalog-data.js` 中的目录数据。`catalog.js` 负责读取数据并渲染页面，不建议把教材、章节、领域或实验条目信息重复写进交互脚本。
+
+### 修改总目录页面
+
+- 页面结构及 HTML 模板：`index.html`
+- 页面交互与渲染逻辑：`assets/js/catalog.js`
+- 页面样式：`assets/css/catalog.css`
+- 教材、章节、领域和实验数据：`assets/js/catalog-data.js`
+
+修改时请保留现有文件路径及文件名，避免破坏 `index.html` 中的资源引用。
+
+### 新增实验
+
+1. 为新实验建立独立目录，放在 `experiments/` 下。
+2. 将实验页面、脚本、样式及其专属资源放入该目录。
+3. 在 `assets/js/catalog-data.js` 中补充对应的目录条目，并确保页面链接与实际文件位置一致。
+4. 检查实验页面引用的图片、音频、脚本、样式和模型文件是否都已包含在项目中。
+
+## 本地运行库与许可
+
+项目使用了以下本地运行库：
+
+- **GlowScript 3.2**
+- **Three.js r160**
+- **p5.js 1.4.0**
+
+第三方库及相关许可文件保存在 `assets/vendor/` 对应目录中。GlowScript 相关许可和来源见 `assets/vendor/glowscript/3.2/`；Three.js 相关许可见 `assets/vendor/js/vendor/physim-filemode/THREE-LICENSE.txt`，其他库请以各自目录内附带的许可声明为准。
