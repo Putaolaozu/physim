@@ -119,6 +119,8 @@
   // 其他章节用“关联实验”文字链接回主卡片，既能按章节查找，也不重复实验记录。
   function primaryTextbookTag(item) {
     const tags = textbookTags(item);
+    const instrumentTag = tags.find((tag) => tag.bookId === "instruments");
+    if (instrumentTag) return instrumentTag;
     for (const book of BOOKS) {
       for (const chapter of book.chapters) {
         if (

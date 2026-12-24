@@ -2354,6 +2354,10 @@ window.PHYSIM_CATALOG = {
       domainSub: "长度与精密测量",
       textbookTags: [
         {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
+        {
           bookId: "b1",
           chapterId: "b1-1",
         },
@@ -2374,6 +2378,10 @@ window.PHYSIM_CATALOG = {
       domainSub: "时间与运动测量",
       textbookTags: [
         {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
+        {
           bookId: "b1",
           chapterId: "b1-1",
         },
@@ -2389,6 +2397,10 @@ window.PHYSIM_CATALOG = {
       domainId: "skills",
       domainSub: "时间与运动测量",
       textbookTags: [
+        {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
         {
           bookId: "b1",
           chapterId: "b1-1",
@@ -2410,6 +2422,10 @@ window.PHYSIM_CATALOG = {
       domainSub: "力学测量仪器",
       textbookTags: [
         {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
+        {
           bookId: "b1",
           chapterId: "b1-3",
         },
@@ -2425,6 +2441,10 @@ window.PHYSIM_CATALOG = {
       domainId: "skills",
       domainSub: "电学测量仪器",
       textbookTags: [
+        {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
         {
           bookId: "b3",
           chapterId: "b3-11",
@@ -2442,6 +2462,10 @@ window.PHYSIM_CATALOG = {
       domainSub: "长度与精密测量",
       textbookTags: [
         {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
+        {
           bookId: "b1",
           chapterId: "b1-1",
         },
@@ -2458,6 +2482,10 @@ window.PHYSIM_CATALOG = {
       domainSub: "电学测量仪器",
       textbookTags: [
         {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
+        {
           bookId: "b3",
           chapterId: "b3-11",
         },
@@ -2473,6 +2501,10 @@ window.PHYSIM_CATALOG = {
       domainId: "skills",
       domainSub: "其他实验技能",
       textbookTags: [
+        {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
         {
           bookId: "b1",
           chapterId: "b1-1",
@@ -2494,6 +2526,10 @@ window.PHYSIM_CATALOG = {
       domainSub: "长度与精密测量",
       textbookTags: [
         {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
+        {
           bookId: "b1",
           chapterId: "b1-1",
         },
@@ -2513,6 +2549,10 @@ window.PHYSIM_CATALOG = {
       domainId: "skills",
       domainSub: "长度与精密测量",
       textbookTags: [
+        {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
         {
           bookId: "b1",
           chapterId: "b1-1",
@@ -2534,6 +2574,10 @@ window.PHYSIM_CATALOG = {
       domainSub: "长度与精密测量",
       textbookTags: [
         {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
+        {
           bookId: "b1",
           chapterId: "b1-1",
         },
@@ -2553,6 +2597,10 @@ window.PHYSIM_CATALOG = {
       domainId: "skills",
       domainSub: "长度与精密测量",
       textbookTags: [
+        {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
         {
           bookId: "b1",
           chapterId: "b1-1",
@@ -2574,6 +2622,10 @@ window.PHYSIM_CATALOG = {
       domainSub: "电学测量仪器",
       textbookTags: [
         {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
+        {
           bookId: "b3",
           chapterId: "b3-11",
         },
@@ -2589,6 +2641,10 @@ window.PHYSIM_CATALOG = {
       domainId: "skills",
       domainSub: "电学测量仪器",
       textbookTags: [
+        {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
         {
           bookId: "b3",
           chapterId: "b3-11",
@@ -2606,6 +2662,10 @@ window.PHYSIM_CATALOG = {
       domainSub: "电学测量仪器",
       textbookTags: [
         {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
+        {
           bookId: "b3",
           chapterId: "b3-11",
         },
@@ -2621,6 +2681,10 @@ window.PHYSIM_CATALOG = {
       domainId: "skills",
       domainSub: "时间与运动测量",
       textbookTags: [
+        {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
         {
           bookId: "b1",
           chapterId: "b1-1",
@@ -2638,6 +2702,10 @@ window.PHYSIM_CATALOG = {
       domainSub: "力学测量仪器",
       textbookTags: [
         {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
+        {
           bookId: "b1",
           chapterId: "b1-3",
         },
@@ -2653,6 +2721,10 @@ window.PHYSIM_CATALOG = {
       domainId: "skills",
       domainSub: "电学测量仪器",
       textbookTags: [
+        {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
         {
           bookId: "b3",
           chapterId: "b3-11",
@@ -2670,6 +2742,10 @@ window.PHYSIM_CATALOG = {
       domainSub: "电学测量仪器",
       textbookTags: [
         {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
+        {
           bookId: "b3",
           chapterId: "b3-9",
         },
@@ -2685,6 +2761,10 @@ window.PHYSIM_CATALOG = {
       domainId: "skills",
       domainSub: "其他实验技能",
       textbookTags: [
+        {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
         {
           bookId: "b1",
           chapterId: "b1-1",
@@ -2706,6 +2786,10 @@ window.PHYSIM_CATALOG = {
       domainSub: "时间与运动测量",
       textbookTags: [
         {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
+        {
           bookId: "b1",
           chapterId: "b1-1",
         },
@@ -2725,6 +2809,10 @@ window.PHYSIM_CATALOG = {
       domainId: "skills",
       domainSub: "电学测量仪器",
       textbookTags: [
+        {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
         {
           bookId: "b3",
           chapterId: "b3-9",
@@ -2980,6 +3068,10 @@ window.PHYSIM_CATALOG = {
       domainSub: "时间与运动测量",
       textbookTags: [
         {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
+        {
           bookId: "b1",
           chapterId: "b1-1",
         },
@@ -2995,6 +3087,10 @@ window.PHYSIM_CATALOG = {
       domainId: "skills",
       domainSub: "时间与运动测量",
       textbookTags: [
+        {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
         {
           bookId: "b1",
           chapterId: "b1-1",
@@ -3988,6 +4084,10 @@ window.PHYSIM_CATALOG = {
       domainSub: "时间与运动测量",
       textbookTags: [
         {
+          bookId: "instruments",
+          chapterId: "instruments-reading",
+        },
+        {
           bookId: "b1",
           chapterId: "b1-1",
         },
@@ -4407,22 +4507,6 @@ window.PHYSIM_CATALOG = {
       ],
     },
     {
-      id: "exp-267",
-      title: "牛顿第一定律",
-      icon: "🍏",
-      href: "experiments/newtons-first-law/index.html",
-      originCategory: "力学",
-      originSubcategory: "牛顿运动定律",
-      domainId: "mechanics",
-      domainSub: "牛顿运动定律",
-      textbookTags: [
-        {
-          bookId: "b1",
-          chapterId: "b1-4",
-        },
-      ],
-    },
-    {
       id: "exp-268",
       title: "绳拉船模型：速度分解",
       icon: "⛵",
@@ -4754,22 +4838,6 @@ window.PHYSIM_CATALOG = {
       ],
     },
     {
-      id: "exp-289",
-      title: "力和运动·基础",
-      icon: "🚗",
-      href: "experiments/forces-motion-basics/index.html",
-      originCategory: "力学",
-      originSubcategory: "牛顿运动定律",
-      domainId: "mechanics",
-      domainSub: "牛顿运动定律",
-      textbookTags: [
-        {
-          bookId: "b1",
-          chapterId: "b1-4",
-        },
-      ],
-    },
-    {
       id: "exp-290",
       title: "库仑定律",
       icon: "⚡",
@@ -5035,6 +5103,19 @@ window.PHYSIM_CATALOG = {
           id: "s3-5",
           number: "第五章",
           title: "原子核",
+        },
+      ],
+    },
+    {
+      id: "instruments",
+      label: "仪表及读数",
+      short: "仪表",
+      subtitle: "实验仪器、仪表与读数练习",
+      chapters: [
+        {
+          id: "instruments-reading",
+          number: "",
+          title: "仪器与读数练习",
         },
       ],
     },
