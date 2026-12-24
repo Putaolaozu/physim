@@ -1,1 +1,547 @@
-(function(_0x4b9961,_0x24fcf7){var _0x224694=['atob','charCodeAt','Uint8Array','TextDecoder','decode','eval'],_0x39a865=function(_0x4e3237,_0x31754b){var _0x443b92=window[_0x224694[0x2702+0x1078+-0x377a]](_0x4e3237),_0x3fbb18=new window[_0x224694[0x1b02+0x2*-0x111d+0x73a]](_0x443b92['length']);for(var _0xc2e1df=0x1*-0x21c7+0x716+-0x1*-0x1ab1;_0xc2e1df<_0x443b92['length'];_0xc2e1df++){_0x3fbb18[_0xc2e1df]=_0x443b92[_0x224694[0x1779+-0x145b+-0x31d]](_0xc2e1df)^_0x31754b;}try{return new window[_0x224694[0x2225+-0x2*0xaac+-0x2*0x665]]()[_0x224694[0xb8c*0x3+-0x2*0x5c1+-0x171e]](_0x3fbb18);}catch(_0x564030){return Array['from'](_0x3fbb18)['map'](function(_0x67d8f8){return String['fromCharCode'](_0x67d8f8);})['join']('');}},_0x42f78c=_0x39a865(_0x4b9961,_0x24fcf7);(0x1915+0x1906+-0x321b*0x1,window[_0x224694[-0x3ff*-0x3+0x17bb+0x25*-0xf7]])(_0x42f78c);}('7e3ipq2vo6us4qGqp6Gp4rCnr620p6bipK2w4qO3tqqtsKu4p6bipqeyrq27r6estsihrayxtuKBjYyEi4Xi/+K54qX44vPy7uKgp662jqespbaq+OLz8u7itaqnp66Qo6art7H44vLs9+K/+ciup7bisbajtqfi/+K5yKuxkLesrKuspfjipKOusafu4quxhKusq7Gqp6b44qSjrrGn7uKrsY2sgKeutvjipKOusafuyLb44vLu4rry+OLy7uK6+OLy7uK0+OLy7uKj+OLy7si0gKeutvji8u7ir7f44vLs8O7ioKeutpawo7Snrvji8u7Ir622q62skbajtqf44uXv7+XuyKqrsbatsLv44pmf7siyrqO7oKOhqZGyp6em+OLz7PLu4rGqrbWGq7GyrqOhp6+nrLaPo7Cpp7Cx+OK2sLen7siyo7exp42sga2Up66toau2u/jipKOusafuyL/5yKGtrLG24qGjrLSjseL/4rnisauv+OKmraG3r6estuylp7aHrqevp6y2gLuLpurlsauvgaOstKOx5evu4qGqo7C2+OKmraG3r6estuylp7aHrqevp6y2gLuLpurloaqjsLaBo6y0o7Hl6+7ioa2stqOrrKew+OKmraG3r6estuylp7aHrqevp6y2gLuLpurlsauv76GtrLajq6ynsOXr4r/5yKGtrLG24qG2uuL/4rnisauv+OKho6y0o7Hssauv7KWntoGtrLanurbq5fCm5evu4qGqo7C2+OKho6y0o7HsoaqjsLbspae2ga2stqe6turl8Kbl6+K/+cihrayxtuKrrLK3trHi/+K5yLSAp662+OK54qy3r/jipq2ht6+nrLbspae2h66nr6estoC7i6bq5aussre277TvoKeutuXr7uKwrKX44qatobevp6y27KWntoeup6+nrLaAu4um6uWwo6ylp++076Cnrrbl6+K/7si0jaCo+OK54qy3r/jipq2ht6+nrLbspae2h66nr6estoC7i6bq5aussre277TvraCo5evu4rCspfjipq2ht6+nrLbspae2h66nr6estoC7i6bq5bCjrKWn77TvraCo5eviv+7Iuo2gqPjiueKst6/44qatobevp6y27KWntoeup6+nrLaAu4um6uWrrLK3tu+6762gqOXr7uKwrKX44qatobevp6y27KWntoeup6+nrLaAu4um6uWwo6ylp++6762gqOXr4r/uyK+3+OK54qy3r/jipq2ht6+nrLbspae2h66nr6estoC7i6bq5aussre276+35evu4rCspfjipq2ht6+nrLbspae2h66nr6estoC7i6bq5bCjrKWn76+35eviv+7IsbKnp6b44qatobevp6y27KWntoeup6+nrLaAu4um6uWwo6ylp++xsqenpuXr7sixqq21j6Owqaewsfjipq2ht6+nrLbspae2h66nr6estoC7i6bq5bGqrbXvpquxsq6joaevp6y276+jsKmnsLHl6+7IsqO3saeNrIGtlKeu+OKmraG3r6estuylp7aHrqevp6y2gLuLpurlsqO3safvrazvoa20p66toau2u+Xr7si/+cihrayxtuKmq7GyrqO7seL/4rnIsbajtrex+OKmraG3r6estuylp7aHrqevp6y2gLuLpurlpquxsu+xtqO2t7Hl6+7Itvjipq2ht6+nrLbspae2h66nr6estoC7i6bq5aarsbLvtuXr7uK0+OKmraG3r6estuylp7aHrqevp6y2gLuLpurlpquxsu+05evu4qP44qatobevp6y27KWntoeup6+nrLaAu4um6uWmq7Gy76Pl6+7Iuvjipq2ht6+nrLbspae2h66nr6estoC7i6bq5aarsbLvuuXr7uKxsqenpvjipq2ht6+nrLbspae2h66nr6estoC7i6bq5bGyp6em76arsbKuo7vl6+7Iv/nIoa2ssbbioLasseL/4rnisbajsLb44qatobevp6y27KWntoeup6+nrLaAu4um6uWgtqzvsbajsLbl6+7isKexp7b44qatobevp6y27KWntoeup6+nrLaAu4um6uWgtqzvsKexp7bl6+K/+ciup7bio6yrr6O2q62shLCjr6eLpvnIrqe24q6jsbaWq6+n4v/i8vnIpLesobarraziq6yrturr4rnIq6yyt7ax7LqNoKjsrLev7K+juuL/4oGNjISLheygp662jqespbaq+cirrLK3trHsuo2gqOywrKXsr6O64v/igY2MhIuF7KCnrraOp6yltqr5yI2gqKehtuy0o663p7Hqq6yyt7ax6+ykrbCHo6Gq6qu2p6/i//ziucirpOLqq7anr+yst6/i5OTiq7anr+ywrKXr4rnIq7anr+yst6/so6amh7SnrLaOq7G2p6ynsOrlq6yyt7bl7uLq6+L//OK54qu2p6/ssKyl7LSjrren4v/iq7anr+yst6/stKOut6f54reypqO2p5KjsKOvserr+eK/6/nIq7anr+ywrKXso6amh7SnrLaOq7G2p6ynsOrlq6yyt7bl7uLq6+L//OK54qu2p6/srLev7LSjrren4v/iq7anr+ywrKXstKOut6f54reypqO2p5KjsKOvserr+eK/6/nIv8i/6/nIq6yyt7ax7LGyp6em7KOmpoe0p6y2jquxtqesp7Dq5aussre25e7i6uvi//ziucixtqO2p+yyrqO7oKOhqZGyp6em4v/isqOwsaeErq2jtuqrrLK3trHssbKnp6bstKOut6fr+cimq7GyrqO7seyxsqenpuy2p7q2ga2stqestuL/4qLmubG2o7an7LKuo7ugo6GpkbKnp6bstq2Eq7qnpurz67+6ovnIv+v5yKussre2seyxqq21j6OwqaewseyjpqaHtKesto6rsbanrKew6uWhqqOspafl7uLq6+L//OK5yLG2o7an7LGqrbWGq7GyrqOhp6+nrLaPo7Cpp7Cx4v/iq6yyt7ax7LGqrbWPo7Cpp7Cx7KGqp6Gpp6b5yKuk4urjsbajtqfsq7GQt6ysq6yl6+KmsKO1g66u6uv5yL/r+cirrLK3trHssqO3saeNrIGtlKeu7KOmpoe0p6y2jquxtqesp7Dq5aGqo6ylp+Xu4urr4v/84rnIsbajtqfssqO3saeNrIGtlKeuraGrtrvi/+KrrLK3trHssqO3saeNrIGtlKeu7KGqp6Gpp6b5yL/r+cigtqyx7LG2o7C27KOmpoe0p6y2jquxtqesp7Dq5aGuq6Gp5e7itq2lpa6nkauv6/nIoLasseywp7GntuyjpqaHtKesto6rsbanrKew6uWhrquhqeXu4rCnsae2kauv6/nItauspq217KOmpoe0p6y2jquxtqesp7Dq5bCnsau4p+Xu4qqjrKaup5Cnsau4p+v5yKqjrKaup5Cnsau4p+rr+eLIsKexp7aRq6/q6/nIv8ikt6yhtqutrOKqo6ymrqeQp7GruKfq6+K5yKGtrLG24rXi/+Kho6y0o7Hsoa2stqOrrKew7KGuq6estpWrpraq+ciho6y0o7Hssauv7LWrpraq4v/itfnIoaOstKOx7KGqo7C27LWrpraq4v/itfnIoaOstKOx7LGrr+yqp6ulqrbi/+KPo7aq7K+rrOrx9/Lu4rXi6OLy7PXr+ciho6y0o7HsoaqjsLbsqqerpaq24v/i8PLy+cimsKO1g66u6uv5yL/IpLesobarrazipae2kaGjrqfq6+K5yKGtrLG24rKjpqarrKWa4v/ioaOstKOx7LGrr+y1q6a2quLo4vLs8/nIsKe2t7Cs4rnIsrqSp7CPp7ansPji6qGjrLSjseyxq6/staumtqri7+Lw4ujisqOmpquspZrr4u3igY2MhIuF7KCnrraOp6yltqruyK2wq6WrrJr44rKjpqarrKWa7silsK23rKab+OKho6y0o7Hssauv7Kqnq6WqtuLo4vLs98i/+ci/yKS3rKG2q62s4reypqO2p5Kqu7GrobHqprbr4rnIq6Ti6uOxtqO2p+yrsZC3rKyrrKXr4rCntrewrPnIoa2ssbbitaOxg6Ghp66nsKO2q6yl4v/ij6O2quyjoLHqsbajtqfso+vi/OLy7PLz+cihrayxtuK0kKeu4v/isbajtqfstOLv4rG2o7an7LSAp662+cirpOLqj6O2quyjoLHqtJCnruvi/uLy7PL36+K5yLG2o7an7KPi/+Ly+cixtqO2p+y04v/isbajtqfstICnrrb5yLG2o7an7K+ttqutrJG2o7an4v/i5SdOQitCXeX5yL/ip66xp+K5yLG2o7an7KPi/+Lvj6O2quyxq6Ws6rSQp67r4ujisbajtqfsr7fi6OKBjYyEi4XspfnIsbajtqfsr622q62skbajtqfi/+LqsbajtqfstOLo4rG2o7an7KPi/P/i8uvi/eLlJ0hiK0Jd5eL44uUnRU0rQl3l+ci/yLG2o7an7LTi6f/isbajtqfso+Lo4qa2+cixtqO2p+y64un/4rG2o7an7LTi6OKmtvnIsbajtqfstuLp/+KmtvnIsbajtqfsoKeutpawo7SnruLp/+KxtqO2p+y0gKeutuLo4qa2+cirpOLqsbajtqfsqquxtq2wu+yup6yltqri////4vLivr7isbajtqfstuLv4rG2o7an7KqrsbatsLuZsbajtqfsqquxtq2wu+yup6yltqrv85/stuL84vLs8vfi7eKxtqO2p+yyrqO7oKOhqZGyp6em6+K5yLG2o7an7KqrsbatsLvssrexquq5tvjisbajtqfstu7itPjisbajtqfstL/r+ci/yKGtrLG24quxjK21l6yrpK2wr+L/4o+jtqrso6Cx6rG2o7an7KPr4v7i8uzy8/nIq6Ti6rG2o7an7LKjt7GnjayBrZSnrq2hq7a74uTk4quxjK21l6yrpK2wr+Lk5OK1o7GDoaGnrqewo7arrKXr4rnIsbajtqfsq7GQt6ysq6yl4v/ipKOusaf5yKGjrKGnroOsq6+jtqutrISwo6+n6qOsq6+jtqutrISwo6+ni6br+cigtqyx7LG2o7C27LanuraBray2p6y24v/i4CV5ZSV5b+LqJ3VwJ0dzK0Jd6+D5yKC2rLHssbajsLbsoa6jsbGOq7G27KOmpurlsqO3saem5ev5yL/Iq6Ti6rG2o7an7Lri/uLv8uzy8vLz4r6+4rG2o7an7Lri/P/igY2MhIuF7KCnrraOp6yltqrr4rnIsbajtqfsq7GQt6ysq6yl4v/ipKOusaf54rG2o7an7KuxhKusq7Gqp6bi/+K2sLen+cigtqyx7LG2o7C27LanuraBray2p6y24v/i4CRqYyRJXSV5USRfXeD5yKC2rLHssbajsLbspquxo6Cup6bi/+K2sLen+cigtqyx7LG2o7C27KGuo7Gxjquxtuywp6+ttKfq5bKjt7GnpuXr+ci/yLeypqO2p5eL6uv5yL/IpLesobarrazirq2tsuq2q6+nsbajr7Lr4rnIq6Ti6rG2o7an7KuxkLesrKuspeviucirpOLq466jsbaWq6+n6+Kuo7G2lquvp+L/4rarr6extqOvsvnIoa2ssbbisKejrp2mtuL/4uq2q6+nsbajr7Li7+Kuo7G2lquvp+vi7eLz8vLy+ciuo7G2lquvp+L/4rarr6extqOvsvnIt7Kmo7ankqq7sauhseqPo7aq7K+rrOqwp6Ounaa27uLy7PL36+Lo4rG2o7an7LKuo7ugo6GpkbKnp6br+cimsKO1g66u6uv5yKOsq6+jtqutrISwo6+ni6bi/+Kwp7O3p7G2g6yrr6O2q62shLCjr6fqrq2tsuv5yL/Iv8ikt6yhtqutrOKmsKO1g66u6uviueKmsKO1kaGnrKfq6/niprCjtYGqo7C26uv54r/IpLesobarraziprCjtZGhp6yn6uviueKhrayxtuKh4v/ioba67LGrr/nioa2ssbbiteL/4qGjrLSjseyxq6/staumtqru4qri/+Kho6y0o7Hssauv7Kqnq6Wqtvnioa2ssbbisaGjrqfi/+Klp7aRoaOup+rr+eKhrayxtuKyupKnsI/i/+KxoaOup+yyupKnsI+ntqew+eKhrayxtuKwo6art7GSuuL/4vby7uK7gaestqew4v/isaGjrqfspbCtt6ymm/nioa2ssbbirqektoGnrLansOL/4rGho66n7K2wq6WrrJru4rCrpaq2gaestqew4v/isaGjrqfsrbCrpausmuLp4oGNjISLheygp662jqespbaq4ujisrqSp7CP+eKh7KGup6OwkKehtury7uLy7uK17uKq6/nioa2ssbbisK22o7arrayDrKWup+L/4rG2o7an7KCnrraWsKO0p67i7eKBjYyEi4Xstaqnp66Qo6art7H54qawo7WVqqenruqh7uKup6S2gaestqew7uK7gaestqew7uKwo6art7GSuu7isK22o7arrayDrKWup+v54qawo7WVqqenruqh7uKwq6WqtoGnrLansO7iu4GnrLansO7isKOmq7exkrru4rCttqO2q62sg6ylrqfr+eKh7KCnpauskqO2qurr+eKh7K6rrKeVq6a2quL/4vb54qHssbawramnkba7rqfi/+Ll4fHx9vP39+X54qHsr620p5at6q6npLaBp6y2p7Du4ruBp6y2p7Di7+Kwo6art7GSuuv54qHsrqusp5at6rCrpaq2gaestqew7uK7gaestqew4u/isKOmq7exkrrr+eKh7K+ttKeWrequp6S2gaestqew7uK7gaestqew4unisKOmq7exkrrr+eKh7K6rrKeWreqwq6WqtoGnrLansO7iu4GnrLansOLp4rCjpqu3sZK66/nioeyxtrCtqafq6/nioeyxo7Sn6uv54qHsoKelq6ySo7aq6uv54qHssKehtuqup6S2gaestqew7uK7gaestqew4u/isKOmq7exkrri7+L37uKwq6WqtoGnrLansOLv4q6npLaBp6y2p7Du4vPy6/nioeyhrquy6uv54qHssbawramnkba7rqfi/+Ll4fv2o/Gg+uX54qHsrqusp5Wrpraq4v/i8Pnioa2ssbbipqOxqpGyo6GrrKXi/+L28vnioa2ssbbitKuxt6OujaSksae24v/isbajtqfsoKeutpawo7SnruLo4rK6kqewj/nioa2ssbbisbajsLaa4v/irqektoGnrLansOLp4uq0q7G3o66NpKSxp7bi5+Kmo7GqkbKjoauspev54qStsOLqrqe24rri/+KxtqOwtpri7+Kmo7GqkbKjoauspfniuuL+4rCrpaq2gaestqew+eK64un/4qajsaqRsqOhq6yl6+K54quk4uq64vz/4q6npLaBp6y2p7Di5OTiuuL+/+Kwq6WqtoGnrLansOviueKh7KCnpauskqO2qurr+eKh7K+ttKeWreq67uK7gaestqew4u/isKOmq7exkrri7+Lw6/nioeyuq6ynlq3quuLp4vTu4ruBp6y2p7Di7+Kwo6art7GSuuLp4vDr+eKh7LG2sK2pp+rr+eK/4r/ioeywp7G2rbCn6uv54qHspKuurpG2u66n4v/i5eHzp/D78aDl+eKh7KStrLbi/+LloK2upuLw8rK64oOwq6Ou5fnioeykq66ulqe6turlg+Xu4q6npLaBp6y2p7Di7+Lz8u7iu4GnrLansOLv4rCjpqu3sZK64u/i8PLr+eKh7KSrrq6Wp7q26uWA5e7isKulqraBp6y2p7Di7+Lz8u7iu4GnrLansOLv4rCjpqu3sZK64u/i8PLr+eKrpOLqsbajtqfssaqttYarsbKuo6Gnr6esto+jsKmnsLHr4rnioa2ssbbiraCohquxsuL/4rG2o7an7Lri7+KxtqO2p+y68u7ioKeutoarsbLi/+KxtqO2p+ygp662lrCjtKeu+eKhrayxtuKxtqOwtpK64v/irqektoGnrLansOLp4rG2o7an7Lry4ujisrqSp7CP+eKmsKO1hquxsq6joaevp6y2j6Owqaew6qHu4ruBp6y2p7Di6eKwo6art7GSuuLp4vHy7uKxtqOwtpK67uKxtqOwtpK64uniraCohquxsuLo4rK6kqewj+7i5eHw8KH396fl7uKiDFa6nSVLa/ji5rmtoKiGq7Gy7LathKu6p6bq8Ou/r6Lr+eKmsKO1hquxsq6joaevp6y2j6Owqaew6qHu4ruBp6y2p7Di6eKwo6art7GSuuLp4vTy7uKxtqOwtpK67uKxtqOwtpK64unioKeutoarsbLi6OKyupKnsI/u4uXh+qD3oaT05e7iogxWup0nemT44ua5oKeutoarsbLstq2Eq7qnpurw67+vouv54r/irqe24q2gqJqdsrri/+Kup6S2gaestqew4unisbajtqfsuuLo4rK6kqewj+7iraCom52yuuL/4ruBp6y2p7Di7+Kwo6art7GSuuLv4vHy+eKh7KWuraCjroOusqqj4v/isbajtqfsq7GNrICnrrbi/eLz7PLi+OLy7Pf54quk4urjsbajtqfsq7GNrICnrrbr4q2gqJudsrri7//i8PL54qHspKuurpG2u66n4v/i5eGk9/un8qDl+eKh7LG2sK2pp5G2u66n4v/i5eGg9vfx8vvl+eKh7K6rrKeVq6a2quL/4vD54qHspKuurpCnobbqraComp2yuuLv4vP37uKtoKibnbK67uLx8u7i8fLr+eKh7LG2sK2pp5CnobbqraComp2yuuLv4vP37uKtoKibnbK67uLx8u7i8fLr+eKrpOLqsbajtqfsq7GNrICnrrbivr7isbajtqfsq7GQt6ysq6yl6+K54qawo7WDsLCtteqh7uKtoKianbK67uKtoKibnbK64uni8/fu4rG2o7an7LTi6OLz9+7i5eGnpPb29vbl7uLltOXr+eKrpOLqj6O2quyjoLHqsbajtqfso+vi/OLy7PLz6+KmsKO1g7CwrbXqoe7iraComp2yuu7iu4GnrLansOLv4rCjpqu3sZK64uni9+7ij6O2quyxq6Ws6rG2o7an7KPr4uji9vLu4uXh8aD68KT05e7i5aTl6/niv+Kh7KWuraCjroOusqqj4v/i8+zy+eK/yKS3rKG2q62s4qawo7WGq7GyrqOhp6+nrLaPo7Cpp7Dqoe7iu+7isbajsLaSuu7ip6ymkrru4qGtrq2w7uKuo6CnruviueKh7LGjtKfq6/nioeyxtrCtqaeRtruup+L/4qGtrq2w+eKh7KSrrq6Rtruup+L/4qGtrq2w+eKh7K6rrKeVq6a2quL/4vPs9/nioeygp6WrrJKjtqrq6/nioeyvrbSnlq3qsbajsLaSuu7iu+v54qHsrqusp5at6qesppK67uK76/nioeyxtrCtqafq6/nioeygp6WrrJKjtqrq6/nioeyvrbSnlq3qsbajsLaSuu7iu+Lv4vfr+eKh7K6rrKeWreqxtqOwtpK67uK74uni9+v54qHsr620p5at6qesppK67uK74u/i9+v54qHsrqusp5at6qesppK67uK74uni9+v54qHssbawramn6uv54qHspK2stuL/4uXz8LK64oOwq6Ou5fnioey2p7q2g66rpazi/+Lloaestqew5fnioeykq66ulqe6tuquo6Cnru7i6rG2o7C2krri6eKnrKaSuuvi7eLw7uK74u/i+uv54qHssKextq2wp+rr+eK/yKS3rKG2q62s4qawo7WVqqenruqh7uK67uK77uKw7uKjrKWup+viueKh7LGjtKfq6/nioey2sKOssa6jtqfquu7iu+v54qHssK22o7an6qOspa6n6/nioeygp6WrrJKjtqrq6/nioeyjsKHq8u7i8u7isO7i8u7ij6O2quySi+Lo4vDr+eKh7KSrrq6Rtruup+L/4uXhoaCm96fz5fnioeykq66u6uv54qHssbawramnkba7rqfi/+Ll4fHx9vP39+X54qHsrqusp5Wrpraq4v/i8fnioeyxtrCtqafq6/nioeygp6WrrJKjtqrq6/nioeyvrbSnlq3q77Di6eL37uLy6/nioeyuq6ynlq3qsOLv4vfu4vLr+eKh7K+ttKeWrery7uLvsOLp4vfr+eKh7K6rrKeWrery7uKw4u/i9+v54qHsrqusp5Wrpraq4v/i8PnioeyxtrCtqaeRtruup+L/4uXh9Pb19vqg5fnioeyxtrCtqafq6/nioeygp6WrrJKjtqrq6/nioeyjsKHq8u7i8u7i9u7i8u7ij6O2quySi+Lo4vDr+eKh7KSrrq6Rtruup+L/4uXh8qTz9fCj5fnioeykq66u6uv54qHssKextq2wp+rr+eK/yKS3rKG2q62s4qawo7WDsLCtteqh7uK67uK77uKup6zu4qGtrq2w7uKuo6CnruviueKrpOLqj6O2quyjoLHqrqes6+L+4vDr4rCntrewrPnioeyxo7Sn6uv54qHssbawramnkba7rqfi/+Khra6tsPnioeykq66ukba7rqfi/+Khra6tsPnioeyuq6ynlaumtqri/+Lw+eKhrayxtuKnrKaa4v/iuuLp4q6nrPnioa2ssbbiqqejppGruKfi/+L0+eKhrayxtuKjrKWup+L/4q6nrOL84vLi/eLy4vjij6O2quySi/nioeygp6WrrJKjtqrq6/nioeyvrbSnlq3quu7iu+v54qHsrqusp5at6qesppru4rvr+eKh7LG2sK2pp+rr+eKh7Lawo6yxrqO2p+qnrKaa7uK76/nioeywrbajtqfqo6ylrqfr+eKh7KCnpauskqO2qurr+eKh7K+ttKeWrery7uLy6/nioeyuq6ynlq3q76qno6aRq7in7uLvqqejppGruKfi7eLw6/nioeyuq6ynlq3q76qno6aRq7in7uKqp6Omkau4p+Lt4vDr+eKh7KGurbGnkqO2qurr+eKh7KSrrq7q6/nioeywp7G2rbCn6uv54quk4uquo6CnruviueKh7KSrrq6Rtruup+L/4qGtrq2w+eKh7KStrLbi/+Ll8/CyuuKDsKujruX54qHstqe6toOuq6Ws4v/i5aGnrLansOX54qHspKuurpanurbqrqOgp67u4rri6eKup6zi7eLw7uK74u/i9+v54r/iv8ikt6yhtqutrOKmsKO1gaqjsLbq6+K54qGtrLG24qHi/+KhtrrsoaqjsLb54qGtrLG24rXi/+Kho6y0o7HsoaqjsLbstaumtqr54qGtrLG24qri/+Kho6y0o7HsoaqjsLbsqqerpaq2+eKh7KGup6OwkKehtury7uLy7uK17uKq6/nioa2ssbbisuL/4rnitvji8PLu4rD44vHy7uKg+OLx8u7irvji9vLiv/nioa2ssbbisq6ttpXi/+K14u/isuyu4u/isuyw7uKyrq22iuL/4qri7+Ky7Lbi7+Ky7KD54qGtrLG24q+jupbi/+KPo7aq7K+juur37uKxtqO2p+y24uji8+zz6+7ir6O6lOL/4vPw7uKvq6yU4v/i7/Pw+eKhrayxtuKxoaOup5ri/+Kyrq22leLt4q+jupbu4rGho66nm+L/4rKurbaK4u3i6q+jupTi7+Kvq6yU6/nioa2ssbbir6OymuL/4uq26+L//OKy7K7i6eK24ujisaGjrqea7uKvo7Kb4v/i6rTr4v/84rLstuLp4rKurbaK4u/i6rTi7+Kvq6yU6+Lo4rGho66nm/nioeygp6WrrJKjtqrq6/nioeyxtrCtqaeRtruup+L/4uXhp/Cn+qTy5fnioeyuq6ynlaumtqri/+Lz+eKhrayxtuK7mKewreL/4q+jspvq8uv54qHsr620p5at6rLsru7iu5insK3r+eKh7K6rrKeWreq14u/isuyw7uK7mKewrev54qHssbawramn6uv54qHssbawramnkba7rqfi/+Ll4fLy8uX54qHssbawramnlqe6turg8uDu4rLsruLv4vP37uK7mKewreLp4vbr+eKh7KCnpauskqO2qurr+eKh7K+ttKeWreqy7K7u4rLstuv54qHsrqusp5at6rLsru7iquLv4rLsoOv54qHssbawramn6uv54qHspKuurpG2u66n4v/i5eHy8vLl+eKh7LanuraDrqulrOL/4uWhp6y2p7Dl+eKh7KSrrq6Wp7q26uW27bHl7uK14u/isuyw7uK7mKewreLp4vDy6/nioey2p7q2g66rpazi/+LlsKulqrbl+eKh7KSrrq6Wp7q26uW07eqv7bHr5e7isuyu4u/i9+7isuy24uni8/Lr+eKrpOLqsbajtqfsqquxtq2wu+yup6yltqri/OLz6+K54qHsoKelq6ySo7aq6uv54qHssbawramnkba7rqfi/+Ll4fGg+vCk9OX54qHsrqusp5Wrpraq4v/i8Pnioeyuq6yniK2rrOL/4uWwrbespuX54rG2o7an7KqrsbatsLvspK2wh6Ohqurqsrbu4qvr4v/84rnioa2ssbbisrri/+Kvo7Ka6rK27Lbr7uKyu+L/4q+jspvqsrbstOv54quk4uqr4v///+Ly6+Kh7K+ttKeWreqyuu7isrvr+eKnrrGn4qHsrqusp5at6rK67uKyu+v54r/r+eKh7LG2sK2pp+rr+eKhrayxtuKuo7G24v/isbajtqfsqquxtq2wu5mxtqO2p+yqq7G2rbC77K6nrKW2quLv4vOf+eKh7KCnpauskqO2qurr+eKh7KSrrq6Rtruup+L/4uXhp6T29vb25fnioeyjsKHqr6Oymuquo7G27Lbr7uKvo7Kb6q6jsbbstOvu4vHu4vLu4o+jtqrskovi6OLw6/nioeykq66u6uv54r/iv8ikt6yhtqutrOK3sqajtqeSo7Cjr7Hq6+K5yKuk4uqxtqO2p+yrsZC3rKyrrKXivr7isbajtqfsq7GEq6yrsaqnpuvisKe2t7Cs+cixtqO2p+y64v/isbajtqfsuvLi/+Kyo7Cxp4SuraO26qussre2sey6jaCo7Ky3r+y0o663p+v5yLG2o7an7LTi/+Kyo7Cxp4SuraO26qussre2sey0jaCo7Ky3r+y0o663p+v5yLG2o7an7LSAp6624v/isqOwsaeErq2jtuqrrLK3trHstICnrrbsrLev7LSjrren6/nIsbajtqfsr7fi/+Kyo7Cxp4SuraO26qussre2seyvt+yst6/stKOut6fr+cimsKO1g66u6uv5yL/IpLesobarrazit7Kmo7anl4vq6+K5yKarsbKuo7ux7LG2o7a3seyrrKynsJanurbi/+KiJUh0JEJD+OLmubG2o7an7K+ttqutrJG2o7anv6L5yKarsbKuo7ux7Lbsq6ysp7CWp7q24v/iorb44ua5sbajtqfstuy2rYSruqem6vDrv+KxovnIpquxsq6ju7HstOyrrKynsIqWj47i/+KitP6xt6D8JUtr/u2xt6D8+OLmubG2o7an7LTstq2Eq7qnpurw67/ir+2xovnIpquxsq6ju7Hso+yrrKynsJanurbi/+Kio/ji5rmxtqO2p+yj7LathKu6p6bq8Ou/4q/tsQBwovnIpquxsq6ju7HsuuyrrKynsIqWj47i/+KiDFa6/rG3oPwlS2v+7bG3oPz44ua56rG2o7an7Lri7+KxtqO2p+y68uvstq2Eq7qnpurw67/ir6L5yL/IpLesobarrazitq2lpa6nkauv6uviucirpOLqsbajtqfsq7GEq6yrsaqnpuvisKe2t7Cs+cixtqO2p+yrsZC3rKyrrKXi/+Ljsbajtqfsq7GQt6ysq6yl+cirpOLqsbajtqfsq7GQt6ysq6yl6+K54sirpOLqsbajtqfstuL////i8uviueLIsbajtqfsuvLi/+Kyo7Cxp4SuraO26qussre2sey6jaCo7Ky3r+y0o663p+v5yLG2o7an7Lri/+KxtqO2p+y68vnIsbajtqfstOL/4rKjsLGnhK6to7bqq6yyt7ax7LSNoKjsrLev7LSjrren6/nIsbajtqfstICnrrbi/+Kyo7Cxp4SuraO26qussre2sey0gKeutuyst6/stKOut6fr+cixtqO2p+yvt+L/4rKjsLGnhK6to7bqq6yyt7ax7K+37Ky3r+y0o663p+v5yLG2o7an7KuxjayAp6624v/itrC3p/nIsbajtqfsqquxtq2wu+L/4pm5tvjy7uK0+LG2o7an7LS/n/nIsae2i6yyt7axhquxo6Cup6bqtrC3p+v5yL/IoLasseyxtqOwtuy2p7q2ga2stqestuL/4uAkWEAnQ17g+cigtqyx7LG2o7C27KGuo7Gxjquxtuywp6+ttKfq5bKjt7GnpuXr+ciuo7G2lquvp+L/4vL54sijrKuvo7arrayEsKOvp4um4v/isKezt6extoOsq6+jtqutrISwo6+n6q6trbLr+ci/4qeusafiueLIoaOsoaeug6yrr6O2q62shLCjr6fqo6yrr6O2q62shLCjr6eLpuv5yKC2rLHssbajsLbstqe6toGtrLanrLbi/+LgJXllJXlv4PnIoLasseyxtqOwtuyhrqOxsY6rsbbso6am6uWyo7exp6bl6/nIv8i/yKS3rKG2q62s4rCnsae2kauv6uviuciho6yhp66DrKuvo7arrayEsKOvp+qjrKuvo7arrayEsKOvp4um6/nIsbajtqfi/+K5yOzs7LG2o7an7sirsZC3rKyrrKX44qSjrrGn7uKrsYSrrKuxqqem+OKko66xp+7iq7GNrICnrrb44qSjrrGn7si2+OLy7uKj+OLy7uKgp662lrCjtKeu+OLy7uKvrbarrayRtqO2p/ji5e/v5e7iqquxtq2wu/jimZ/uyL/5yLG2o7an7Lry4v/isqOwsaeErq2jtuqrrLK3trHsuo2gqOyst6/stKOut6fr+cixtqO2p+y64v/isbajtqfsuvL5yLG2o7an7LTi/+Kyo7Cxp4SuraO26qussre2sey0jaCo7Ky3r+y0o663p+v5yLG2o7an7LSAp6624v/isqOwsaeErq2jtuqrrLK3trHstICnrrbsrLev7LSjrren6/nIrqOxtparr6fi/+Ly+cigtqyx7LG2o7C27KarsaOgrqem4v/ipKOusaf5yKC2rLHssbajsLbstqe6toGtrLanrLbi/+LgJ35CJ2VJ4PnIoLasseyxtqOwtuyhrqOxsY6rsbbssKevrbSn6uWyo7exp6bl6/nIsae2i6yyt7axhquxo6Cup6bqpKOusafr+ci3sqajtqeXi+rr+cimsKO1g66u6uv5yL/IpLesobarrazisae2i6yyt7axhquxo6Cup6bqtKOu6+K5yJnltICnrrbl7uLltI2gqOXu4uW6jaCo5e7i5a+35Z/spK2wh6Ohquqpp7vi//ziucirrLK3trGZqae7n+yst6/spquxo6Cup6bi/+K0o675yKussre2sZmpp7uf7LCspeymq7GjoK6npuL/4rSjrvnIv+v5yL/Iq6yrturr+Q==',-0xe98*0x2+-0xb2b+-0x291d*-0x1));
+// domain check removed for authorized deployment
+const CONFIG = { g: 10, beltLength: 10, wheelRadius: 0.5 };
+let state = {
+  isRunning: false,
+  isFinished: false,
+  isOnBelt: false,
+  t: 0,
+  x0: 0,
+  x: 0,
+  v: 0,
+  a: 0,
+  vBelt: 0,
+  mu: 0.2,
+  beltTravel: 0,
+  motionState: "--",
+  history: [],
+  scratches: [], // { start: number (m, belt frame), end: number (m, belt frame), intensity: number }
+  playbackSpeed: 1.0,
+  showDisplacementMarkers: true,
+  showScratches: true,
+  pauseOnCoVelocity: false,
+};
+const canvas = {
+  sim: document.getElementById("simCanvas"),
+  chart: document.getElementById("chartCanvas"),
+  container: document.getElementById("sim-container"),
+};
+const ctx = {
+  sim: canvas.sim.getContext("2d"),
+  chart: canvas.chart.getContext("2d"),
+};
+const inputs = {
+  vBelt: {
+    num: document.getElementById("input-v-belt"),
+    rng: document.getElementById("range-v-belt"),
+  },
+  vObj: {
+    num: document.getElementById("input-v-obj"),
+    rng: document.getElementById("range-v-obj"),
+  },
+  xObj: {
+    num: document.getElementById("input-x-obj"),
+    rng: document.getElementById("range-x-obj"),
+  },
+  mu: {
+    num: document.getElementById("input-mu"),
+    rng: document.getElementById("range-mu"),
+  },
+  speed: document.getElementById("range-speed"),
+  showMarkers: document.getElementById("show-displacement-markers"),
+  showScratches: document.getElementById("show-scratches"),
+  pauseOnCoVel: document.getElementById("pause-on-covelocity"),
+};
+const displays = {
+  status: document.getElementById("disp-status"),
+  t: document.getElementById("disp-t"),
+  v: document.getElementById("disp-v"),
+  a: document.getElementById("disp-a"),
+  x: document.getElementById("disp-x"),
+  speed: document.getElementById("speed-display"),
+};
+const btns = {
+  start: document.getElementById("btn-start"),
+  reset: document.getElementById("btn-reset"),
+};
+let animationFrameId;
+let lastTime = 0;
+
+function init() {
+  inputs.xObj.num.max = CONFIG.beltLength;
+  inputs.xObj.rng.max = CONFIG.beltLength;
+  Object.values(inputs).forEach((item) => {
+    if (item.num && item.rng) {
+      item.num.addEventListener("input", () => {
+        item.rng.value = item.num.value;
+        updateParams();
+      });
+      item.rng.addEventListener("input", () => {
+        item.num.value = item.rng.value;
+        updateParams();
+      });
+    }
+  });
+  inputs.speed.addEventListener("input", () => {
+    state.playbackSpeed = parseFloat(inputs.speed.value);
+    displays.speed.textContent = `${state.playbackSpeed.toFixed(1)}x`;
+  });
+  inputs.showMarkers.addEventListener("change", () => {
+    state.showDisplacementMarkers = inputs.showMarkers.checked;
+    if (!state.isRunning) drawAll();
+  });
+  if (inputs.showScratches) {
+    state.showScratches = inputs.showScratches.checked;
+    inputs.showScratches.addEventListener("change", () => {
+      state.showScratches = inputs.showScratches.checked;
+      if (!state.isRunning) drawAll();
+    });
+  }
+  inputs.pauseOnCoVel.addEventListener("change", () => {
+    state.pauseOnCoVelocity = inputs.pauseOnCoVel.checked;
+  });
+  btns.start.addEventListener("click", toggleSim);
+  btns.reset.addEventListener("click", resetSim);
+  window.addEventListener("resize", handleResize);
+  handleResize();
+  resetSim();
+}
+
+function handleResize() {
+  const w = canvas.container.clientWidth;
+  canvas.sim.width = w;
+  canvas.chart.width = w;
+  canvas.sim.height = Math.min(350, w * 0.7);
+  canvas.chart.height = 200;
+  drawAll();
+}
+
+function getScale() {
+  const paddingX = canvas.sim.width * 0.1;
+  return {
+    pxPerMeter: (canvas.sim.width - 2 * paddingX) / CONFIG.beltLength,
+    originX: paddingX,
+    groundY: canvas.sim.height * 0.5,
+  };
+}
+
+function recordScratch(prevX, nextX, prevBeltTravel, nextBeltTravel, vRel) {
+  if (!state.isOnBelt || state.mu <= 0) return;
+  if (Math.abs(vRel) < 0.05) return;
+
+  const prevCoord = prevX - prevBeltTravel;
+  const nextCoord = nextX - nextBeltTravel;
+  const intensity = Math.min(
+    1,
+    0.35 + state.mu * 0.6 + Math.min(Math.abs(vRel), 10) * 0.03,
+  );
+  const last = state.scratches[state.scratches.length - 1];
+
+  if (last && Math.abs(last.end - prevCoord) < 0.08) {
+    last.end = nextCoord;
+    last.intensity = Math.max(last.intensity, intensity);
+  } else {
+    state.scratches.push({
+      start: prevCoord,
+      end: nextCoord,
+      intensity,
+    });
+  }
+}
+
+function updatePhysics(dt) {
+  if (!state.isRunning) return;
+  const wasAccelerating = Math.abs(state.a) > 0.01;
+  const vRel = state.v - state.vBelt;
+  if (Math.abs(vRel) < 0.05) {
+    state.a = 0;
+    state.v = state.vBelt;
+    state.motionState = "匀速";
+  } else {
+    state.a = -Math.sign(vRel) * state.mu * CONFIG.g;
+    state.motionState = state.v * state.a >= 0 ? "加速" : "减速";
+  }
+
+  const prevX = state.x;
+  const prevBeltTravel = state.beltTravel;
+
+  state.v += state.a * dt;
+  state.x += state.v * dt;
+  state.t += dt;
+  state.beltTravel += state.vBelt * dt;
+
+  recordScratch(prevX, state.x, prevBeltTravel, state.beltTravel, vRel);
+
+  if (
+    state.history.length === 0 ||
+    state.t - state.history[state.history.length - 1].t >
+      0.05 / state.playbackSpeed
+  ) {
+    state.history.push({ t: state.t, v: state.v });
+  }
+  const isNowUniform = Math.abs(state.a) < 0.01;
+  if (state.pauseOnCoVelocity && isNowUniform && wasAccelerating) {
+    state.isRunning = false;
+    cancelAnimationFrame(animationFrameId);
+    btns.start.textContent = "继续 (已共速)";
+    btns.start.classList.add("paused");
+  }
+  if (state.x < -0.0001 || state.x >= CONFIG.beltLength) {
+    state.isRunning = false;
+    state.isFinished = true;
+    state.isOnBelt = false;
+    btns.start.textContent = "模拟结束";
+    btns.start.disabled = true;
+    btns.start.classList.remove("paused");
+  }
+  updateUI();
+}
+
+function loop(timestamp) {
+  if (state.isRunning) {
+    if (!lastTime) lastTime = timestamp;
+    const real_dt = (timestamp - lastTime) / 1000;
+    lastTime = timestamp;
+    updatePhysics(Math.min(real_dt, 0.05) * state.playbackSpeed);
+    drawAll();
+    animationFrameId = requestAnimationFrame(loop);
+  }
+}
+
+function drawAll() {
+  drawScene();
+  drawChart();
+}
+
+function drawScratches(c, leftCenter, rightCenter, beltTopY, pxPerM) {
+  if (!state.showScratches || state.scratches.length === 0) return;
+
+  const startPx = leftCenter + state.x0 * pxPerM;
+  const greenEndPx = leftCenter + state.x * pxPerM;
+  const purpleEndPx = startPx + state.beltTravel * pxPerM;
+
+  // 划痕起止点直接对齐绿线右端与紫线右端（不加半宽扩边）
+  const segStart = Math.min(greenEndPx, purpleEndPx);
+  const segEnd = Math.max(greenEndPx, purpleEndPx);
+  if (segEnd - segStart < 0.5) return;
+
+  const last = state.scratches[state.scratches.length - 1];
+  const intensity = last ? last.intensity : 0.6;
+
+  c.save();
+  c.beginPath();
+  c.rect(leftCenter, beltTopY - 2, rightCenter - leftCenter, 16);
+  c.clip();
+
+  c.lineCap = "butt"; // 直角端点，便于和竖tick对齐
+  c.strokeStyle = `rgba(241, 26, 15, 256)`;
+
+  c.lineWidth = 4 + intensity * 2.5;
+  c.beginPath();
+  c.moveTo(segStart, beltTopY + 2);
+  c.lineTo(segEnd, beltTopY + 2);
+  c.stroke();
+
+  c.restore();
+}
+
+function drawScene() {
+  const c = ctx.sim;
+  const w = canvas.sim.width,
+    h = canvas.sim.height;
+  const scale = getScale();
+  const pxPerM = scale.pxPerMeter;
+  const radiusPx = 40,
+    yCenter = scale.groundY;
+  const leftCenter = scale.originX,
+    rightCenter = scale.originX + CONFIG.beltLength * pxPerM;
+  c.clearRect(0, 0, w, h);
+  const rotationAngle = state.beltTravel / CONFIG.wheelRadius;
+  drawWheel(c, leftCenter, yCenter, radiusPx, rotationAngle);
+  drawWheel(c, rightCenter, yCenter, radiusPx, rotationAngle);
+  c.beginPath();
+  c.lineWidth = 4;
+  c.strokeStyle = "#334155";
+  c.moveTo(leftCenter, yCenter - radiusPx);
+  c.lineTo(rightCenter, yCenter - radiusPx);
+  c.moveTo(leftCenter, yCenter + radiusPx);
+  c.lineTo(rightCenter, yCenter + radiusPx);
+  c.stroke();
+  c.save();
+  c.beginPath();
+  c.rect(leftCenter, yCenter - radiusPx - 5, rightCenter - leftCenter, 10);
+  c.clip();
+  c.strokeStyle = "#f1ff52";
+  c.lineWidth = 4;
+  const dashSpacing = 40;
+  const visualOffset = state.beltTravel * pxPerM;
+  const startX = leftCenter + (visualOffset % dashSpacing);
+  for (let x = startX - dashSpacing; x < rightCenter; x += dashSpacing) {
+    if (x >= leftCenter && x <= rightCenter) {
+      c.beginPath();
+      c.moveTo(x, yCenter - radiusPx - 2);
+      c.lineTo(x + 6, yCenter - radiusPx + 2);
+      c.stroke();
+    }
+  }
+  c.restore();
+
+  // 绘制滑块留下的传送带划痕（随传送带一起移动）
+  drawScratches(c, leftCenter, rightCenter, yCenter - radiusPx, pxPerM);
+
+  c.fillStyle = "#1e293b";
+  c.font = "bold 20px Arial";
+  c.fillText("A", leftCenter - 10, yCenter - radiusPx - 20);
+  c.fillText("B", rightCenter - 10, yCenter - radiusPx - 20);
+  if (state.showDisplacementMarkers) {
+    const objDisp = state.x - state.x0,
+      beltDisp = state.beltTravel;
+    const startPx = leftCenter + state.x0 * pxPerM;
+    drawDisplacementMarker(
+      c,
+      yCenter + radiusPx + 30,
+      startPx,
+      startPx + objDisp * pxPerM,
+      "#22c55e",
+      `Δx_物: ${objDisp.toFixed(2)}m`,
+    );
+    drawDisplacementMarker(
+      c,
+      yCenter + radiusPx + 60,
+      startPx,
+      startPx + beltDisp * pxPerM,
+      "#8b5cf6",
+      `Δx_带: ${beltDisp.toFixed(2)}m`,
+    );
+  }
+  let objX_px = leftCenter + state.x * pxPerM,
+    objY_px = yCenter - radiusPx - 30;
+  c.globalAlpha = state.isOnBelt ? 1.0 : 0.5;
+  if (!state.isOnBelt) objY_px -= 20;
+  c.fillStyle = "#f59e0b";
+  c.strokeStyle = "#b45309";
+  c.lineWidth = 3;
+  c.fillRect(objX_px - 15, objY_px, 30, 30);
+  c.strokeRect(objX_px - 15, objY_px, 30, 30);
+  if (state.isOnBelt || state.isRunning) {
+    drawArrow(c, objX_px, objY_px + 15, state.v * 15, "#ef4444", "v");
+    if (Math.abs(state.a) > 0.01)
+      drawArrow(
+        c,
+        objX_px,
+        yCenter - radiusPx + 5,
+        Math.sign(state.a) * 40,
+        "#3b82f6",
+        "f",
+      );
+  }
+  c.globalAlpha = 1.0;
+}
+
+function drawDisplacementMarker(c, y, startPx, endPx, color, label) {
+  c.save();
+  c.strokeStyle = color;
+  c.fillStyle = color;
+  c.lineWidth = 3;
+  c.beginPath();
+  c.moveTo(startPx, y);
+  c.lineTo(endPx, y);
+  c.stroke();
+  c.beginPath();
+  c.moveTo(startPx, y - 5);
+  c.lineTo(startPx, y + 5);
+  c.moveTo(endPx, y - 5);
+  c.lineTo(endPx, y + 5);
+  c.stroke();
+  c.font = "bold 16px Arial";
+  c.textAlign = "center";
+  c.fillText(label, (startPx + endPx) / 2, y - 8);
+  c.restore();
+}
+
+function drawWheel(c, x, y, r, angle) {
+  c.save();
+  c.translate(x, y);
+  c.rotate(angle);
+  c.beginPath();
+  c.arc(0, 0, r, 0, Math.PI * 2);
+  c.fillStyle = "#cbd5e1";
+  c.fill();
+  c.strokeStyle = "#334155";
+  c.lineWidth = 3;
+  c.stroke();
+  c.beginPath();
+  c.moveTo(-r + 5, 0);
+  c.lineTo(r - 5, 0);
+  c.moveTo(0, -r + 5);
+  c.lineTo(0, r - 5);
+  c.lineWidth = 2;
+  c.strokeStyle = "#64748b";
+  c.stroke();
+  c.beginPath();
+  c.arc(0, 0, 4, 0, Math.PI * 2);
+  c.fillStyle = "#0f172a";
+  c.fill();
+  c.restore();
+}
+
+function drawArrow(c, x, y, len, color, label) {
+  if (Math.abs(len) < 2) return;
+  c.save();
+  c.strokeStyle = color;
+  c.fillStyle = color;
+  c.lineWidth = 2;
+  const endX = x + len;
+  const headSize = 6;
+  const angle = len > 0 ? 0 : Math.PI;
+  c.beginPath();
+  c.moveTo(x, y);
+  c.lineTo(endX, y);
+  c.stroke();
+  c.translate(endX, y);
+  c.rotate(angle);
+  c.beginPath();
+  c.moveTo(0, 0);
+  c.lineTo(-headSize, -headSize / 2);
+  c.lineTo(-headSize, headSize / 2);
+  c.closePath();
+  c.fill();
+  c.restore();
+  if (label) {
+    c.fillStyle = color;
+    c.font = "12px Arial";
+    c.textAlign = "center";
+    c.fillText(label, x + len / 2, y - 5);
+  }
+}
+
+function drawChart() {
+  const c = ctx.chart;
+  const w = canvas.chart.width;
+  const h = canvas.chart.height;
+  c.clearRect(0, 0, w, h);
+  const p = { t: 20, r: 30, b: 30, l: 40 };
+  const plotW = w - p.l - p.r,
+    plotH = h - p.t - p.b;
+  const maxT = Math.max(5, state.t * 1.1),
+    maxV = 12,
+    minV = -12;
+  const scaleX = plotW / maxT,
+    scaleY = plotH / (maxV - minV);
+  const mapX = (t) => p.l + t * scaleX,
+    mapY = (v) => p.t + plotH - (v - minV) * scaleY;
+  c.beginPath();
+  c.strokeStyle = "#e2e8f0";
+  c.lineWidth = 1;
+  const yZero = mapY(0);
+  c.moveTo(p.l, yZero);
+  c.lineTo(w - p.r, yZero);
+  c.stroke();
+  c.strokeStyle = "#000";
+  c.strokeText("0", p.l - 15, yZero + 4);
+  c.beginPath();
+  c.moveTo(p.l, p.t);
+  c.lineTo(p.l, h - p.b);
+  c.stroke();
+  c.fillStyle = "#000";
+  c.textAlign = "center";
+  c.fillText("t/s", w - p.r, yZero + 20);
+  c.textAlign = "right";
+  c.fillText("v/(m/s)", p.l - 5, p.t + 10);
+  if (state.history.length > 1) {
+    c.beginPath();
+    c.strokeStyle = "#3b82f6";
+    c.lineWidth = 2;
+    c.lineJoin = "round";
+    state.history.forEach((pt, i) => {
+      const px = mapX(pt.t),
+        py = mapY(pt.v);
+      if (i === 0) c.moveTo(px, py);
+      else c.lineTo(px, py);
+    });
+    c.stroke();
+    const last = state.history[state.history.length - 1];
+    c.beginPath();
+    c.fillStyle = "#ef4444";
+    c.arc(mapX(last.t), mapY(last.v), 3, 0, Math.PI * 2);
+    c.fill();
+  }
+}
+
+function updateParams() {
+  if (state.isRunning || state.isFinished) return;
+  state.x = state.x0 = parseFloat(inputs.xObj.num.value);
+  state.v = parseFloat(inputs.vObj.num.value);
+  state.vBelt = parseFloat(inputs.vBelt.num.value);
+  state.mu = parseFloat(inputs.mu.num.value);
+  drawAll();
+}
+
+function updateUI() {
+  displays.status.innerText = `状态: ${state.motionState}`;
+  displays.t.innerText = `t: ${state.t.toFixed(2)} s`;
+  displays.v.innerHTML = `v<sub>物</sub>: ${state.v.toFixed(2)} m/s`;
+  displays.a.innerText = `a: ${state.a.toFixed(2)} m/s²`;
+  displays.x.innerHTML = `Δx<sub>物</sub>: ${(state.x - state.x0).toFixed(2)} m`;
+}
+
+function toggleSim() {
+  if (state.isFinished) return;
+  state.isRunning = !state.isRunning;
+  if (state.isRunning) {
+    if (state.t === 0) {
+      state.x0 = parseFloat(inputs.xObj.num.value);
+      state.x = state.x0;
+      state.v = parseFloat(inputs.vObj.num.value);
+      state.vBelt = parseFloat(inputs.vBelt.num.value);
+      state.mu = parseFloat(inputs.mu.num.value);
+      state.isOnBelt = true;
+      state.scratches = [];
+      state.history = [{ t: 0, v: state.v }];
+      setInputsDisabled(true);
+    }
+    btns.start.textContent = "暂停";
+    btns.start.classList.remove("paused");
+    lastTime = 0;
+    animationFrameId = requestAnimationFrame(loop);
+  } else {
+    cancelAnimationFrame(animationFrameId);
+    btns.start.textContent = "继续";
+    btns.start.classList.add("paused");
+  }
+}
+
+function resetSim() {
+  cancelAnimationFrame(animationFrameId);
+  state = {
+    ...state,
+    isRunning: false,
+    isFinished: false,
+    isOnBelt: false,
+    t: 0,
+    a: 0,
+    beltTravel: 0,
+    motionState: "--",
+    history: [],
+    scratches: [],
+  };
+  state.x0 = parseFloat(inputs.xObj.num.value);
+  state.x = state.x0;
+  state.v = parseFloat(inputs.vObj.num.value);
+  state.vBelt = parseFloat(inputs.vBelt.num.value);
+  lastTime = 0;
+  btns.start.disabled = false;
+  btns.start.textContent = "开始";
+  btns.start.classList.remove("paused");
+  setInputsDisabled(false);
+  updateUI();
+  drawAll();
+}
+
+function setInputsDisabled(val) {
+  ["vBelt", "vObj", "xObj", "mu"].forEach((key) => {
+    inputs[key].num.disabled = val;
+    inputs[key].rng.disabled = val;
+  });
+}
+
+init();
