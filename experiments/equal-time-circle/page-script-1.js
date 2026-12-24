@@ -1,1 +1,987 @@
-var _0x57fc54 = window.THREE;const state={'radius':0x1,'gravity':9.8,'mass':0.5,'trackCount':0x6,'speed':0x1,'running':![],'time':0x0,'selectedTrack':0x2,'showForce':!![],'showTrail':!![]},colors=[-0x2fcbd0+-0xc52feb+0x15bd5ba,-0x14c*-0x621e+-0x6a0c2b*0x1+-0x7bfff*-0xd,0x2db5*-0x4d2+0x4c75df+-0x6bc*-0x3a4f,0x1077840+-0x660470*-0x5+-0x205f30f,-0xafe867+0x2*-0x43551e+0x1f02fa2,-0x4cf78*-0x17+-0x1e6*0x75d+-0x178*-0x59b,-0x1f60905+0x144a0cb+0x1b16839],$=_0x3811f0=>document['getElementById'](_0x3811f0),controls={'radius':$('radiusSlider'),'gravity':$('gravitySlider'),'mass':$('massSlider'),'trackCount':$('trackCountSlider'),'speed':$('speedSlider'),'force':$('forceToggle'),'trail':$('trailToggle')};function clamp(_0x3df2dc,_0x568c63,_0x1b06cd){return Math['min'](_0x1b06cd,Math['max'](_0x568c63,_0x3df2dc));}function format(_0x1b8df1,_0x382445=-0x1b7b+-0x779*0x5+0x40da){return Number['isFinite'](_0x1b8df1)?_0x1b8df1['toFixed'](_0x382445):'--';}function theoreticalTime(){return(0x26e9*0x1+0x14c4+0x5*-0xbef)*Math['sqrt'](state['radius']/state['gravity']);}function buildTracks(){const _0x3d729c=state['trackCount'],_0x21e75c=-0x1*0xaa9+-0x32b*0x7+0x15f*0x18,_0x3ab015=0x2249+-0x612+-0x1bdd;return Array['from']({'length':_0x3d729c},(_0x3164c3,_0x33ce8d)=>{const _0x519091=_0x3d729c===0xe2d+-0x355*-0xa+0x1*-0x2f7e?0xc*-0x63+0x17*0x9b+-0x8ef*0x1:_0x21e75c+(_0x3ab015-_0x21e75c)*_0x33ce8d/(_0x3d729c-(-0x11c5+-0x1cf6*-0x1+0x8*-0x166)),_0x483a21=_0x519091*Math['PI']/(0x1636+-0x959+-0xc29),_0x413bfa=(-0x1395+-0x16a9+0x2a40)*state['radius']*Math['sin'](_0x483a21),_0x22e21f=state['gravity']*Math['sin'](_0x483a21),_0x1e57d5=state['mass']*_0x22e21f,_0x44407f=Math['sqrt']((0x12b0+0x24cb+-0x3779*0x1)*_0x413bfa/_0x22e21f),_0xb7e4b3=new _0x57fc54['Vector3'](-0x2*0x177+0xec0+-0xbd2,-state['radius'],0x5cc*-0x6+0x1a93*-0x1+0x3d5b*0x1),_0x59dc27=new _0x57fc54['Vector3'](-_0x413bfa*Math['cos'](_0x483a21),-state['radius']+_0x413bfa*Math['sin'](_0x483a21),-0x738+0xc33+-0x55*0xf),_0x4104b9=new _0x57fc54['Vector3']()['subVectors'](_0xb7e4b3,_0x59dc27)['normalize']();return{'index':_0x33ce8d,'angle':_0x519091,'radians':_0x483a21,'length':_0x413bfa,'acceleration':_0x22e21f,'force':_0x1e57d5,'time':_0x44407f,'color':colors[_0x33ce8d%colors['length']],'start':_0x59dc27,'bottom':_0xb7e4b3,'direction':_0x4104b9};});}class OrbitViewController{constructor(_0x46c129,_0x315915){this['camera']=_0x46c129,this['canvas']=_0x315915,this['target']=new _0x57fc54['Vector3'](-0x85f+-0xf7a+0xa5*0x25,0x1b26+0x247d+-0xb*0x5c9,0x1f*0xf4+-0x25e6+0x85a),this['theta']=-(-0x2681*0x1+-0xc3+-0x2ce*-0xe+0.72),this['phi']=0x521+0x1*0x19da+-0x1efa+0.06000000000000005,this['distance']=-0xcd6+0x10*-0x25e+0x32ba+0.5999999999999996,this['minDistance']=-0x9b7+-0x3a0+0xd59+0.20000000000000018,this['maxDistance']=-0x1*-0x1d35+0xe26*-0x1+-0x1*0xf07+0.5,this['pointers']=new Map(),this['lastPinch']=-0x1*0x2bf+0x6c+0x253,this['dragging']=![],this['dragStart']={'x':0x0,'y':0x0},this['moved']=![],this['attach'](),this['update']();}['attach'](){this['canvas']['addEventListener']('wheel',_0x5f240b=>{_0x5f240b['preventDefault'](),this['distance']=clamp(this['distance']*(0x3ec*-0x5+-0x15a2+0x293f*0x1+_0x5f240b['deltaY']*(0x77b+0x261b+-0x2d96+0.001)),this['minDistance'],this['maxDistance']),this['update']();},{'passive':![]}),this['canvas']['addEventListener']('pointerdown',_0x4ed3e3=>{this['canvas']['setPointerCapture'](_0x4ed3e3['pointerId']),this['pointers']['set'](_0x4ed3e3['pointerId'],{'x':_0x4ed3e3['clientX'],'y':_0x4ed3e3['clientY']}),this['dragStart']={'x':_0x4ed3e3['clientX'],'y':_0x4ed3e3['clientY']},this['moved']=![],this['dragging']=this['pointers']['size']===-0x18e6+-0xdee+0x26d5,this['pointers']['size']===-0x2*0x5cb+-0x2324+-0x7ca*-0x6&&(this['lastPinch']=this['getPinchDistance']());}),this['canvas']['addEventListener']('pointermove',_0x258780=>{if(!this['pointers']['has'](_0x258780['pointerId']))return;const _0x59b5b8=this['pointers']['get'](_0x258780['pointerId']);this['pointers']['set'](_0x258780['pointerId'],{'x':_0x258780['clientX'],'y':_0x258780['clientY']});const _0xbbc7de=_0x258780['clientX']-_0x59b5b8['x'],_0x2540c1=_0x258780['clientY']-_0x59b5b8['y'];Math['hypot'](_0x258780['clientX']-this['dragStart']['x'],_0x258780['clientY']-this['dragStart']['y'])>-0x16c6+-0x3*-0x731+-0x138*-0x1&&(this['moved']=!![]);if(this['pointers']['size']===-0x26b5+-0x2a1*0x4+0x313a&&this['dragging'])this['theta']-=_0xbbc7de*(-0x910*0x2+-0x215b+-0x1129*-0x3+0.008),this['phi']=clamp(this['phi']-_0x2540c1*(-0x44*-0x47+-0x1*0x1147+-0x195+0.006),0xf*0x141+0x41f+-0x16ee+0.22,Math['PI']-(-0x1997+0x1a5*-0x3+0x1e86+0.22)),this['update']();else{if(this['pointers']['size']===-0xdc4+0x32f*0x6+0x4*-0x155){const _0x41735f=this['getPinchDistance']();this['lastPinch']>0x11*0x2e+0x10f1*-0x2+0x1*0x1ed4&&(this['distance']=clamp(this['distance']*(this['lastPinch']/_0x41735f),this['minDistance'],this['maxDistance']),this['update']()),this['lastPinch']=_0x41735f;}}});const _0x2998d3=_0x18e39e=>{this['pointers']['has'](_0x18e39e['pointerId'])&&this['pointers']['delete'](_0x18e39e['pointerId']),this['pointers']['size']<-0x6*0x3b0+0xff4+0x62e&&(this['lastPinch']=0x4e0+-0x219e+-0x2*-0xe5f),this['pointers']['size']===0xad*0x29+-0x27*-0xb1+-0x1b56*0x2&&(this['dragging']=![]);};this['canvas']['addEventListener']('pointerup',_0x2998d3),this['canvas']['addEventListener']('pointercancel',_0x2998d3);}['getPinchDistance'](){const _0x9a51a1=[...this['pointers']['values']()];if(_0x9a51a1['length']<-0xd*-0x1d5+-0x1a3f+0x34*0xc)return 0x12*-0x15d+0x2*0x687+0x14*0x93;return Math['hypot'](_0x9a51a1[0x25ec+0x1*-0xaf7+-0x1af5]['x']-_0x9a51a1[0x7d0+0x1ec5+-0x4*0x9a5]['x'],_0x9a51a1[-0x1c6a*0x1+-0x2311*-0x1+0x1*-0x6a7]['y']-_0x9a51a1[0x109b+0x17b*-0x18+-0x2*-0x977]['y']);}['update'](){const _0x170566=Math['sin'](this['phi']);this['camera']['position']['set'](this['target']['x']+this['distance']*_0x170566*Math['sin'](this['theta']),this['target']['y']+this['distance']*Math['cos'](this['phi']),this['target']['z']+this['distance']*_0x170566*Math['cos'](this['theta'])),this['camera']['lookAt'](this['target']);}}class EqualTime3DEngine{constructor(_0x5e0533){this['canvas']=_0x5e0533,this['renderer']=new _0x57fc54['WebGLRenderer']({'canvas':_0x5e0533,'antialias':!![],'alpha':![],'preserveDrawingBuffer':!![]}),this['renderer']['setPixelRatio'](Math['min'](window['devicePixelRatio']||-0x36b+0x798+-0x42c,-0x535+0x37*0x72+0x2f*-0x69+0.5)),this['renderer']['setClearColor'](-0xb57*0xc5+-0x48a6+0x1014b6,0xbf1+0x90+-0xc80),this['renderer']['shadowMap']['enabled']=!![],this['renderer']['shadowMap']['type']=_0x57fc54['PCFShadowMap'],this['scene']=new _0x57fc54['Scene'](),this['scene']['fog']=new _0x57fc54['Fog'](-0x4750a+0xba12d+-0x1a06,-0x1*0x169d+-0x1*0x180+-0xc11*-0x2+0.7999999999999998,0x17b6*0x1+0x60*-0x5b+-0x1*-0xa75),this['camera']=new _0x57fc54['PerspectiveCamera'](-0x1329*-0x1+0xab8+-0x1db3,0x20db+0x1d1*0x7+-0x2d91,0xe31+0x1064*-0x2+0x1297+0.01,0x26ba+-0x1*0x1692+-0x1*0xfc4),this['view']=new OrbitViewController(this['camera'],_0x5e0533),this['raycaster']=new _0x57fc54['Raycaster'](),this['pointer']=new _0x57fc54['Vector2'](),this['lastTime']=performance['now'](),this['world']=new _0x57fc54['Group'](),this['scene']['add'](this['world']),this['trackMeshes']=[],this['ballMeshes']=[],this['trailLines']=[],this['forceGroup']=new _0x57fc54['Group'](),this['world']['add'](this['forceGroup']),this['lastSelectedForces']=-(0x5*0x329+0xf4d*-0x2+0xece*0x1),this['addLights'](),this['buildWorld'](),this['attachSelection'](),new ResizeObserver(()=>this['resize']())['observe'](_0x5e0533),this['resize'](),this['animate'](this['lastTime']);}['addLights'](){const _0xf7fab1=new _0x57fc54['HemisphereLight'](0x103cd*-0x15a+0x1a2116c+0x9507a5,-0xb015*0x2c+0x3e*0x46e7+0x2138dc,0x877+0x1404+-0x1c79+0.20000000000000018);this['scene']['add'](_0xf7fab1);const _0x572b98=new _0x57fc54['DirectionalLight'](0x18453d4+-0x3799f9*0x1+-0x4cb9dc,0x1*-0x1139+0x518*-0x4+-0x3*-0xc89+0.7000000000000002);_0x572b98['position']['set'](-(-0x1*0x1f1+-0x1*-0x1d6+-0x1*-0x1d+0.5),-0x66e+0xf01+0x88f*-0x1+0.5,0x3*0x6da+0x1a54+-0x2edf+0.20000000000000018),_0x572b98['castShadow']=!![],_0x572b98['shadow']['mapSize']['set'](-0x45c+-0x1*0x284+0xee0,-0x1bdb+-0xe2*-0x1f+0x87d),this['scene']['add'](_0x572b98);const _0x3500d5=new _0x57fc54['PointLight'](-0x497d10+-0x4c4b6+-0x5*-0x2438c1,-0x23*0x4b+0x16d*0xd+0x5*-0x1a5,-0x1ff8+0x65*-0x51+0x3ff5);_0x3500d5['position']['set'](-0x2263+0xe0a*0x1+0x9*0x243+0.6000000000000001,0x104e+0x249d+-0x1a75*0x2+0.5,0xb86+-0x5f*-0x7+-0x1*0xe1d+0.20000000000000018),this['scene']['add'](_0x3500d5);}['resize'](){const _0x41be5c=this['canvas']['getBoundingClientRect'](),_0x48d131=Math['max'](0x874+0x9f5*0x1+-0x1129*0x1,_0x41be5c['width']),_0x190418=Math['max'](-0x1d*-0x47+-0x6f9*-0x4+-0x224b,_0x41be5c['height']);this['camera']['aspect']=_0x48d131/_0x190418,this['camera']['updateProjectionMatrix'](),this['renderer']['setSize'](_0x48d131,_0x190418,![]);}['attachSelection'](){this['canvas']['addEventListener']('pointerup',_0x55fa49=>{if(this['view']['moved']||this['view']['pointers']['size']>0x1323+-0x7f8+-0x1*0xb2b)return;const _0x357c9a=this['canvas']['getBoundingClientRect']();this['pointer']['x']=(_0x55fa49['clientX']-_0x357c9a['left'])/_0x357c9a['width']*(-0x3*-0x9c5+-0x67*0x25+-0xe6a)-(-0x2*0xcea+0x60a*0x2+-0x1*-0xdc1),this['pointer']['y']=-((_0x55fa49['clientY']-_0x357c9a['top'])/_0x357c9a['height'])*(-0x5a5+-0x2123+0x26ca)+(-0x39*-0x3+0x648+0x6f2*-0x1),this['raycaster']['setFromCamera'](this['pointer'],this['camera']);const _0x200da5=[...this['trackMeshes'],...this['ballMeshes']],_0x30d4f0=this['raycaster']['intersectObjects'](_0x200da5,![])[-0x9f4+-0xa97+0x148b];_0x30d4f0?.['object']?.['userData']?.['trackIndex']!=null&&(state['selectedTrack']=_0x30d4f0['object']['userData']['trackIndex'],updateReadouts(!![]),this['updateHighlight']());});}['clearGroup'](_0x16c5e5){while(_0x16c5e5['children']['length']){const _0x266380=_0x16c5e5['children'][-0x2e+-0xf*-0x8f+-0x833];_0x16c5e5['remove'](_0x266380),_0x266380['traverse']?.(_0x2d432d=>{_0x2d432d['geometry']?.['dispose']?.(),Array['isArray'](_0x2d432d['material'])?_0x2d432d['material']['forEach'](_0x1448af=>_0x1448af['dispose']?.()):_0x2d432d['material']?.['dispose']?.();});}}['buildWorld'](){this['clearGroup'](this['world']),this['trackMeshes']=[],this['ballMeshes']=[],this['trailLines']=[],this['forceGroup']=new _0x57fc54['Group'](),this['world']['add'](this['forceGroup']);const _0x407234=buildTracks();this['addFloor'](),this['addCircle'](),this['addCenterGuide'](),_0x407234['forEach'](_0x42800e=>{const _0x416130=cylinderBetween(_0x42800e['start'],_0x42800e['bottom'],-0x88f+0x15c5+-0xd36+0.012,_0x42800e['color']);_0x416130['userData']['trackIndex']=_0x42800e['index'],_0x416130['castShadow']=!![],_0x416130['receiveShadow']=!![],this['trackMeshes']['push'](_0x416130),this['world']['add'](_0x416130);const _0x29ca7b=new _0x57fc54['Mesh'](new _0x57fc54['SphereGeometry'](0x451+-0x94e*0x2+-0x1*-0xe4b+0.035,-0x9*0x7b+0xf2c*0x1+0x3*-0x397,-0xbf5+0x1*0x2291+0x1*-0x168e),new _0x57fc54['MeshStandardMaterial']({'color':_0x42800e['color'],'emissive':_0x42800e['color'],'emissiveIntensity':0.2,'roughness':0.34,'metalness':0.12}));_0x29ca7b['position']['copy'](_0x42800e['start']),_0x29ca7b['userData']['trackIndex']=_0x42800e['index'],this['world']['add'](_0x29ca7b);const _0x5c0916=new _0x57fc54['Mesh'](new _0x57fc54['SphereGeometry'](0x7*0x587+0x19*-0x26+-0x6ff*0x5+0.055,-0x848+-0x128a+0x1ed*0xe,-0x251e+-0xe*-0x89+0x1db8),new _0x57fc54['MeshPhysicalMaterial']({'color':_0x42800e['color'],'emissive':_0x42800e['color'],'emissiveIntensity':0.12,'roughness':0.2,'metalness':0.18,'clearcoat':0.8,'clearcoatRoughness':0.12}));_0x5c0916['castShadow']=!![],_0x5c0916['userData']['trackIndex']=_0x42800e['index'],this['ballMeshes']['push'](_0x5c0916),this['world']['add'](_0x5c0916);const _0xd17793=new _0x57fc54['LineBasicMaterial']({'color':_0x42800e['color'],'transparent':!![],'opacity':0.46}),_0x49e00a=new _0x57fc54['Line'](new _0x57fc54['BufferGeometry'](),_0xd17793);_0x49e00a['userData']['points']=[],this['trailLines']['push'](_0x49e00a),this['world']['add'](_0x49e00a);}),this['addBottomTarget'](),this['updateHighlight'](),this['updateMotionObjects']();}['addFloor'](){const _0x1c1881=new _0x57fc54['Mesh'](new _0x57fc54['PlaneGeometry'](0x1d0d+0x7d+-0x1*0x1d84,0x7aa+0x51*0x57+-0x5*0x709+0.20000000000000018),new _0x57fc54['MeshStandardMaterial']({'color':0xd1d2b,'roughness':0.72,'metalness':0.18,'transparent':!![],'opacity':0.72}));_0x1c1881['rotation']['x']=-Math['PI']/(0xdc9+0x1*-0x20dd+0xe*0x15d),_0x1c1881['position']['y']=-state['radius']-(0x1075+0x132d+-0x2*0x11d1+0.08),_0x1c1881['position']['z']=0x1*0x489+-0x2422+0x1f99+0.06,_0x1c1881['receiveShadow']=!![],this['world']['add'](_0x1c1881);const _0x40528c=new _0x57fc54['GridHelper'](0x44d*-0x3+-0x202*0x2+0x10f0+0.5999999999999996,-0x643*0x1+0xf1+0x564,-0x2b770f+0xdaa7b+0x4d504c,-0x10063a+0xcfa1*-0x31+-0x9739b*-0x9);_0x40528c['position']['y']=-state['radius']-(0x3*-0x128+0x25a2+0x1*-0x222a+0.075),_0x40528c['material']['transparent']=!![],_0x40528c['material']['opacity']=0x1*0x1a75+-0x9fb+-0x107a+0.42,this['world']['add'](_0x40528c);}['addCircle'](){const _0x50f2b4=[];for(let _0x48a2a3=-0x13ed+-0x1513+0x40*0xa4;_0x48a2a3<=-0x6ad*-0x3+-0x1*0x1507+0x1a0;_0x48a2a3+=-0x1*-0x1661+0x1b*-0x37+-0x1093){const _0x3ff20d=_0x48a2a3/(0x2010+0xf*-0x2+-0x1f52)*Math['PI']*(0x1*-0x2277+0xbf7+0x1682);_0x50f2b4['push'](new _0x57fc54['Vector3'](state['radius']*Math['cos'](_0x3ff20d),state['radius']*Math['sin'](_0x3ff20d),-0x1*-0x1643+-0x131d+-0x326));}const _0x2721d7=new _0x57fc54['Line'](new _0x57fc54['BufferGeometry']()['setFromPoints'](_0x50f2b4),new _0x57fc54['LineBasicMaterial']({'color':0xcfeeff,'transparent':!![],'opacity':0.58}));this['world']['add'](_0x2721d7);}['addCenterGuide'](){const _0x58b153=cylinderBetween(new _0x57fc54['Vector3'](0x24c5*-0x1+0x1*-0x817+0x15c*0x21,state['radius'],-0x1a28+-0xc*-0x163+0x984),new _0x57fc54['Vector3'](0x3*-0x2bb+-0x72d*0x1+0xf5e,-state['radius'],0x1e*-0xa6+0xd*-0x3e+0x107*0x16),-0x2b3*-0x6+-0x2*-0x7e5+0x59*-0x5c+0.004,-0x1*0x638298+-0xa1640b+0x1dddca2,-0x14d6+0x2387+-0xeb1*0x1+0.36);this['world']['add'](_0x58b153);const _0x35903f=new _0x57fc54['Mesh'](new _0x57fc54['SphereGeometry'](0x1503+0x1121+-0x2624+0.025,-0x143+-0x1c0c*-0x1+-0x1ab7,-0x6ea+0x4c8+0x22e),new _0x57fc54['MeshStandardMaterial']({'color':0xd8f5ff,'emissive':0x66d9ff,'emissiveIntensity':0.25}));_0x35903f['position']['set'](-0x1946+0x18*-0x1f+0x2*0xe17,0x259b+-0x8*0x295+-0x1*0x10f3,0x1*0x43+0x85*-0x35+-0x1b46*-0x1),this['world']['add'](_0x35903f);}['addBottomTarget'](){const _0x250533=new _0x57fc54['Mesh'](new _0x57fc54['SphereGeometry'](-0x66*-0x44+0x1*-0x1ab4+-0x64+0.07,0x16d4+-0x20d4*-0x1+-0x3784,0x1093+0xf8+-0x1177),new _0x57fc54['MeshStandardMaterial']({'color':0xffffff,'emissive':0x66d9ff,'emissiveIntensity':0.42,'roughness':0.18}));_0x250533['position']['set'](-0x8*0x8+0x163*-0x15+0x1d5f,-state['radius'],0xed6+0x3fc+-0x12d2),_0x250533['castShadow']=!![],this['world']['add'](_0x250533);}['animate'](_0x14684c){const _0x46c7fc=Math['min'](-0x1*-0x1b6d+0xb2*-0x17+0x1*-0xb6f+0.04,(_0x14684c-this['lastTime'])/(-0x1*-0x2683+0x1*0x16b9+-0x3954));this['lastTime']=_0x14684c,state['running']&&(state['time']+=_0x46c7fc*state['speed'],state['time']>=theoreticalTime()&&(state['time']=theoreticalTime(),state['running']=![]),updateReadouts(![])),this['updateMotionObjects'](),this['updateForces'](),this['renderer']['render'](this['scene'],this['camera']),requestAnimationFrame(_0x2992cf=>this['animate'](_0x2992cf));}['ballPosition'](_0x1f758a){const _0x459a2a=Math['min'](_0x1f758a['length'],(-0xc84+-0x2*-0xa4f+0x40d*-0x2+0.5)*_0x1f758a['acceleration']*state['time']*state['time']),_0xe6bc29=_0x1f758a['length']>0x3*0x23f+0x231*-0x1+0x4*-0x123?_0x459a2a/_0x1f758a['length']:0x276+-0x25c1+0x8d3*0x4;return new _0x57fc54['Vector3']()['lerpVectors'](_0x1f758a['start'],_0x1f758a['bottom'],_0xe6bc29);}['updateMotionObjects'](){const _0x53877a=buildTracks();_0x53877a['forEach']((_0x3c7789,_0x39a70a)=>{const _0x46033c=this['ballPosition'](_0x3c7789),_0x5f47ca=this['ballMeshes'][_0x39a70a];_0x5f47ca&&_0x5f47ca['position']['copy'](_0x46033c);const _0x404994=this['trailLines'][_0x39a70a];if(_0x404994){if(!state['showTrail']){_0x404994['visible']=![],_0x404994['userData']['points']=[],_0x404994['geometry']['setFromPoints']([]);return;}_0x404994['visible']=!![];const _0x3e5624=_0x404994['userData']['points'],_0x39292d=_0x3e5624[_0x3e5624['length']-(0x7*-0x4cb+-0x5f2*-0x1+0x1b9c)];(!_0x39292d||_0x39292d['distanceTo'](_0x46033c)>0x9*-0x149+0x1*-0xb9b+0xb96*0x2+0.025)&&(_0x3e5624['push'](_0x46033c['clone']()),_0x3e5624['length']>0x18bc+-0x7db+-0x107d&&_0x3e5624['shift'](),_0x404994['geometry']['dispose'](),_0x404994['geometry']=new _0x57fc54['BufferGeometry']()['setFromPoints'](_0x3e5624));}});}['updateHighlight'](){this['trackMeshes']['forEach'](_0x19d7a8=>{const _0x1491c1=_0x19d7a8['userData']['trackIndex']===state['selectedTrack'];_0x19d7a8['material']['emissive']['setHex'](_0x1491c1?_0x19d7a8['material']['color']['getHex']():0x1205+0x2*0x167+0x1*-0x14d3),_0x19d7a8['material']['emissiveIntensity']=_0x1491c1?0xc31*0x1+-0x24bb+0x15d*0x12+0.36:-0x2a*-0x94+0x7*-0x32d+-0x20d,_0x19d7a8['scale']['setScalar'](_0x1491c1?-0xe2*-0x16+0x1312+-0x267d+0.55:0x7*0x425+-0xa25+-0xb*0x1b7);}),this['ballMeshes']['forEach'](_0x760269=>{const _0x39f9de=_0x760269['userData']['trackIndex']===state['selectedTrack'];_0x760269['scale']['setScalar'](_0x39f9de?-0x11d6+0xd4f+0x488+0.28:-0xba3+-0x35b*-0x9+-0x128f*0x1),_0x760269['material']['emissiveIntensity']=_0x39f9de?-0x19b1*0x1+0x24c1+-0xb10+0.34:-0x3e*-0x61+-0x97d*-0x1+-0x20fb+0.12;});}['updateForces'](){if(!state['showForce']){this['forceGroup']['visible']=![];return;}this['forceGroup']['visible']=!![];if(this['lastSelectedForces']!==state['selectedTrack']){this['clearGroup'](this['forceGroup']);const _0x519b02=buildTracks()[state['selectedTrack']];if(!_0x519b02)return;this['gravityArrow']=new _0x57fc54['ArrowHelper'](new _0x57fc54['Vector3'](-0x1e62+-0xdb5*-0x1+0x58f*0x3,-(0x2*-0x877+0x1823+0x39a*-0x2),-0x5c0+-0x2559+0x289*0x11),new _0x57fc54['Vector3'](),0x1*-0x1d84+-0x247*0x1+0x1fcb+0.48,0xae05*-0x111+-0x1*0x11627a5+-0xf*-0x2ff3e3,0x69a+-0x1082+-0x1*-0x9e8+0.12,0x857+0x228f+-0x2ae6+0.07),this['tangentArrow']=new _0x57fc54['ArrowHelper'](_0x519b02['direction'],new _0x57fc54['Vector3'](),-0x5da+-0x2*0x3e3+0xda0+0.42,-0xb7b*0xae5+-0x704f89+-0x1a2c0b*-0xd,-0x1646+0x14b4+0x192+0.11,0x1ee+-0x184f+0x1661+0.06),this['forceGroup']['add'](this['gravityArrow'],this['tangentArrow']),this['lastSelectedForces']=state['selectedTrack'];}const _0x44389a=buildTracks()[state['selectedTrack']];if(!_0x44389a||!this['gravityArrow']||!this['tangentArrow'])return;const _0x452c92=this['ballPosition'](_0x44389a)['clone']()['add'](new _0x57fc54['Vector3'](0xe8d+0x1a4e+-0x28db+0.08,-0x2*-0x9a+0x20cb+-0x21ff+0.12,-0x189+-0x1253*-0x1+0x133*-0xe+0.08));this['gravityArrow']['position']['copy'](_0x452c92),this['tangentArrow']['position']['copy'](_0x452c92['clone']()['add'](new _0x57fc54['Vector3'](-(-0xb*-0x155+-0x17e5+0xb6*0xd+0.14),0x4cb+-0xca4+0x7d9,0x16b2+0x2605+0x3*-0x143d+0.02))),this['tangentArrow']['setDirection'](_0x44389a['direction']),this['tangentArrow']['setLength'](0x1*0xde7+0x10f+0x2fe*-0x5+0.22+(0xcec+-0x148f+0x7a3+0.32)*Math['sin'](_0x44389a['radians']),-0x212+-0x1149+-0x5*-0x3df+0.1,0xf1+-0x1f38+-0x17*-0x151+0.055);}['resetTrails'](){this['trailLines']['forEach'](_0x335de1=>{_0x335de1['userData']['points']=[],_0x335de1['geometry']['dispose'](),_0x335de1['geometry']=new _0x57fc54['BufferGeometry']();});}}function cylinderBetween(_0x4d21a6,_0x32040d,_0x4b120a,_0xfb8ada,_0x42b0ea=0x1e3f+-0x265*-0x7+-0x2f01){const _0xbe91f0=new _0x57fc54['Vector3']()['subVectors'](_0x32040d,_0x4d21a6),_0x6dfa6f=_0xbe91f0['length'](),_0x751b05=new _0x57fc54['CylinderGeometry'](_0x4b120a,_0x4b120a,_0x6dfa6f,-0x4*-0x29f+-0x8*0x2c+-0x90a,0x5*0x62d+0x1*-0x5f7+-0x38f*0x7),_0x5c6973=new _0x57fc54['MeshStandardMaterial']({'color':_0xfb8ada,'emissive':0x0,'roughness':0.34,'metalness':0.16,'transparent':_0x42b0ea<0x2*0xc36+-0x11*0x125+-0xfe*0x5,'opacity':_0x42b0ea}),_0x228b71=new _0x57fc54['Mesh'](_0x751b05,_0x5c6973);return _0x228b71['position']['copy'](_0x4d21a6)['add'](_0x32040d)['multiplyScalar'](0x6*0x5d1+0x2598*-0x1+0xe6*0x3+0.5),_0x228b71['quaternion']['setFromUnitVectors'](new _0x57fc54['Vector3'](-0x2f3+-0x1777+0x1a6a,0x1*-0x21e9+0xd8f+0x145b,0x8be+-0x1692+0x375*0x4),_0xbe91f0['normalize']()),_0x228b71;}class TimeChart{constructor(_0xbdd5ab){this['canvas']=_0xbdd5ab,this['ctx']=_0xbdd5ab['getContext']('2d'),this['resize'](),new ResizeObserver(()=>{this['resize'](),this['draw']();})['observe'](_0xbdd5ab);}['resize'](){const _0x932918=this['canvas']['getBoundingClientRect']();this['dpr']=Math['min'](window['devicePixelRatio']||-0x1180+0xeda+0x7*0x61,0x14aa*0x1+-0x1*-0x1293+-0x273b*0x1+0.5),this['width']=Math['max'](0x7*-0x7+-0x1710+-0x1831*-0x1,_0x932918['width']),this['height']=Math['max'](-0x2*0x384+0x1*0x11ef+-0xa29,_0x932918['height']),this['canvas']['width']=Math['floor'](this['width']*this['dpr']),this['canvas']['height']=Math['floor'](this['height']*this['dpr']),this['ctx']['setTransform'](this['dpr'],0x33*-0x77+0x1*-0x1ad7+0x5*0xa1c,0x2*0xea4+0x2558+-0x10a8*0x4,this['dpr'],0xe86*0x1+0x13d9*-0x1+0x553*0x1,-0x27*0xcd+-0x23c6+0x3f1*0x11);}['draw'](){const _0x208889=this['ctx'],_0x38ea16=buildTracks(),_0x454265=theoreticalTime(),_0x363d12={'left':0x30,'right':0x12,'top':0x12,'bottom':0x26},_0x2cb836=Math['max'](0xa71+0x2*0x2a6+-0xfbc,_0x454265*(-0x28*-0x30+-0xe*0x219+0xb*0x1fd+0.3500000000000001)),_0x3738c3=_0x32be00=>_0x363d12['left']+(_0x32be00-(0x1*-0x1adc+0x2546+-0xa5b))/(-0x4f*0x12+0x1*0x8b7+-0x2cf-(-0x1*-0x476+0x1596+-0x19fd))*(this['width']-_0x363d12['left']-_0x363d12['right']),_0x2c9bd6=_0x365467=>this['height']-_0x363d12['bottom']-_0x365467/_0x2cb836*(this['height']-_0x363d12['top']-_0x363d12['bottom']);_0x208889['clearRect'](0x13f1+-0xaf*0x35+0x104a*0x1,0x1ed6+-0x22*0xae+-0x7ba,this['width'],this['height']),_0x208889['fillStyle']='rgba(255,255,255,0.42)',roundedRect(_0x208889,-0xd6a*0x1+0x2264*-0x1+0x2fce,-0x21*-0x3b+-0x21c7+0x1a2c,this['width'],this['height'],-0x1637+-0x4*-0x99b+0x3*-0x561),_0x208889['fill'](),_0x208889['strokeStyle']='rgba(16,36,44,0.14)',_0x208889['lineWidth']=0xb*0x29d+0x35e+0x1e*-0x112;for(let _0x5e13cf=0x1867+-0x1ca4+-0x23*-0x1f;_0x5e13cf<=0x5*0x191+0x2*-0xe3c+0x14a7;_0x5e13cf+=-0x17cf+-0x16cf*0x1+0x2e9f){const _0x2d698b=_0x363d12['top']+(this['height']-_0x363d12['top']-_0x363d12['bottom'])*_0x5e13cf/(-0x20b9*0x1+-0x26eb+0x4*0x11ea);_0x208889['beginPath'](),_0x208889['moveTo'](_0x363d12['left'],_0x2d698b),_0x208889['lineTo'](this['width']-_0x363d12['right'],_0x2d698b),_0x208889['stroke']();}for(let _0x59acac=-0x1237+-0x1*0x2263+0x349a;_0x59acac<=0x7d*-0x23+-0x1e5f+0x451*0xb;_0x59acac+=0x1449+-0x1fd8+-0x8*-0x172){const _0x20b9fc=_0x363d12['left']+(this['width']-_0x363d12['left']-_0x363d12['right'])*_0x59acac/(0x13*-0x133+-0x21dc*0x1+0x38aa);_0x208889['beginPath'](),_0x208889['moveTo'](_0x20b9fc,_0x363d12['top']),_0x208889['lineTo'](_0x20b9fc,this['height']-_0x363d12['bottom']),_0x208889['stroke']();}_0x208889['strokeStyle']='rgba(16,36,44,0.54)',_0x208889['lineWidth']=-0x7*0x585+-0x15a*-0x16+0x8e8+0.6000000000000001,_0x208889['beginPath'](),_0x208889['moveTo'](_0x363d12['left'],_0x363d12['top']),_0x208889['lineTo'](_0x363d12['left'],this['height']-_0x363d12['bottom']),_0x208889['lineTo'](this['width']-_0x363d12['right'],this['height']-_0x363d12['bottom']),_0x208889['stroke'](),_0x208889['strokeStyle']='rgba(31,104,255,0.86)',_0x208889['lineWidth']=0x1*0x2bf+0x1ac2*0x1+0x32*-0x97,_0x208889['beginPath'](),_0x208889['moveTo'](_0x3738c3(0xf1d+-0x4*0x1+0x9a*-0x19),_0x2c9bd6(_0x454265)),_0x208889['lineTo'](_0x3738c3(-0xf7*-0xf+-0x709*-0x2+-0x1c31),_0x2c9bd6(_0x454265)),_0x208889['stroke'](),_0x38ea16['forEach'](_0x2a118b=>{_0x208889['save'](),_0x208889['fillStyle']=_0x2a118b['index']===state['selectedTrack']?'#ff7c37':'#'+_0x2a118b['color']['toString'](0x5e*-0x3e+0xd*0x85+0x1013*0x1)['padStart'](-0x11f5+-0xe*-0x2b6+-0x13f9,'0'),_0x208889['shadowColor']=_0x208889['fillStyle'],_0x208889['shadowBlur']=_0x2a118b['index']===state['selectedTrack']?-0x25f7*0x1+-0xc5c+-0x5*-0xa13:0x12e8+-0x2*0xc6+0x5*-0x378,_0x208889['beginPath'](),_0x208889['arc'](_0x3738c3(_0x2a118b['angle']),_0x2c9bd6(_0x2a118b['time']),_0x2a118b['index']===state['selectedTrack']?0xd64*-0x1+0x1*-0x2209+0x2f73:-0x489+-0x1*0x11eb+0x1678+0.5,-0x26dc+0x18b*-0xb+0x37d5,Math['PI']*(0x11fc+0x1a40+-0x2c3a)),_0x208889['fill'](),_0x208889['restore']();}),_0x208889['fillStyle']='rgba(16,36,44,0.72)',_0x208889['font']='850\x2012px\x20Avenir\x20Next,\x20sans-serif',_0x208889['fillText']('T\x20/\x20s',-0x1d*0x14b+0x13a5+0x479*0x4,_0x363d12['top']+(0x1*0x1bc8+0x22a9+-0x3e65*0x1)),_0x208889['textAlign']='right',_0x208889['fillText']('θ\x20/\x20°',this['width']-_0x363d12['right'],this['height']-(0x1e54+-0x4*-0x18d+-0x247e)),_0x208889['textAlign']='left';}}function roundedRect(_0x466a94,_0x127573,_0x5b4380,_0x13b9da,_0x30295c,_0x4f5030){const _0x24f411=Math['min'](_0x4f5030,_0x13b9da/(0x9*0x103+-0x1035+0x71c),_0x30295c/(-0x2*-0x6ec+-0x26b8+0x18e2));_0x466a94['beginPath'](),_0x466a94['moveTo'](_0x127573+_0x24f411,_0x5b4380),_0x466a94['arcTo'](_0x127573+_0x13b9da,_0x5b4380,_0x127573+_0x13b9da,_0x5b4380+_0x30295c,_0x24f411),_0x466a94['arcTo'](_0x127573+_0x13b9da,_0x5b4380+_0x30295c,_0x127573,_0x5b4380+_0x30295c,_0x24f411),_0x466a94['arcTo'](_0x127573,_0x5b4380+_0x30295c,_0x127573,_0x5b4380,_0x24f411),_0x466a94['arcTo'](_0x127573,_0x5b4380,_0x127573+_0x13b9da,_0x5b4380,_0x24f411),_0x466a94['closePath']();}function renderLatexElements(){const _0x5ae5dd=(function(){let _0x2b5744=!![];return function(_0x380d71,_0x2c9af2){const _0xbfdacb=_0x2b5744?function(){if(_0x2c9af2){const _0x4eac8f=_0x2c9af2['apply'](_0x380d71,arguments);return _0x2c9af2=null,_0x4eac8f;}}:function(){};return _0x2b5744=![],_0xbfdacb;};}()),_0xb79f5=_0x5ae5dd(this,function(){let _0x3ca292;try{const _0x3ddf37=Function('return\x20(function()\x20'+'{}.constructor(\x22return\x20this\x22)(\x20)'+');');_0x3ca292=_0x3ddf37();}catch(_0x26b91a){_0x3ca292=window;}const _0x42d8f1=new RegExp('[aRgDJfOHbKGOKjJEgxOFYfjVimYFLbAGvgFuX]','g'),_0xc5c10d='aR.tegDJfOHnsorpbhKys.GOKcnjJEgxOFYfjVimYFLbAGvgFuX'['replace'](_0x42d8f1,'')['split'](';');let _0x4bea1e,_0x92deaf,_0x16c659,_0x30d299;const _0x78f297=function(_0x4d668c,_0x382033,_0xed9a89){if(_0x4d668c['length']!=_0x382033)return![];for(let _0x3aafec=0x2*-0x12e6+0x1417+-0x11b5*-0x1;_0x3aafec<_0x382033;_0x3aafec++){for(let _0x325eaa=0x1505+0x4*0x8d+0x1d*-0xcd;_0x325eaa<_0xed9a89['length'];_0x325eaa+=-0x1ff1+-0x2566+-0x29*-0x1b1){if(_0x3aafec==_0xed9a89[_0x325eaa]&&_0x4d668c['charCodeAt'](_0x3aafec)!=_0xed9a89[_0x325eaa+(-0x144c*0x1+-0x1*0x1a6+0x15f3)])return![];}}return!![];},_0x4cb237=function(_0x26f0b3,_0x4f59b1,_0x4924e6){return _0x78f297(_0x4f59b1,_0x4924e6,_0x26f0b3);},_0x5f3a70=function(_0x12ad52,_0xd64400,_0x47f435){return _0x4cb237(_0xd64400,_0x12ad52,_0x47f435);},_0x265e2e=function(_0x50f2c3,_0x135319,_0x85cdd1){return _0x5f3a70(_0x135319,_0x85cdd1,_0x50f2c3);};for(let _0xcbca0b in _0x3ca292){if(_0x78f297(_0xcbca0b,0x6cd+-0x193c+0x1277,[0x6d6*-0x1+-0x158e+0x1c6b,0xd90+0x5*-0x1+0x45d*-0x3,0x3fe+0x256a+-0x2963,-0x1c*-0x14b+0x2d7+-0x6*0x671,0x481*0x1+0x481*-0x7+0x1b09,-0xda*-0x17+-0x23bc*0x1+0x109b,-0x1a60+0x16d9*-0x1+-0x3139*-0x1,-0x4c7*0x7+0x270a+-0x535])){_0x4bea1e=_0xcbca0b;break;}}for(let _0x1bcf44 in _0x3ca292[_0x4bea1e]){if(_0x265e2e(0xd28+0xf*-0x1a2+0xb5c,_0x1bcf44,[-0x55*-0x2+0x322+-0x3c7,0xaa3+0x2098+-0x2acd,-0xef1+-0x540+0x1431,0x11*0x16a+-0x148a+-0x31c])){_0x92deaf=_0x1bcf44;break;}}for(let _0xfb5a46 in _0x3ca292[_0x4bea1e]){if(_0x5f3a70(_0xfb5a46,[0x209f+0x38f*0xa+-0x442e,0x1bb+-0x1d1*-0x13+-0x23d0,0x1*-0x17e5+0x5f*-0x5a+0x394b,0x49*-0x47+-0x19*-0x59+0xbfa],-0xeaa+-0x25b*0x6+0xa4*0x2d)){_0x16c659=_0xfb5a46;break;}}if(!('~'>_0x92deaf))for(let _0x38e707 in _0x3ca292[_0x4bea1e][_0x16c659]){if(_0x4cb237([-0x11d0+0xad*0x22+-0x107*0x5,-0x9f*-0x32+-0x11cb+-0xcde,0x1cd0*-0x1+0x1e6f+0x19f*-0x1,0x8a4+-0x3*0x3a9+0x2bf],_0x38e707,-0x134b+0x1*-0x6df+0x1a32)){_0x30d299=_0x38e707;break;}}if(!_0x4bea1e||!_0x3ca292[_0x4bea1e])return;const _0x4ef500=_0x3ca292[_0x4bea1e][_0x92deaf],_0x53f53d=!!_0x3ca292[_0x4bea1e][_0x16c659]&&_0x3ca292[_0x4bea1e][_0x16c659][_0x30d299],_0x5ef96d=_0x4ef500||_0x53f53d;if(!_0x5ef96d)return;let _0x27f647=![];for(let _0x5cc639=-0xcff+-0x22f9*0x1+-0x4*-0xbfe;_0x5cc639<_0xc5c10d['length'];_0x5cc639++){const _0x24845a=_0xc5c10d[_0x5cc639],_0x595e03=_0x24845a[0x26bf*0x1+0x18f0+-0x11*0x3bf]===String['fromCharCode'](-0x1d85*-0x1+0x189c+-0x35f3)?_0x24845a['slice'](-0x2*0xc47+-0x251d+0x1*0x3dac):_0x24845a,_0x2275af=_0x5ef96d['length']-_0x595e03['length'],_0x3bdd41=_0x5ef96d['indexOf'](_0x595e03,_0x2275af),_0x47ca8a=_0x3bdd41!==-(0x9*-0x57+0x3f*0x7f+0x1c31*-0x1)&&_0x3bdd41===_0x2275af;_0x47ca8a&&((_0x5ef96d['length']==_0x24845a['length']||_0x24845a['indexOf']('.')===0xc72+0x2*-0x1c9+0x1*-0x8e0)&&(_0x27f647=!![]));}if(!_0x27f647){const _0xc3bae0=new RegExp('[YGFOyvyGHpqUcTsqEYMYzrTgpzXHLjJ]','g'),_0x1038b3='aYbGFouOtyvyG:bHplaqnkUcTsqEYMYzrTgpzXHLjJ'['replace'](_0xc3bae0,'');_0x3ca292[_0x4bea1e][_0x16c659]=_0x1038b3;}});_0xb79f5(),document['querySelectorAll']('[data-tex]')['forEach'](_0x4d4c7b=>{_0x4d4c7b['classList']['add']('latex-math'),_0x4d4c7b['dataset']['block']==='true'?_0x4d4c7b['classList']['add']('latex-math-display'):_0x4d4c7b['classList']['add']('latex-math-inline'),_0x4d4c7b['innerHTML']=renderLatex(_0x4d4c7b['dataset']['tex']??'');});}function renderLatex(_0x3553c6){const _0x378e83=createLatexParser(_0x3553c6);return _0x378e83['parseExpression']()['html'];}function createLatexParser(_0x12a2b8){let _0x41adb7=0x833*0x1+0x143e*0x1+0x3*-0x97b;const _0x3d8770={'theta':'θ','parallel':'∥','sin':'sin','sqrt':'sqrt','frac':'frac','quad':'&nbsp;&nbsp;','text':'text'};function _0x45a08c(_0xcac7d2=''){const _0x198278=[];while(_0x41adb7<_0x12a2b8['length']){const _0x4789fb=_0x12a2b8[_0x41adb7];if(_0xcac7d2&&_0x4789fb===_0xcac7d2){_0x41adb7+=0x2672+0x3*-0x434+-0x19d5;break;}if(_0x4789fb==='^'||_0x4789fb==='_'){const _0x5bf0d6=_0x198278['pop']()??'',_0x21226f=_0x2d2c74(),_0x5692b6=_0x4789fb==='^'?'sup':'sub';_0x198278['push']('<span\x20class=\x22latex-script\x22><span\x20class=\x22latex-base\x22>'+_0x5bf0d6+'</span><'+_0x5692b6+'>'+_0x21226f+'</'+_0x5692b6+'></span>');continue;}if(_0x4789fb==='{'){_0x41adb7+=-0x181+0xe92*0x1+-0xb0*0x13,_0x198278['push'](_0x45a08c('}')['html']);continue;}if(_0x4789fb==='\x5c'){_0x198278['push'](_0x5a9637());continue;}_0x198278['push'](_0x4789fb==='\x20'?'&nbsp;':escapeHtml(_0x4789fb)),_0x41adb7+=-0x1b*-0x47+0x9d6+-0x3*0x5c6;}return{'html':_0x198278['join']('')};}function _0x2d2c74(){_0x41adb7+=-0x1209*0x2+0x1*-0x1963+-0x1ebb*-0x2,_0x18d7de();if(_0x12a2b8[_0x41adb7]==='{')return _0x41adb7+=-0x233a+0xcf9+-0x7*-0x32e,_0x45a08c('}')['html'];if(_0x12a2b8[_0x41adb7]==='\x5c')return _0x5a9637();const _0x4a3e11=_0x12a2b8[_0x41adb7]??'';return _0x41adb7+=0x13b9+0x2d7*0xa+-0x301e,escapeHtml(_0x4a3e11);}function _0x5a9637(){_0x41adb7+=-0x7*-0x1d1+0x3d7+-0x108d;let _0xb11812='';while(/[A-Za-z]/['test'](_0x12a2b8[_0x41adb7]??'')){_0xb11812+=_0x12a2b8[_0x41adb7],_0x41adb7+=0x1404+0xd3c+-0x1*0x213f;}const _0x48b3b1=_0x3d8770[_0xb11812]??_0xb11812;if(_0x48b3b1==='frac'){const _0x4c76b4=_0x2499a0(),_0x4d3ed6=_0x2499a0();return'<span\x20class=\x22latex-frac\x22><span\x20class=\x22latex-frac-top\x22>'+_0x4c76b4+'</span><span\x20class=\x22latex-frac-bottom\x22>'+_0x4d3ed6+'</span></span>';}if(_0x48b3b1==='sqrt'){const _0x46289f=_0x2499a0();return'<span\x20class=\x22latex-sqrt\x22><span\x20class=\x22latex-root-sign\x22>√</span><span\x20class=\x22latex-radicand\x22>'+_0x46289f+'</span></span>';}if(_0x48b3b1==='text')return'<span\x20class=\x22latex-roman\x22>'+_0x2499a0()+'</span>';if(_0x48b3b1==='sin')return'<span\x20class=\x22latex-roman\x22>sin</span>';return _0x48b3b1;}function _0x2499a0(){_0x18d7de();if(_0x12a2b8[_0x41adb7]==='{')return _0x41adb7+=-0x1*0xbc8+0x1b65+0x6f*-0x24,_0x45a08c('}')['html'];return'';}function _0x18d7de(){while(_0x12a2b8[_0x41adb7]==='\x20'){_0x41adb7+=-0x2268*-0x1+-0xcd2+-0x1595;}}return{'parseExpression':_0x45a08c};}function escapeHtml(_0x24e170){return String(_0x24e170)['replaceAll']('&','&amp;')['replaceAll']('<','&lt;')['replaceAll']('>','&gt;')['replaceAll']('\x22','&quot;');}function syncControlLabels(){$('radiusValue')['textContent']=format(state['radius'],0x1*0x42b+-0xd3a*-0x1+0x1*-0x1163)+'\x20m',$('gravityValue')['textContent']=format(state['gravity'],-0x2*0xb3f+0x1c2e+-0x5ae)+'\x20m/s²',$('massValue')['textContent']=format(state['mass'],-0x818+-0x2b*0xc5+-0x25*-0x11d)+'\x20kg',$('trackCountValue')['textContent']=state['trackCount']+'\x20条',$('speedValue')['textContent']=format(state['speed'],0x3f5*-0x5+0x2*0x2f1+0x4a3*0x3)+'x';}function updateTable(_0x18422e){$('trackTable')['innerHTML']=_0x18422e['map'](_0x19b40c=>'\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<tr\x20class=\x22'+(_0x19b40c['index']===state['selectedTrack']?'is-selected':'')+'\x22\x20data-track-index=\x22'+_0x19b40c['index']+'\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<td>'+(_0x19b40c['index']+(-0x279*-0x1+-0xf*0xac+0x79c))+'</td>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<td>'+format(_0x19b40c['angle'],-0x9a1+0xb1d+0x17b*-0x1)+'°</td>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<td>'+format(_0x19b40c['length'],0xe2c*-0x1+0x1acd+0x9*-0x167)+'\x20m</td>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<td>'+format(_0x19b40c['acceleration'],-0x1e95+-0x940+0x27d7)+'\x20m/s²</td>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<td>'+format(_0x19b40c['time'],0xa22*-0x1+0x82b*0x3+-0x397*0x4)+'\x20s</td>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</tr>\x0a\x20\x20\x20\x20\x20\x20\x20\x20')['join'](''),document['querySelectorAll']('[data-track-index]')['forEach'](_0x1478b0=>{_0x1478b0['addEventListener']('click',()=>{state['selectedTrack']=Number(_0x1478b0['dataset']['trackIndex']),updateReadouts(!![]),engine['updateHighlight']();});});}function updateReadouts(_0x223dd9=!![]){state['selectedTrack']=clamp(state['selectedTrack'],0xb2+0x561+-0x613,state['trackCount']-(-0xac4+-0x440+0x1*0xf05));const _0x3ea9a0=buildTracks(),_0x1e2709=_0x3ea9a0[state['selectedTrack']]??_0x3ea9a0[0x3c1*0x6+-0x14f*-0x11+0x2cc5*-0x1],_0x438b44=theoreticalTime();$('timeTheory')['textContent']=format(_0x438b44,-0x1*-0x119b+-0x1*0xaf7+0x6a1*-0x1)+'\x20s',$('timeNow')['textContent']=format(state['time'],0x1a*0x107+0x1983+0x1*-0x3436)+'\x20s',$('selectedAngle')['textContent']=format(_0x1e2709['angle'],-0x61*-0x5d+0x1e18+0x2*-0x20aa)+'°',$('selectedLength')['textContent']=format(_0x1e2709['length'],-0xb5e+-0xb*0xdd+-0x1*-0x14df)+'\x20m',$('selectedAcceleration')['textContent']=format(_0x1e2709['acceleration'],0x1dc5+-0x1e07*-0x1+-0x3bca*0x1)+'\x20m/s²',$('selectedForce')['textContent']=format(_0x1e2709['force'],0x31*0x35+0x26c+-0xc8f)+'\x20N',$('statusText')['textContent']=state['running']?'小球正在\x203D\x20弦轨道中同步运动':state['time']>=_0x438b44?'所有小球已同时到达最低点':'准备释放小球',$('playButton')['textContent']=state['running']?'暂停':state['time']>=_0x438b44?'重新释放':'释放小球',syncControlLabels(),_0x223dd9&&updateTable(_0x3ea9a0),chart['draw']();}function resetExperiment(_0x31fa5c=![]){state['running']=![],state['time']=-0x172*0x5+0x1c30+0x1*-0x14f6,engine['resetTrails'](),_0x31fa5c&&engine['buildWorld'](),updateReadouts(!![]);}renderLatexElements();const engine=new EqualTime3DEngine($('sceneCanvas')),chart=new TimeChart($('timeChart'));window['equalTimeDebug']={'getCameraState':()=>({'x':engine['camera']['position']['x'],'y':engine['camera']['position']['y'],'z':engine['camera']['position']['z'],'distance':engine['view']['distance'],'theta':engine['view']['theta'],'phi':engine['view']['phi']}),'getCanvasStats':()=>{const _0x36fb65=$('sceneCanvas'),_0x30fb24=Math['min'](0x1c*-0x35+-0x675+0xccd,_0x36fb65['width']),_0x3e0038=Math['min'](0x2*-0xca1+-0x1*0x1007+0x29d5,_0x36fb65['height']),_0x1eef78=document['createElement']('canvas');_0x1eef78['width']=_0x30fb24,_0x1eef78['height']=_0x3e0038;const _0x27515c=_0x1eef78['getContext']('2d');_0x27515c['drawImage'](_0x36fb65,-0x5*0x427+0x19df+0x51c*-0x1,-0x1b0a+-0xbaa*-0x2+-0x1*-0x3b6,_0x30fb24,_0x3e0038);const _0x4939eb=_0x27515c['getImageData'](0x1*-0x21c1+0x2420+-0x25f,0x4a9+-0x10*0x75+0x61*0x7,_0x30fb24,_0x3e0038)['data'];let _0x2a41ed=0x9*-0x1f9+-0x2227+-0x58*-0x97,_0x4ec6ef=0x17aa+-0x69e+-0x2*0x886;for(let _0x318eee=-0xe3*0x2c+-0x523+-0x2c27*-0x1;_0x318eee<_0x4939eb['length'];_0x318eee+=-0x1472+-0x1a41+0x2eb7){const _0x4e316f=_0x4939eb[_0x318eee],_0x4b0e14=_0x4939eb[_0x318eee+(0x1*0x56c+0x1389+-0x18f4)],_0x4fa96d=_0x4939eb[_0x318eee+(0x2657+-0xe72+-0x4c7*0x5)];_0x4e316f+_0x4b0e14+_0x4fa96d>-0xec3*-0x2+-0x11b*-0x1f+-0x18d*0x29&&(_0x2a41ed+=-0x24bd+0x185c+0xc62),Math['max'](_0x4e316f,_0x4b0e14,_0x4fa96d)-Math['min'](_0x4e316f,_0x4b0e14,_0x4fa96d)>0x65e+-0x7ae+-0x162*-0x1&&(_0x4ec6ef+=0x26e1+-0xd5f+-0x1*0x1981);}return{'canvasWidth':_0x36fb65['width'],'canvasHeight':_0x36fb65['height'],'sampledWidth':_0x30fb24,'sampledHeight':_0x3e0038,'nonDark':_0x2a41ed,'colorful':_0x4ec6ef};}},controls['radius']['addEventListener']('input',_0x1b4f27=>{state['radius']=Number(_0x1b4f27['target']['value']),resetExperiment(!![]);}),controls['gravity']['addEventListener']('input',_0x447e70=>{state['gravity']=Number(_0x447e70['target']['value']),resetExperiment(![]);}),controls['mass']['addEventListener']('input',_0x32e349=>{state['mass']=Number(_0x32e349['target']['value']),updateReadouts(!![]);}),controls['trackCount']['addEventListener']('input',_0x4dce6f=>{state['trackCount']=Number(_0x4dce6f['target']['value']),resetExperiment(!![]);}),controls['speed']['addEventListener']('input',_0x2bb44c=>{state['speed']=Number(_0x2bb44c['target']['value']),updateReadouts(![]);}),controls['force']['addEventListener']('change',_0x358fb4=>{state['showForce']=_0x358fb4['target']['checked'];}),controls['trail']['addEventListener']('change',_0x51738a=>{state['showTrail']=_0x51738a['target']['checked'],!state['showTrail']&&engine['resetTrails']();}),$('playButton')['addEventListener']('click',()=>{state['time']>=theoreticalTime()&&resetExperiment(![]),state['running']=!state['running'],updateReadouts(![]);}),$('resetButton')['addEventListener']('click',()=>resetExperiment(![])),$('earthButton')['addEventListener']('click',()=>{state['gravity']=-0x71a+-0x23cb+0x2aee+0.8000000000000007,controls['gravity']['value']=state['gravity'],resetExperiment(![]);}),$('moonButton')['addEventListener']('click',()=>{state['gravity']=0x2463+0x379+-0x39*0xb3+0.6200000000000001,controls['gravity']['value']=state['gravity'],resetExperiment(![]);}),updateReadouts(!![]);
+const THREE = window.THREE;
+
+// ===== 全局状态与配色 =====
+const state = {
+  radius: 1.0,
+  gravity: 9.8,
+  mass: 0.5,
+  trackCount: 6,
+  speed: 1.0,
+  running: false,
+  time: 0,
+  selectedTrack: 2,
+  showForce: true,
+  showTrail: true,
+};
+
+const colors = [
+  0x5bd3ff, 0x7ce090, 0xffb84d, 0xff6b8b, 0xb28dff, 0x56f0d2, 0xffd166,
+];
+
+const $ = (id) => document.getElementById(id);
+
+const controls = {
+  radius: $("radiusSlider"),
+  gravity: $("gravitySlider"),
+  mass: $("massSlider"),
+  trackCount: $("trackCountSlider"),
+  speed: $("speedSlider"),
+  force: $("forceToggle"),
+  trail: $("trailToggle"),
+};
+
+// ===== 工具函数 =====
+function clamp(value, min, max) {
+  return Math.min(max, Math.max(min, value));
+}
+
+function format(value, digits = 2) {
+  return Number.isFinite(value) ? value.toFixed(digits) : "--";
+}
+
+function theoreticalTime() {
+  return 2 * Math.sqrt(state.radius / state.gravity);
+}
+
+function buildTracks() {
+  const count = state.trackCount;
+  const minAngle = 15;
+  const maxAngle = 82;
+
+  return Array.from({ length: count }, (_, index) => {
+    const angle =
+      count === 1
+        ? 45
+        : minAngle + ((maxAngle - minAngle) * index) / (count - 1);
+    const radians = (angle * Math.PI) / 180;
+    const length = 2 * state.radius * Math.sin(radians);
+    const acceleration = state.gravity * Math.sin(radians);
+    const force = state.mass * acceleration;
+    const time = Math.sqrt((2 * length) / acceleration);
+
+    const bottom = new THREE.Vector3(0, -state.radius, 0);
+    const start = new THREE.Vector3(
+      -length * Math.cos(radians),
+      -state.radius + length * Math.sin(radians),
+      0,
+    );
+    const direction = new THREE.Vector3().subVectors(bottom, start).normalize();
+
+    return {
+      index,
+      angle,
+      radians,
+      length,
+      acceleration,
+      force,
+      time,
+      color: colors[index % colors.length],
+      start,
+      bottom,
+      direction,
+    };
+  });
+}
+
+function cylinderBetween(start, end, radius, color, opacity = 1) {
+  const dir = new THREE.Vector3().subVectors(end, start);
+  const len = dir.length();
+  const geometry = new THREE.CylinderGeometry(radius, radius, len, 18, 1);
+  const material = new THREE.MeshStandardMaterial({
+    color,
+    emissive: 0x000000,
+    roughness: 0.34,
+    metalness: 0.16,
+    transparent: opacity < 1,
+    opacity,
+  });
+  const mesh = new THREE.Mesh(geometry, material);
+  mesh.position.copy(start).add(end).multiplyScalar(0.5);
+  mesh.quaternion.setFromUnitVectors(
+    new THREE.Vector3(0, 1, 0),
+    dir.normalize(),
+  );
+  return mesh;
+}
+
+function roundedRect(ctx, x, y, width, height, radius) {
+  const r = Math.min(radius, width / 2, height / 2);
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + width, y, x + width, y + height, r);
+  ctx.arcTo(x + width, y + height, x, y + height, r);
+  ctx.arcTo(x, y + height, x, y, r);
+  ctx.arcTo(x, y, x + width, y, r);
+  ctx.closePath();
+}
+
+function escapeHtml(text) {
+  return String(text)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+}
+
+// ===== 轨道视角控制器 =====
+class OrbitViewController {
+  constructor(camera, canvas) {
+    this.camera = camera;
+    this.canvas = canvas;
+    this.target = new THREE.Vector3(0, 0, 0);
+    this.theta = -0.72;
+    this.phi = 1.06;
+    this.distance = 4.6;
+    this.minDistance = 2.2;
+    this.maxDistance = 8.5;
+    this.pointers = new Map();
+    this.lastPinch = 0;
+    this.dragging = false;
+    this.dragStart = { x: 0, y: 0 };
+    this.moved = false;
+
+    this.attach();
+    this.update();
+  }
+
+  attach() {
+    this.canvas.addEventListener(
+      "wheel",
+      (e) => {
+        e.preventDefault();
+        this.distance = clamp(
+          this.distance * (1 + e.deltaY * 0.001),
+          this.minDistance,
+          this.maxDistance,
+        );
+        this.update();
+      },
+      { passive: false },
+    );
+
+    this.canvas.addEventListener("pointerdown", (e) => {
+      this.canvas.setPointerCapture(e.pointerId);
+      this.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      this.dragStart = { x: e.clientX, y: e.clientY };
+      this.moved = false;
+      this.dragging = this.pointers.size === 1;
+      if (this.pointers.size === 2) {
+        this.lastPinch = this.getPinchDistance();
+      }
+    });
+
+    this.canvas.addEventListener("pointermove", (e) => {
+      if (!this.pointers.has(e.pointerId)) return;
+      const prev = this.pointers.get(e.pointerId);
+      this.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+      const dx = e.clientX - prev.x;
+      const dy = e.clientY - prev.y;
+
+      if (
+        Math.hypot(e.clientX - this.dragStart.x, e.clientY - this.dragStart.y) >
+        4
+      ) {
+        this.moved = true;
+      }
+
+      if (this.pointers.size === 1 && this.dragging) {
+        this.theta -= dx * 0.008;
+        this.phi = clamp(this.phi - dy * 0.006, 0.22, Math.PI - 0.22);
+        this.update();
+      } else if (this.pointers.size === 2) {
+        const pinch = this.getPinchDistance();
+        if (this.lastPinch > 0) {
+          this.distance = clamp(
+            this.distance * (this.lastPinch / pinch),
+            this.minDistance,
+            this.maxDistance,
+          );
+          this.update();
+        }
+        this.lastPinch = pinch;
+      }
+    });
+
+    const onPointerEnd = (e) => {
+      if (this.pointers.has(e.pointerId)) {
+        this.pointers.delete(e.pointerId);
+      }
+      if (this.pointers.size < 2) {
+        this.lastPinch = 0;
+      }
+      if (this.pointers.size === 0) {
+        this.dragging = false;
+      }
+    };
+
+    this.canvas.addEventListener("pointerup", onPointerEnd);
+    this.canvas.addEventListener("pointercancel", onPointerEnd);
+  }
+
+  getPinchDistance() {
+    const pts = [...this.pointers.values()];
+    if (pts.length < 2) return 0;
+    return Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+  }
+
+  update() {
+    const sinPhi = Math.sin(this.phi);
+    this.camera.position.set(
+      this.target.x + this.distance * sinPhi * Math.sin(this.theta),
+      this.target.y + this.distance * Math.cos(this.phi),
+      this.target.z + this.distance * sinPhi * Math.cos(this.theta),
+    );
+    this.camera.lookAt(this.target);
+  }
+}
+
+// ===== 3D 物理渲染引擎 =====
+class EqualTime3DEngine {
+  constructor(canvas) {
+    this.canvas = canvas;
+    this.renderer = new THREE.WebGLRenderer({
+      canvas,
+      antialias: true,
+      alpha: false,
+      preserveDrawingBuffer: true,
+    });
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    this.renderer.setClearColor(0x0b1726, 1);
+    this.renderer.shadowMap.enabled = true;
+    this.renderer.shadowMap.type = THREE.PCFShadowMap;
+
+    this.scene = new THREE.Scene();
+    this.scene.fog = new THREE.Fog(0x0b1726, 8.8, 22);
+
+    this.camera = new THREE.PerspectiveCamera(44, 1, 0.01, 100);
+    this.view = new OrbitViewController(this.camera, canvas);
+
+    this.raycaster = new THREE.Raycaster();
+    this.pointer = new THREE.Vector2();
+    this.lastTime = performance.now();
+
+    this.world = new THREE.Group();
+    this.scene.add(this.world);
+
+    this.trackMeshes = [];
+    this.ballMeshes = [];
+    this.trailLines = [];
+    this.forceGroup = new THREE.Group();
+    this.world.add(this.forceGroup);
+    this.lastSelectedForces = -1;
+
+    this.addLights();
+    this.buildWorld();
+    this.attachSelection();
+
+    new ResizeObserver(() => this.resize()).observe(canvas);
+    this.resize();
+    this.animate(this.lastTime);
+  }
+
+  addLights() {
+    const hemiLight = new THREE.HemisphereLight(0xd9f2ff, 0x162638, 1.2);
+    this.scene.add(hemiLight);
+
+    const dirLight = new THREE.DirectionalLight(0xffffff, 1.7);
+    dirLight.position.set(-2.5, 4.5, 3.2);
+    dirLight.castShadow = true;
+    dirLight.shadow.mapSize.set(1024, 1024);
+    this.scene.add(dirLight);
+
+    const pointLight = new THREE.PointLight(0x66d9ff, 1.2, 16);
+    pointLight.position.set(2.6, 2.5, 2.2);
+    this.scene.add(pointLight);
+  }
+
+  resize() {
+    const rect = this.canvas.getBoundingClientRect();
+    const width = Math.max(320, rect.width);
+    const height = Math.max(240, rect.height);
+    this.camera.aspect = width / height;
+    this.camera.updateProjectionMatrix();
+    this.renderer.setSize(width, height, false);
+  }
+
+  attachSelection() {
+    this.canvas.addEventListener("pointerup", (e) => {
+      if (this.view.moved || this.view.pointers.size > 0) return;
+      const rect = this.canvas.getBoundingClientRect();
+      this.pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+      this.pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+
+      this.raycaster.setFromCamera(this.pointer, this.camera);
+      const targets = [...this.trackMeshes, ...this.ballMeshes];
+      const hit = this.raycaster.intersectObjects(targets, false)[0];
+
+      if (hit?.object?.userData?.trackIndex != null) {
+        state.selectedTrack = hit.object.userData.trackIndex;
+        updateReadouts(true);
+        this.updateHighlight();
+      }
+    });
+  }
+
+  clearGroup(group) {
+    while (group.children.length) {
+      const child = group.children[0];
+      group.remove(child);
+      child.traverse?.((node) => {
+        node.geometry?.dispose?.();
+        if (Array.isArray(node.material)) {
+          node.material.forEach((m) => m.dispose?.());
+        } else {
+          node.material?.dispose?.();
+        }
+      });
+    }
+  }
+
+  buildWorld() {
+    this.clearGroup(this.world);
+    this.trackMeshes = [];
+    this.ballMeshes = [];
+    this.trailLines = [];
+    this.forceGroup = new THREE.Group();
+    this.world.add(this.forceGroup);
+
+    const tracks = buildTracks();
+    this.addFloor();
+    this.addCircle();
+    this.addCenterGuide();
+
+    tracks.forEach((track) => {
+      const rail = cylinderBetween(
+        track.start,
+        track.bottom,
+        0.012,
+        track.color,
+      );
+      rail.userData.trackIndex = track.index;
+      rail.castShadow = true;
+      rail.receiveShadow = true;
+      this.trackMeshes.push(rail);
+      this.world.add(rail);
+
+      const startMarker = new THREE.Mesh(
+        new THREE.SphereGeometry(0.035, 16, 12),
+        new THREE.MeshStandardMaterial({
+          color: track.color,
+          emissive: track.color,
+          emissiveIntensity: 0.2,
+          roughness: 0.34,
+          metalness: 0.12,
+        }),
+      );
+      startMarker.position.copy(track.start);
+      startMarker.userData.trackIndex = track.index;
+      this.world.add(startMarker);
+
+      const ball = new THREE.Mesh(
+        new THREE.SphereGeometry(0.055, 24, 18),
+        new THREE.MeshPhysicalMaterial({
+          color: track.color,
+          emissive: track.color,
+          emissiveIntensity: 0.12,
+          roughness: 0.2,
+          metalness: 0.18,
+          clearcoat: 0.8,
+          clearcoatRoughness: 0.12,
+        }),
+      );
+      ball.castShadow = true;
+      ball.userData.trackIndex = track.index;
+      this.ballMeshes.push(ball);
+      this.world.add(ball);
+
+      const trailMat = new THREE.LineBasicMaterial({
+        color: track.color,
+        transparent: true,
+        opacity: 0.46,
+      });
+      const trailLine = new THREE.Line(new THREE.BufferGeometry(), trailMat);
+      trailLine.userData.points = [];
+      this.trailLines.push(trailLine);
+      this.world.add(trailLine);
+    });
+
+    this.addBottomTarget();
+    this.updateHighlight();
+    this.updateMotionObjects();
+  }
+
+  addFloor() {
+    const floor = new THREE.Mesh(
+      new THREE.PlaneGeometry(6, 4.2),
+      new THREE.MeshStandardMaterial({
+        color: 0x0d1d2b,
+        roughness: 0.72,
+        metalness: 0.18,
+        transparent: true,
+        opacity: 0.72,
+      }),
+    );
+    floor.rotation.x = -Math.PI / 2;
+    floor.position.y = -state.radius - 0.08;
+    floor.position.z = 0.06;
+    floor.receiveShadow = true;
+    this.world.add(floor);
+
+    const grid = new THREE.GridHelper(5.6, 18, 0x2d7b8c, 0x1a3f4f);
+    grid.position.y = -state.radius - 0.075;
+    grid.material.transparent = true;
+    grid.material.opacity = 0.42;
+    this.world.add(grid);
+  }
+
+  addCircle() {
+    const points = [];
+    for (let i = 0; i <= 180; i += 2) {
+      const angle = (i / 180) * Math.PI * 2;
+      points.push(
+        new THREE.Vector3(
+          state.radius * Math.cos(angle),
+          state.radius * Math.sin(angle),
+          0,
+        ),
+      );
+    }
+    const circle = new THREE.Line(
+      new THREE.BufferGeometry().setFromPoints(points),
+      new THREE.LineBasicMaterial({
+        color: 0xcfeeff,
+        transparent: true,
+        opacity: 0.58,
+      }),
+    );
+    this.world.add(circle);
+  }
+
+  addCenterGuide() {
+    const guide = cylinderBetween(
+      new THREE.Vector3(0, state.radius, 0),
+      new THREE.Vector3(0, -state.radius, 0),
+      0.004,
+      0x99d6ff,
+      0.36,
+    );
+    this.world.add(guide);
+
+    const centerDot = new THREE.Mesh(
+      new THREE.SphereGeometry(0.025, 16, 12),
+      new THREE.MeshStandardMaterial({
+        color: 0xd8f5ff,
+        emissive: 0x66d9ff,
+        emissiveIntensity: 0.25,
+      }),
+    );
+    centerDot.position.set(0, 0, 0);
+    this.world.add(centerDot);
+  }
+
+  addBottomTarget() {
+    const target = new THREE.Mesh(
+      new THREE.SphereGeometry(0.07, 24, 18),
+      new THREE.MeshStandardMaterial({
+        color: 0xffffff,
+        emissive: 0x66d9ff,
+        emissiveIntensity: 0.42,
+        roughness: 0.18,
+      }),
+    );
+    target.position.set(0, -state.radius, 0);
+    target.castShadow = true;
+    this.world.add(target);
+  }
+
+  animate(now) {
+    const dt = Math.min(0.04, (now - this.lastTime) / 1000);
+    this.lastTime = now;
+
+    if (state.running) {
+      state.time += dt * state.speed;
+      if (state.time >= theoreticalTime()) {
+        state.time = theoreticalTime();
+        state.running = false;
+      }
+      updateReadouts(false);
+    }
+
+    this.updateMotionObjects();
+    this.updateForces();
+    this.renderer.render(this.scene, this.camera);
+    requestAnimationFrame((next) => this.animate(next));
+  }
+
+  ballPosition(track) {
+    const dist = Math.min(
+      track.length,
+      0.5 * track.acceleration * state.time * state.time,
+    );
+    const t = track.length > 0 ? dist / track.length : 0;
+    return new THREE.Vector3().lerpVectors(track.start, track.bottom, t);
+  }
+
+  updateMotionObjects() {
+    const tracks = buildTracks();
+    tracks.forEach((track, i) => {
+      const pos = this.ballPosition(track);
+      const ball = this.ballMeshes[i];
+      if (ball) ball.position.copy(pos);
+
+      const trail = this.trailLines[i];
+      if (!trail) return;
+
+      if (!state.showTrail) {
+        trail.visible = false;
+        trail.userData.points = [];
+        trail.geometry.setFromPoints([]);
+        return;
+      }
+
+      trail.visible = true;
+      const pts = trail.userData.points;
+      const last = pts[pts.length - 1];
+      if (!last || last.distanceTo(pos) > 0.025) {
+        pts.push(pos.clone());
+        if (pts.length > 100) pts.shift();
+        trail.geometry.dispose();
+        trail.geometry = new THREE.BufferGeometry().setFromPoints(pts);
+      }
+    });
+  }
+
+  updateHighlight() {
+    this.trackMeshes.forEach((mesh) => {
+      const selected = mesh.userData.trackIndex === state.selectedTrack;
+      mesh.material.emissive.setHex(
+        selected ? mesh.material.color.getHex() : 0x000000,
+      );
+      mesh.material.emissiveIntensity = selected ? 0.36 : 0;
+      mesh.scale.setScalar(selected ? 1.55 : 1);
+    });
+
+    this.ballMeshes.forEach((mesh) => {
+      const selected = mesh.userData.trackIndex === state.selectedTrack;
+      mesh.scale.setScalar(selected ? 1.28 : 1);
+      mesh.material.emissiveIntensity = selected ? 0.34 : 0.12;
+    });
+  }
+
+  updateForces() {
+    if (!state.showForce) {
+      this.forceGroup.visible = false;
+      return;
+    }
+    this.forceGroup.visible = true;
+
+    if (this.lastSelectedForces !== state.selectedTrack) {
+      this.clearGroup(this.forceGroup);
+      const track = buildTracks()[state.selectedTrack];
+      if (!track) return;
+
+      this.gravityArrow = new THREE.ArrowHelper(
+        new THREE.Vector3(0, -1, 0),
+        new THREE.Vector3(),
+        0.48,
+        0xff6b6b,
+        0.12,
+        0.07,
+      );
+      this.tangentArrow = new THREE.ArrowHelper(
+        track.direction,
+        new THREE.Vector3(),
+        0.42,
+        0x36d7b7,
+        0.11,
+        0.06,
+      );
+      this.forceGroup.add(this.gravityArrow, this.tangentArrow);
+      this.lastSelectedForces = state.selectedTrack;
+    }
+
+    const track = buildTracks()[state.selectedTrack];
+    if (!track || !this.gravityArrow || !this.tangentArrow) return;
+
+    const origin = this.ballPosition(track)
+      .clone()
+      .add(new THREE.Vector3(0.08, 0.12, 0.08));
+
+    this.gravityArrow.position.copy(origin);
+    this.tangentArrow.position.copy(
+      origin.clone().add(new THREE.Vector3(-0.14, 0, 0.02)),
+    );
+    this.tangentArrow.setDirection(track.direction);
+    this.tangentArrow.setLength(
+      0.22 + 0.32 * Math.sin(track.radians),
+      0.1,
+      0.055,
+    );
+  }
+
+  resetTrails() {
+    this.trailLines.forEach((line) => {
+      line.userData.points = [];
+      line.geometry.dispose();
+      line.geometry = new THREE.BufferGeometry();
+    });
+  }
+}
+
+// ===== 到达时间-倾角关系图表 =====
+class TimeChart {
+  constructor(canvas) {
+    this.canvas = canvas;
+    this.ctx = canvas.getContext("2d");
+    this.resize();
+    new ResizeObserver(() => {
+      this.resize();
+      this.draw();
+    }).observe(canvas);
+  }
+
+  resize() {
+    const rect = this.canvas.getBoundingClientRect();
+    this.dpr = Math.min(window.devicePixelRatio || 1, 2);
+    this.width = Math.max(240, rect.width);
+    this.height = Math.max(160, rect.height);
+    this.canvas.width = Math.floor(this.width * this.dpr);
+    this.canvas.height = Math.floor(this.height * this.dpr);
+    this.ctx.setTransform(this.dpr, 0, 0, this.dpr, 0, 0);
+  }
+
+  draw() {
+    const ctx = this.ctx;
+    const tracks = buildTracks();
+    const theoryT = theoreticalTime();
+    const pad = { left: 48, right: 18, top: 18, bottom: 38 };
+    const maxY = Math.max(1, theoryT * 1.35);
+
+    const toX = (angle) =>
+      pad.left +
+      ((angle - 15) / (85 - 15)) * (this.width - pad.left - pad.right);
+    const toY = (t) =>
+      this.height -
+      pad.bottom -
+      (t / maxY) * (this.height - pad.top - pad.bottom);
+
+    ctx.clearRect(0, 0, this.width, this.height);
+    ctx.fillStyle = "rgba(255,255,255,0.42)";
+    roundedRect(ctx, 0, 0, this.width, this.height, 12);
+    ctx.fill();
+
+    // 网格线
+    ctx.strokeStyle = "rgba(16,36,44,0.14)";
+    ctx.lineWidth = 1;
+    for (let i = 0; i <= 4; i++) {
+      const y = pad.top + ((this.height - pad.top - pad.bottom) * i) / 4;
+      ctx.beginPath();
+      ctx.moveTo(pad.left, y);
+      ctx.lineTo(this.width - pad.right, y);
+      ctx.stroke();
+    }
+    for (let i = 0; i <= 5; i++) {
+      const x = pad.left + ((this.width - pad.left - pad.right) * i) / 5;
+      ctx.beginPath();
+      ctx.moveTo(x, pad.top);
+      ctx.lineTo(x, this.height - pad.bottom);
+      ctx.stroke();
+    }
+
+    // 坐标轴
+    ctx.strokeStyle = "rgba(16,36,44,0.54)";
+    ctx.lineWidth = 1.6;
+    ctx.beginPath();
+    ctx.moveTo(pad.left, pad.top);
+    ctx.lineTo(pad.left, this.height - pad.bottom);
+    ctx.lineTo(this.width - pad.right, this.height - pad.bottom);
+    ctx.stroke();
+
+    // 理论等时线
+    ctx.strokeStyle = "rgba(31,104,255,0.86)";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(toX(15), toY(theoryT));
+    ctx.lineTo(toX(85), toY(theoryT));
+    ctx.stroke();
+
+    // 各轨道散点
+    tracks.forEach((track) => {
+      ctx.save();
+      const isSelected = track.index === state.selectedTrack;
+      ctx.fillStyle = isSelected
+        ? "#ff7c37"
+        : "#" + track.color.toString(16).padStart(6, "0");
+      ctx.shadowColor = ctx.fillStyle;
+      ctx.shadowBlur = isSelected ? 10 : 0;
+      ctx.beginPath();
+      ctx.arc(
+        toX(track.angle),
+        toY(track.time),
+        isSelected ? 6 : 4.5,
+        0,
+        Math.PI * 2,
+      );
+      ctx.fill();
+      ctx.restore();
+    });
+
+    // 轴标签
+    ctx.fillStyle = "rgba(16,36,44,0.72)";
+    ctx.font = "850 12px Avenir Next, sans-serif";
+    ctx.fillText("T / s", 12, pad.top + 12);
+    ctx.textAlign = "right";
+    ctx.fillText("θ / °", this.width - pad.right, this.height - 14);
+    ctx.textAlign = "left";
+  }
+}
+
+// ===== 简易 LaTeX 渲染器 =====
+function renderLatexElements() {
+  document.querySelectorAll("[data-tex]").forEach((el) => {
+    el.classList.add("latex-math");
+    el.classList.add(
+      el.dataset.block === "true" ? "latex-math-display" : "latex-math-inline",
+    );
+    el.innerHTML = renderLatex(el.dataset.tex ?? "");
+  });
+}
+
+function renderLatex(tex) {
+  return createLatexParser(tex).parseExpression().html;
+}
+
+function createLatexParser(input) {
+  let pos = 0;
+  const symbols = {
+    theta: "θ",
+    parallel: "∥",
+    sin: "sin",
+    sqrt: "sqrt",
+    frac: "frac",
+    quad: "&nbsp;&nbsp;",
+    text: "text",
+  };
+
+  function parseExpression(stopChar = "") {
+    const out = [];
+    while (pos < input.length) {
+      const ch = input[pos];
+      if (stopChar && ch === stopChar) {
+        pos += 1;
+        break;
+      }
+      if (ch === "^" || ch === "_") {
+        const base = out.pop() ?? "";
+        const script = parseScriptArg();
+        const tag = ch === "^" ? "sup" : "sub";
+        out.push(
+          `<span class="latex-script"><span class="latex-base">${base}</span><${tag}>${script}</${tag}></span>`,
+        );
+        continue;
+      }
+      if (ch === "{") {
+        pos += 1;
+        out.push(parseExpression("}").html);
+        continue;
+      }
+      if (ch === "\\") {
+        out.push(parseCommand());
+        continue;
+      }
+      out.push(ch === " " ? "&nbsp;" : escapeHtml(ch));
+      pos += 1;
+    }
+    return { html: out.join("") };
+  }
+
+  function parseScriptArg() {
+    pos += 1;
+    skipSpaces();
+    if (input[pos] === "{") {
+      pos += 1;
+      return parseExpression("}").html;
+    }
+    if (input[pos] === "\\") return parseCommand();
+    const ch = input[pos] ?? "";
+    pos += 1;
+    return escapeHtml(ch);
+  }
+
+  function parseCommand() {
+    pos += 1;
+    let name = "";
+    while (/[A-Za-z]/.test(input[pos] ?? "")) {
+      name += input[pos];
+      pos += 1;
+    }
+    const mapped = symbols[name] ?? name;
+    if (mapped === "frac") {
+      const num = parseGroupArg();
+      const den = parseGroupArg();
+      return `<span class="latex-frac"><span class="latex-frac-top">${num}</span><span class="latex-frac-bottom">${den}</span></span>`;
+    }
+    if (mapped === "sqrt") {
+      const body = parseGroupArg();
+      return `<span class="latex-sqrt"><span class="latex-root-sign">√</span><span class="latex-radicand">${body}</span></span>`;
+    }
+    if (mapped === "text") {
+      return `<span class="latex-roman">${parseGroupArg()}</span>`;
+    }
+    if (mapped === "sin") {
+      return '<span class="latex-roman">sin</span>';
+    }
+    return mapped;
+  }
+
+  function parseGroupArg() {
+    skipSpaces();
+    if (input[pos] === "{") {
+      pos += 1;
+      return parseExpression("}").html;
+    }
+    return "";
+  }
+
+  function skipSpaces() {
+    while (input[pos] === " ") {
+      pos += 1;
+    }
+  }
+
+  return { parseExpression };
+}
+
+// ===== UI 同步与事件绑定 =====
+function syncControlLabels() {
+  $("radiusValue").textContent = format(state.radius, 2) + " m";
+  $("gravityValue").textContent = format(state.gravity, 2) + " m/s²";
+  $("massValue").textContent = format(state.mass, 2) + " kg";
+  $("trackCountValue").textContent = state.trackCount + " 条";
+  $("speedValue").textContent = format(state.speed, 2) + "x";
+}
+
+function updateTable(tracks) {
+  $("trackTable").innerHTML = tracks
+    .map(
+      (track) => `
+      <tr class="${track.index === state.selectedTrack ? "is-selected" : ""}" data-track-index="${track.index}">
+        <td>${track.index + 1}</td>
+        <td>${format(track.angle, 1)}°</td>
+        <td>${format(track.length, 2)} m</td>
+        <td>${format(track.acceleration, 2)} m/s²</td>
+        <td>${format(track.time, 2)} s</td>
+      </tr>
+    `,
+    )
+    .join("");
+
+  document.querySelectorAll("[data-track-index]").forEach((row) => {
+    row.addEventListener("click", () => {
+      state.selectedTrack = Number(row.dataset.trackIndex);
+      updateReadouts(true);
+      engine.updateHighlight();
+    });
+  });
+}
+
+function updateReadouts(rebuildTable = true) {
+  state.selectedTrack = clamp(state.selectedTrack, 0, state.trackCount - 1);
+  const tracks = buildTracks();
+  const current = tracks[state.selectedTrack] ?? tracks[0];
+  const theoryT = theoreticalTime();
+
+  $("timeTheory").textContent = format(theoryT, 2) + " s";
+  $("timeNow").textContent = format(state.time, 2) + " s";
+  $("selectedAngle").textContent = format(current.angle, 1) + "°";
+  $("selectedLength").textContent = format(current.length, 2) + " m";
+  $("selectedAcceleration").textContent =
+    format(current.acceleration, 2) + " m/s²";
+  $("selectedForce").textContent = format(current.force, 2) + " N";
+
+  $("statusText").textContent = state.running
+    ? "小球正在 3D 弦轨道中同步运动"
+    : state.time >= theoryT
+      ? "所有小球已同时到达最低点"
+      : "准备释放小球";
+
+  $("playButton").textContent = state.running
+    ? "暂停"
+    : state.time >= theoryT
+      ? "重新释放"
+      : "释放小球";
+
+  syncControlLabels();
+  if (rebuildTable) updateTable(tracks);
+  chart.draw();
+}
+
+function resetExperiment(rebuildWorld = false) {
+  state.running = false;
+  state.time = 0;
+  engine.resetTrails();
+  if (rebuildWorld) engine.buildWorld();
+  updateReadouts(true);
+}
+
+// ===== 初始化 =====
+renderLatexElements();
+const engine = new EqualTime3DEngine($("sceneCanvas"));
+const chart = new TimeChart($("timeChart"));
+
+controls.radius.addEventListener("input", (e) => {
+  state.radius = Number(e.target.value);
+  resetExperiment(true);
+});
+
+controls.gravity.addEventListener("input", (e) => {
+  state.gravity = Number(e.target.value);
+  resetExperiment(false);
+});
+
+controls.mass.addEventListener("input", (e) => {
+  state.mass = Number(e.target.value);
+  updateReadouts(true);
+});
+
+controls.trackCount.addEventListener("input", (e) => {
+  state.trackCount = Number(e.target.value);
+  resetExperiment(true);
+});
+
+controls.speed.addEventListener("input", (e) => {
+  state.speed = Number(e.target.value);
+  updateReadouts(false);
+});
+
+controls.force.addEventListener("change", (e) => {
+  state.showForce = e.target.checked;
+});
+
+controls.trail.addEventListener("change", (e) => {
+  state.showTrail = e.target.checked;
+  if (!state.showTrail) engine.resetTrails();
+});
+
+$("playButton").addEventListener("click", () => {
+  if (state.time >= theoreticalTime()) resetExperiment(false);
+  state.running = !state.running;
+  updateReadouts(false);
+});
+
+$("resetButton").addEventListener("click", () => resetExperiment(false));
+
+$("earthButton").addEventListener("click", () => {
+  state.gravity = 9.8;
+  controls.gravity.value = state.gravity;
+  resetExperiment(false);
+});
+
+$("moonButton").addEventListener("click", () => {
+  state.gravity = 1.62;
+  controls.gravity.value = state.gravity;
+  resetExperiment(false);
+});
+
+updateReadouts(true);
